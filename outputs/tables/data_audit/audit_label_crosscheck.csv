@@ -1,0 +1,242 @@
+sample_id,species,treatment,session,capture_id,description_raw,description_code,description_species,description_treatment,label_matches_description
+annual_sowthistle|drought|Jan6|026,annual_sowthistle,drought,Jan6,026,The spectral image is recorded in the Default Recording Mode.Drought AS,droughtas,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan6|027,annual_sowthistle,drought,Jan6,027,The spectral image is recorded in the Default Recording Mode. Drought AS,droughtas,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan6|028,annual_sowthistle,drought,Jan6,028,The spectral image is recorded in the Default Recording Mode. Drought AS,droughtas,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan6|029,annual_sowthistle,drought,Jan6,029,The spectral image is recorded in the Default Recording Mode. Drought AS,droughtas,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan6|030,annual_sowthistle,drought,Jan6,030,The spectral image is recorded in the Default Recording Mode. Drought AS,droughtas,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan6|031,annual_sowthistle,drought,Jan6,031,The spectral image is recorded in the Default Recording Mode. Drought AS,droughtas,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan9|036,annual_sowthistle,drought,Jan9,036,AST Drought 1,astdrought,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan9|037,annual_sowthistle,drought,Jan9,037,The spectral image is recorded in the Default Recording Mode. AST Drought 3,astdrought,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan9|038,annual_sowthistle,drought,Jan9,038,The spectral image is recorded in the Default Recording Mode AST drought 4,astdrought,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan9|039,annual_sowthistle,drought,Jan9,039,The spectral image is recorded in the Default Recording Mode AST drought 5,astdrought,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan9|040,annual_sowthistle,drought,Jan9,040,The spectral image is recorded in the Default Recording Mode. Drought 2,drought,,,
+annual_sowthistle|drought|Jan9|041,annual_sowthistle,drought,Jan9,041,The spectral image is recorded in the Default Recording Mode AST Drought 6,astdrought,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan15|063,annual_sowthistle,drought,Jan15,063,The spectral image is recorded in the Default Recording Mode. AS D,asd,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan15|064,annual_sowthistle,drought,Jan15,064,The spectral image is recorded in the Default Recording Mode. AS D,asd,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan15|065,annual_sowthistle,drought,Jan15,065,The spectral image is recorded in the Default Recording Mode. AS D,asd,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan15|066,annual_sowthistle,drought,Jan15,066,The spectral image is recorded in the Default Recording Mode,,,,
+annual_sowthistle|drought|Jan15|067,annual_sowthistle,drought,Jan15,067,The spectral image is recorded in the Default Recording Mode. AS D,asd,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan15|068,annual_sowthistle,drought,Jan15,068,The spectral image is recorded in the Default Recording Mode. AS D,asd,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan24|091,annual_sowthistle,drought,Jan24,091,The spectral image is recorded in the Default Recording Mode. D AS,das,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan24|092,annual_sowthistle,drought,Jan24,092,The spectral image is recorded in the Default Recording Mode. D AS,das,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan24|093,annual_sowthistle,drought,Jan24,093,The spectral image is recorded in the Default Recording Mode. D AS,das,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan24|095,annual_sowthistle,drought,Jan24,095,The spectral image is recorded in the Default Recording Mode. D AS,das,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan24|096,annual_sowthistle,drought,Jan24,096,The spectral image is recorded in the Default Recording Mode. D AS,das,annual_sowthistle,drought,True
+annual_sowthistle|drought|Jan24|097,annual_sowthistle,drought,Jan24,097,The spectral image is recorded in the Default Recording Mode. DAS,das,annual_sowthistle,drought,True
+annual_sowthistle|drought|Feb5|122,annual_sowthistle,drought,Feb5,122,The spectral image is recorded in the Default Recording Mode. ASD,asd,annual_sowthistle,drought,True
+annual_sowthistle|drought|Feb5|123,annual_sowthistle,drought,Feb5,123,The spectral image is recorded in the Default Recording Mode. ASD,asd,annual_sowthistle,drought,True
+annual_sowthistle|drought|Feb5|124,annual_sowthistle,drought,Feb5,124,The spectral image is recorded in the Default Recording Mode. ASD,asd,annual_sowthistle,drought,True
+annual_sowthistle|drought|Feb5|125,annual_sowthistle,drought,Feb5,125,The spectral image is recorded in the Default Recording Mode. ASD,asd,annual_sowthistle,drought,True
+annual_sowthistle|drought|Feb5|126,annual_sowthistle,drought,Feb5,126,The spectral image is recorded in the Default Recording Mode. ASD,asd,annual_sowthistle,drought,True
+annual_sowthistle|drought|Feb5|127,annual_sowthistle,drought,Feb5,127,The spectral image is recorded in the Default Recording Mode. ASD,asd,annual_sowthistle,drought,True
+annual_sowthistle|highfert|Jan6|028,annual_sowthistle,highfert,Jan6,028,The spectral image is recorded in the Default Recording Mode HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan6|032,annual_sowthistle,highfert,Jan6,032,The spectral image is recorded in the Default Recording Mode. HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan6|033,annual_sowthistle,highfert,Jan6,033,The spectral image is recorded in the Default Recording Mode. HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan6|034,annual_sowthistle,highfert,Jan6,034,The spectral image is recorded in the Default Recording Mode. HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan6|035,annual_sowthistle,highfert,Jan6,035,The spectral image is recorded in the Default Recording Mode. HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan6|036,annual_sowthistle,highfert,Jan6,036,The spectral image is recorded in the Default Recording Mode. HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan9|042,annual_sowthistle,highfert,Jan9,042,The spectral image is recorded in the Default Recording Mode. AST High Fert 1,asthighfert,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan9|050,annual_sowthistle,highfert,Jan9,050,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|highfert|Jan9|051,annual_sowthistle,highfert,Jan9,051,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|highfert|Jan9|052,annual_sowthistle,highfert,Jan9,052,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|highfert|Jan9|053,annual_sowthistle,highfert,Jan9,053,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|highfert|Jan9|054,annual_sowthistle,highfert,Jan9,054,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|highfert|Jan15|069,annual_sowthistle,highfert,Jan15,069,The spectral image is recorded in the Default Recording Mode. AS HF,ashf,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan15|070,annual_sowthistle,highfert,Jan15,070,The spectral image is recorded in the Default Recording Mode. AS HF,ashf,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan15|071,annual_sowthistle,highfert,Jan15,071,The spectral image is recorded in the Default Recording Mode. AS HF,ashf,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan15|072,annual_sowthistle,highfert,Jan15,072,The spectral image is recorded in the Default Recording Mode. AS HF,ashf,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan15|073,annual_sowthistle,highfert,Jan15,073,The spectral image is recorded in the Default Recording Mode. HFAS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan15|074,annual_sowthistle,highfert,Jan15,074,The spectral image is recorded in the Default Recording Mode. HFAS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan24|085,annual_sowthistle,highfert,Jan24,085,The spectral image is recorded in the Default Recording Mode HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan24|086,annual_sowthistle,highfert,Jan24,086,The spectral image is recorded in the Default Recording Mode. HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan24|087,annual_sowthistle,highfert,Jan24,087,The spectral image is recorded in the Default Recording Mode. HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan24|088,annual_sowthistle,highfert,Jan24,088,The spectral image is recorded in the Default Recording Mode. HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan24|089,annual_sowthistle,highfert,Jan24,089,The spectral image is recorded in the Default Recording Mode. HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Jan24|090,annual_sowthistle,highfert,Jan24,090,The spectral image is recorded in the Default Recording Mode. HF AS,hfas,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Feb5|116,annual_sowthistle,highfert,Feb5,116,The spectral image is recorded in the Default Recording Mode. ASHF,ashf,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Feb5|117,annual_sowthistle,highfert,Feb5,117,The spectral image is recorded in the Default Recording Mode. ASHF,ashf,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Feb5|118,annual_sowthistle,highfert,Feb5,118,The spectral image is recorded in the Default Recording Mode. ASHF,ashf,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Feb5|119,annual_sowthistle,highfert,Feb5,119,The spectral image is recorded in the Default Recording Mode. ASHF,ashf,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Feb5|120,annual_sowthistle,highfert,Feb5,120,The spectral image is recorded in the Default Recording Mode. ASHF,ashf,annual_sowthistle,highfert,True
+annual_sowthistle|highfert|Feb5|121,annual_sowthistle,highfert,Feb5,121,The spectral image is recorded in the Default Recording Mode. ASHF,ashf,annual_sowthistle,highfert,True
+annual_sowthistle|lowfert|Jan6|021,annual_sowthistle,lowfert,Jan6,021,The spectral image is recorded in the Default Recording Mode.LF AS,lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan6|023,annual_sowthistle,lowfert,Jan6,023,The spectral image is recorded in the Default Recording Mode. lf AS,lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan6|024,annual_sowthistle,lowfert,Jan6,024,The spectral image is recorded in the Default Recording Mode LF AS,lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan6|025,annual_sowthistle,lowfert,Jan6,025,The spectral image is recorded in the Default Recording Mode. LF AS,lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan6|026,annual_sowthistle,lowfert,Jan6,026,"The spectral image is recorded in the Default Recording Mode,LF AS",lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan6|027,annual_sowthistle,lowfert,Jan6,027,"The spectral image is recorded in the Default Recording Mode, LF AS",lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan9|044,annual_sowthistle,lowfert,Jan9,044,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|lowfert|Jan9|045,annual_sowthistle,lowfert,Jan9,045,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|lowfert|Jan9|046,annual_sowthistle,lowfert,Jan9,046,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|lowfert|Jan9|047,annual_sowthistle,lowfert,Jan9,047,The spectral image is recorded in the Default Recording Mode  SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|lowfert|Jan9|048,annual_sowthistle,lowfert,Jan9,048,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|lowfert|Jan9|049,annual_sowthistle,lowfert,Jan9,049,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|lowfert|Jan15|065,annual_sowthistle,lowfert,Jan15,065,The spectral image is recorded in the Default Recording Mode. LFAS,lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan15|066,annual_sowthistle,lowfert,Jan15,066,The spectral image is recorded in the Default Recording Mode. LFAS,lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan15|067,annual_sowthistle,lowfert,Jan15,067,The spectral image is recorded in the Default Recording Mode. SAS,sas,annual_sowthistle,standard,False
+annual_sowthistle|lowfert|Jan15|068,annual_sowthistle,lowfert,Jan15,068,The spectral image is recorded in the Default Recording Mode. LFAS,lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan15|069,annual_sowthistle,lowfert,Jan15,069,The spectral image is recorded in the Default Recording Mode.LFAS,lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan15|070,annual_sowthistle,lowfert,Jan15,070,The spectral image is recorded in the Default Recording ModeLfAS,lfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan24|079,annual_sowthistle,lowfert,Jan24,079,The spectral image is recorded in the Default Recording Mode. NF STD,nfstd,,,
+annual_sowthistle|lowfert|Jan24|080,annual_sowthistle,lowfert,Jan24,080,The spectral image is recorded in the Default Recording Mode. NF AS,nfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan24|081,annual_sowthistle,lowfert,Jan24,081,The spectral image is recorded in the Default Recording Mode. NF AS,nfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan24|082,annual_sowthistle,lowfert,Jan24,082,The spectral image is recorded in the Default Recording Mode. NF AS,nfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan24|083,annual_sowthistle,lowfert,Jan24,083,The spectral image is recorded in the Default Recording Mode. NF AS,nfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Jan24|084,annual_sowthistle,lowfert,Jan24,084,The spectral image is recorded in the Default Recording Mode. NF AS,nfas,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Feb5|109,annual_sowthistle,lowfert,Feb5,109,The spectral image is recorded in the Default Recording Mode. AS NF,asnf,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Feb5|110,annual_sowthistle,lowfert,Feb5,110,The spectral image is recorded in the Default Recording Mode. AS NF,asnf,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Feb5|111,annual_sowthistle,lowfert,Feb5,111,The spectral image is recorded in the Default Recording Mode. AS NF,asnf,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Feb5|113,annual_sowthistle,lowfert,Feb5,113,The spectral image is recorded in the Default Recording Mode. AS NF,asnf,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Feb5|114,annual_sowthistle,lowfert,Feb5,114,The spectral image is recorded in the Default Recording Mode. ASNF,asnf,annual_sowthistle,lowfert,True
+annual_sowthistle|lowfert|Feb5|115,annual_sowthistle,lowfert,Feb5,115,The spectral image is recorded in the Default Recording Mode. ASNF,asnf,annual_sowthistle,lowfert,True
+annual_sowthistle|overwater|Jan6|020,annual_sowthistle,overwater,Jan6,020,The spectral image is recorded in the Default Recording Mode. Overwatered AS,overwateredas,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan6|021,annual_sowthistle,overwater,Jan6,021,The spectral image is recorded in the Default Recording Mode. Overwater AS,overwateras,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan6|022,annual_sowthistle,overwater,Jan6,022,The spectral image is recorded in the Default Recording Mode. Overwater AS,overwateras,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan6|023,annual_sowthistle,overwater,Jan6,023,The spectral image is recorded in the Default Recording Mode. OW AS,owas,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan6|024,annual_sowthistle,overwater,Jan6,024,The spectral image is recorded in the Default Recording Mode. OW AS,owas,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan6|025,annual_sowthistle,overwater,Jan6,025,The spectral image is recorded in the Default Recording Mode. OW AS,owas,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan9|030,annual_sowthistle,overwater,Jan9,030,The spectral image is recorded in the Default Recording Mode. AS OW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan9|031,annual_sowthistle,overwater,Jan9,031,The spectral image is recorded in the Default Recording Mode. AS OW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan9|032,annual_sowthistle,overwater,Jan9,032,The spectral image is recorded in the Default Recording Mode. AS OW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan9|033,annual_sowthistle,overwater,Jan9,033,The spectral image is recorded in the Default Recording Mode. AST OW4,astow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan9|034,annual_sowthistle,overwater,Jan9,034,The spectral image is recorded in the Default Recording Mode. AST OW6,astow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan9|035,annual_sowthistle,overwater,Jan9,035,The spectral image is recorded in the Default Recording Mode. AST OW5,astow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan15|057,annual_sowthistle,overwater,Jan15,057,The spectral image is recorded in the Default Recording Mode. AS OW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan15|058,annual_sowthistle,overwater,Jan15,058,The spectral image is recorded in the Default Recording Mode. AS OW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan15|059,annual_sowthistle,overwater,Jan15,059,The spectral image is recorded in the Default Recording Mode. AS OW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan15|060,annual_sowthistle,overwater,Jan15,060,The spectral image is recorded in the Default Recording Mode. AS OW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan15|061,annual_sowthistle,overwater,Jan15,061,The spectral image is recorded in the Default Recording Mode. AS OW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan15|062,annual_sowthistle,overwater,Jan15,062,The spectral image is recorded in the Default Recording Mode. AS OW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan24|098,annual_sowthistle,overwater,Jan24,098,The spectral image is recorded in the Default Recording Mode. OWAS,owas,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan24|099,annual_sowthistle,overwater,Jan24,099,The spectral image is recorded in the Default Recording Mode. OWAS,owas,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan24|100,annual_sowthistle,overwater,Jan24,100,The spectral image is recorded in the Default Recording Mode. OWAS,owas,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan24|101,annual_sowthistle,overwater,Jan24,101,The spectral image is recorded in the Default Recording Mode. OWAS,owas,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan24|102,annual_sowthistle,overwater,Jan24,102,The spectral image is recorded in the Default Recording Mode. OWAS,owas,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Jan24|103,annual_sowthistle,overwater,Jan24,103,The spectral image is recorded in the Default Recording Mode. OWAS,owas,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Feb5|128,annual_sowthistle,overwater,Feb5,128,The spectral image is recorded in the Default Recording Mode. ASOW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Feb5|129,annual_sowthistle,overwater,Feb5,129,The spectral image is recorded in the Default Recording Mode. ASOW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Feb5|130,annual_sowthistle,overwater,Feb5,130,The spectral image is recorded in the Default Recording Mode. ASOW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Feb5|131,annual_sowthistle,overwater,Feb5,131,The spectral image is recorded in the Default Recording Mode. ASOW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Feb5|132,annual_sowthistle,overwater,Feb5,132,The spectral image is recorded in the Default Recording Mode. ASOW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|overwater|Feb5|133,annual_sowthistle,overwater,Feb5,133,The spectral image is recorded in the Default Recording Mode. ASOW,asow,annual_sowthistle,overwater,True
+annual_sowthistle|standard|Jan6|013,annual_sowthistle,standard,Jan6,013,"The spectral image is recorded in the Default Recording Mode, and is standard annual sowthistle.",standardannualsowthistle,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan6|015,annual_sowthistle,standard,Jan6,015,"The spectral image is recorded in the Default Recording Mode, and standard annual sowthistle.",standardannualsowthistle,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan6|016,annual_sowthistle,standard,Jan6,016,"The spectral image is recorded in the Default Recording Mode, standard AS",standardas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan6|017,annual_sowthistle,standard,Jan6,017,"The spectral image is recorded in the Default Recording Mode, std AS.",stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan6|018,annual_sowthistle,standard,Jan6,018,"The spectral image is recorded in the Default Recording Mode, std AS.",stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan6|020,annual_sowthistle,standard,Jan6,020,"The spectral image is recorded in the Default Recording Mode, std AS",stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan9|038,annual_sowthistle,standard,Jan9,038,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan9|039,annual_sowthistle,standard,Jan9,039,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan9|040,annual_sowthistle,standard,Jan9,040,SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan9|041,annual_sowthistle,standard,Jan9,041,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan9|042,annual_sowthistle,standard,Jan9,042,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan9|043,annual_sowthistle,standard,Jan9,043,The spectral image is recorded in the Default Recording Mode SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan15|059,annual_sowthistle,standard,Jan15,059,The spectral image is recorded in the Default Recording Mode. SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan15|060,annual_sowthistle,standard,Jan15,060,The spectral image is recorded in the Default Recording Mode.SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan15|061,annual_sowthistle,standard,Jan15,061,The spectral image is recorded in the Default Recording Mode. SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan15|062,annual_sowthistle,standard,Jan15,062,The spectral image is recorded in the Default Recording Mode. SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan15|063,annual_sowthistle,standard,Jan15,063,The spectral image is recorded in the Default Recording Mode. SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan15|064,annual_sowthistle,standard,Jan15,064,The spectral image is recorded in the Default Recording Mode. SAS,sas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan24|073,annual_sowthistle,standard,Jan24,073,The spectral image is recorded in the Default Recording Mode. STD AS,stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan24|074,annual_sowthistle,standard,Jan24,074,The spectral image is recorded in the Default Recording Mode. STD AS,stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan24|075,annual_sowthistle,standard,Jan24,075,The spectral image is recorded in the Default Recording Mode. STD AS,stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan24|076,annual_sowthistle,standard,Jan24,076,The spectral image is recorded in the Default Recording Mode. STD AS,stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan24|077,annual_sowthistle,standard,Jan24,077,The spectral image is recorded in the Default Recording Mode. STD AS,stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Jan24|078,annual_sowthistle,standard,Jan24,078,The spectral image is recorded in the Default Recording Mode. STD AS,stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Feb5|103,annual_sowthistle,standard,Feb5,103,The spectral image is recorded in the Default Recording Mode. STD AS,stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Feb5|104,annual_sowthistle,standard,Feb5,104,The spectral image is recorded in the Default Recording Mode. STD AS,stdas,annual_sowthistle,standard,True
+annual_sowthistle|standard|Feb5|105,annual_sowthistle,standard,Feb5,105,The spectral image is recorded in the Default Recording Mode. AS STD,asstd,annual_sowthistle,standard,True
+annual_sowthistle|standard|Feb5|106,annual_sowthistle,standard,Feb5,106,The spectral image is recorded in the Default Recording Mode. AS STD,asstd,annual_sowthistle,standard,True
+annual_sowthistle|standard|Feb5|107,annual_sowthistle,standard,Feb5,107,The spectral image is recorded in the Default Recording Mode. AS STD,asstd,annual_sowthistle,standard,True
+annual_sowthistle|standard|Feb5|108,annual_sowthistle,standard,Feb5,108,The spectral image is recorded in the Default Recording Mode. AS STD,asstd,annual_sowthistle,standard,True
+little_mallow|drought|Jan24|078,little_mallow,drought,Jan24,078,DLM,dlm,little_mallow,drought,True
+little_mallow|drought|Jan24|080,little_mallow,drought,Jan24,080,DLM,dlm,little_mallow,drought,True
+little_mallow|drought|Jan24|081,little_mallow,drought,Jan24,081,DLM,dlm,little_mallow,drought,True
+little_mallow|drought|Jan24|082,little_mallow,drought,Jan24,082,DLM,dlm,little_mallow,drought,True
+little_mallow|drought|Jan24|083,little_mallow,drought,Jan24,083,DLM,dlm,little_mallow,drought,True
+little_mallow|drought|Jan24|084,little_mallow,drought,Jan24,084,DLM,dlm,little_mallow,drought,True
+little_mallow|drought|Feb5|139,little_mallow,drought,Feb5,139,The spectral image is recorded in the Default Recording Mode. LMD,lmd,little_mallow,drought,True
+little_mallow|drought|Feb5|140,little_mallow,drought,Feb5,140,The spectral image is recorded in the Default Recording Mode. LMD,lmd,little_mallow,drought,True
+little_mallow|drought|Feb5|141,little_mallow,drought,Feb5,141,The spectral image is recorded in the Default Recording Mode. LMD,lmd,little_mallow,drought,True
+little_mallow|drought|Feb5|142,little_mallow,drought,Feb5,142,The spectral image is recorded in the Default Recording Mode. LMD,lmd,little_mallow,drought,True
+little_mallow|drought|Feb5|143,little_mallow,drought,Feb5,143,The spectral image is recorded in the Default Recording Mode. LMD,lmd,little_mallow,drought,True
+little_mallow|drought|Feb5|144,little_mallow,drought,Feb5,144,The spectral image is recorded in the Default Recording Mode. LMD,lmd,little_mallow,drought,True
+little_mallow|drought|Mar4|153,little_mallow,drought,Mar4,153,DLM,dlm,little_mallow,drought,True
+little_mallow|drought|Mar4|154,little_mallow,drought,Mar4,154,Dlm,dlm,little_mallow,drought,True
+little_mallow|drought|Mar4|155,little_mallow,drought,Mar4,155,dlm,dlm,little_mallow,drought,True
+little_mallow|drought|Mar4|156,little_mallow,drought,Mar4,156,Dlm,dlm,little_mallow,drought,True
+little_mallow|drought|Mar4|157,little_mallow,drought,Mar4,157,dlm,dlm,little_mallow,drought,True
+little_mallow|drought|Mar4|158,little_mallow,drought,Mar4,158,Dlm,dlm,little_mallow,drought,True
+little_mallow|highfert|Jan24|097,little_mallow,highfert,Jan24,097,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Jan24|098,little_mallow,highfert,Jan24,098,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Jan24|099,little_mallow,highfert,Jan24,099,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Jan24|100,little_mallow,highfert,Jan24,100,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Jan24|101,little_mallow,highfert,Jan24,101,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Jan24|102,little_mallow,highfert,Jan24,102,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Feb5|147,little_mallow,highfert,Feb5,147,The spectral image is recorded in the Default Recording Mode. LMHF,lmhf,little_mallow,highfert,True
+little_mallow|highfert|Feb5|148,little_mallow,highfert,Feb5,148,The spectral image is recorded in the Default Recording Mode. LMHF,lmhf,little_mallow,highfert,True
+little_mallow|highfert|Feb5|149,little_mallow,highfert,Feb5,149,The spectral image is recorded in the Default Recording Mode. LMHF,lmhf,little_mallow,highfert,True
+little_mallow|highfert|Feb5|150,little_mallow,highfert,Feb5,150,The spectral image is recorded in the Default Recording Mode. LMHF,lmhf,little_mallow,highfert,True
+little_mallow|highfert|Feb5|151,little_mallow,highfert,Feb5,151,The spectral image is recorded in the Default Recording Mode. LMHF,lmhf,little_mallow,highfert,True
+little_mallow|highfert|Feb5|152,little_mallow,highfert,Feb5,152,The spectral image is recorded in the Default Recording Mode. LMHF,lmhf,little_mallow,highfert,True
+little_mallow|highfert|Mar4|154,little_mallow,highfert,Mar4,154,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Mar4|155,little_mallow,highfert,Mar4,155,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Mar4|156,little_mallow,highfert,Mar4,156,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Mar4|157,little_mallow,highfert,Mar4,157,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Mar4|158,little_mallow,highfert,Mar4,158,HFLM,hflm,little_mallow,highfert,True
+little_mallow|highfert|Mar4|159,little_mallow,highfert,Mar4,159,HFLM,hflm,little_mallow,highfert,True
+little_mallow|lowfert|Jan24|091,little_mallow,lowfert,Jan24,091,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Jan24|092,little_mallow,lowfert,Jan24,092,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Jan24|093,little_mallow,lowfert,Jan24,093,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Jan24|094,little_mallow,lowfert,Jan24,094,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Jan24|095,little_mallow,lowfert,Jan24,095,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Jan24|096,little_mallow,lowfert,Jan24,096,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Feb5|153,little_mallow,lowfert,Feb5,153,The spectral image is recorded in the Default Recording Mode. LMNF,lmnf,little_mallow,lowfert,True
+little_mallow|lowfert|Feb5|154,little_mallow,lowfert,Feb5,154,The spectral image is recorded in the Default Recording Mode. LMNF,lmnf,little_mallow,lowfert,True
+little_mallow|lowfert|Feb5|155,little_mallow,lowfert,Feb5,155,The spectral image is recorded in the Default Recording Mode. LMNF,lmnf,little_mallow,lowfert,True
+little_mallow|lowfert|Feb5|156,little_mallow,lowfert,Feb5,156,The spectral image is recorded in the Default Recording Mode. LMNF,lmnf,little_mallow,lowfert,True
+little_mallow|lowfert|Feb5|158,little_mallow,lowfert,Feb5,158,The spectral image is recorded in the Default Recording Mode. LMNF,lmnf,little_mallow,lowfert,True
+little_mallow|lowfert|Feb5|159,little_mallow,lowfert,Feb5,159,The spectral image is recorded in the Default Recording Mode. LMNF,lmnf,little_mallow,lowfert,True
+little_mallow|lowfert|Mar4|140,little_mallow,lowfert,Mar4,140,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Mar4|142,little_mallow,lowfert,Mar4,142,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Mar4|143,little_mallow,lowfert,Mar4,143,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Mar4|144,little_mallow,lowfert,Mar4,144,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Mar4|145,little_mallow,lowfert,Mar4,145,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|lowfert|Mar4|146,little_mallow,lowfert,Mar4,146,LFLM,lflm,little_mallow,lowfert,True
+little_mallow|overwater|Jan24|073,little_mallow,overwater,Jan24,073,LMOW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Jan24|074,little_mallow,overwater,Jan24,074,LMOW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Jan24|075,little_mallow,overwater,Jan24,075,LM OW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Jan24|076,little_mallow,overwater,Jan24,076,LM OW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Jan24|077,little_mallow,overwater,Jan24,077,LM OW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Jan24|079,little_mallow,overwater,Jan24,079,LM OW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Feb5|134,little_mallow,overwater,Feb5,134,The spectral image is recorded in the Default Recording Mode. LMOW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Feb5|135,little_mallow,overwater,Feb5,135,The spectral image is recorded in the Default Recording Mode. LMOW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Feb5|136,little_mallow,overwater,Feb5,136,The spectral image is recorded in the Default Recording Mode. LMOW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Feb5|137,little_mallow,overwater,Feb5,137,The spectral image is recorded in the Default Recording Mode. LMOW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Feb5|138,little_mallow,overwater,Feb5,138,The spectral image is recorded in the Default Recording Mode. LMOW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Feb5|146,little_mallow,overwater,Feb5,146,The spectral image is recorded in the Default Recording Mode. LMOW,lmow,little_mallow,overwater,True
+little_mallow|overwater|Mar4|159,little_mallow,overwater,Mar4,159,owm,owm,little_mallow,overwater,True
+little_mallow|overwater|Mar4|160,little_mallow,overwater,Mar4,160,owm,owm,little_mallow,overwater,True
+little_mallow|overwater|Mar4|161,little_mallow,overwater,Mar4,161,Owm,owm,little_mallow,overwater,True
+little_mallow|overwater|Mar4|162,little_mallow,overwater,Mar4,162,owm,owm,little_mallow,overwater,True
+little_mallow|overwater|Mar4|163,little_mallow,overwater,Mar4,163,Owm,owm,little_mallow,overwater,True
+little_mallow|overwater|Mar4|164,little_mallow,overwater,Mar4,164,owm,owm,little_mallow,overwater,True
+little_mallow|standard|Jan24|085,little_mallow,standard,Jan24,085,SLM,slm,little_mallow,standard,True
+little_mallow|standard|Jan24|086,little_mallow,standard,Jan24,086,SLM,slm,little_mallow,standard,True
+little_mallow|standard|Jan24|087,little_mallow,standard,Jan24,087,SLM,slm,little_mallow,standard,True
+little_mallow|standard|Jan24|088,little_mallow,standard,Jan24,088,SLM,slm,little_mallow,standard,True
+little_mallow|standard|Jan24|089,little_mallow,standard,Jan24,089,SLM,slm,little_mallow,standard,True
+little_mallow|standard|Jan24|090,little_mallow,standard,Jan24,090,Slm,slm,little_mallow,standard,True
+little_mallow|standard|Feb5|160,little_mallow,standard,Feb5,160,The spectral image is recorded in the Default Recording Mode. LM STD,lmstd,little_mallow,standard,True
+little_mallow|standard|Feb5|161,little_mallow,standard,Feb5,161,The spectral image is recorded in the Default Recording Mode. LM STD,lmstd,little_mallow,standard,True
+little_mallow|standard|Feb5|162,little_mallow,standard,Feb5,162,The spectral image is recorded in the Default Recording Mode. LM STD,lmstd,little_mallow,standard,True
+little_mallow|standard|Feb5|163,little_mallow,standard,Feb5,163,The spectral image is recorded in the Default Recording Mode. LMSTD,lmstd,little_mallow,standard,True
+little_mallow|standard|Feb5|164,little_mallow,standard,Feb5,164,The spectral image is recorded in the Default Recording Mode. LMSTD,lmstd,little_mallow,standard,True
+little_mallow|standard|Feb5|165,little_mallow,standard,Feb5,165,The spectral image is recorded in the Default Recording Mode. LMSTD,lmstd,little_mallow,standard,True
+little_mallow|standard|Mar4|134,little_mallow,standard,Mar4,134,SLM,slm,little_mallow,standard,True
+little_mallow|standard|Mar4|135,little_mallow,standard,Mar4,135,"S
+LM",slm,little_mallow,standard,True
+little_mallow|standard|Mar4|136,little_mallow,standard,Mar4,136,SLM,slm,little_mallow,standard,True
+little_mallow|standard|Mar4|137,little_mallow,standard,Mar4,137,SLM,slm,little_mallow,standard,True
+little_mallow|standard|Mar4|138,little_mallow,standard,Mar4,138,SLM,slm,little_mallow,standard,True
+little_mallow|standard|Mar4|139,little_mallow,standard,Mar4,139,SLM,slm,little_mallow,standard,True

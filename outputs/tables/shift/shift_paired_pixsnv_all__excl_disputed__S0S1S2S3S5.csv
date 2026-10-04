@@ -1,0 +1,13 @@
+rep,task,direction,contrast,delta,lo,hi,p_le_0,n_boot
+pixsnv_all__excl_disputed__S0S1S2S3S5,binary,AS->LM,species_shift_S1_to_S2,-0.14583333333333337,-0.21568627450980393,-0.08653846153846156,1.0,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,binary,AS->LM,date_removal_S2_to_S3,0.0,0.0,0.0,1.0,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,binary,AS->LM,temporal_S0_to_S1,0.01041666666666663,-0.14584952945990184,0.17238437861727868,0.465,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,binary,LM->AS,species_shift_S1_to_S2,-0.14583333333333337,-0.2900212418300654,0.0,0.9755,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,binary,LM->AS,date_removal_S2_to_S3,0.0,-0.039999999999999925,0.04081632653061218,0.598,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,binary,LM->AS,temporal_S0_to_S1,-0.04166666666666663,-0.21111111111111114,0.11490683229813659,0.7065,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,five_way,AS->LM,species_shift_S1_to_S2,-0.06666666666666668,-0.18023840852130324,0.03567384004883996,0.887,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,five_way,AS->LM,date_removal_S2_to_S3,-0.04999999999999996,-0.1115681818181818,0.0,1.0,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,five_way,AS->LM,temporal_S0_to_S1,-0.09999999999999998,-0.22365773809523817,0.027892857142857108,0.941,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,five_way,LM->AS,species_shift_S1_to_S2,-0.2833333333333334,-0.3938335667600374,-0.17004406051464904,1.0,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,five_way,LM->AS,date_removal_S2_to_S3,-0.08333333333333331,-0.17574621212121216,0.009101731601731547,0.9555,2000
+pixsnv_all__excl_disputed__S0S1S2S3S5,five_way,LM->AS,temporal_S0_to_S1,-0.016666666666666607,-0.11711839263677488,0.0788120497923129,0.636,2000

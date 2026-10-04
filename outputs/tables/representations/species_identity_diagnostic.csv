@@ -1,0 +1,16 @@
+rep,n_features,species_bacc_leave_one_shared_date_out
+mean_spectrum,201,0.825
+dist_mean,201,0.9666666666666666
+pixsnv_mean,201,0.8166666666666667
+dist_meanstd,402,0.8916666666666666
+dist_quantile,1206,0.9333333333333333
+dist_all,1608,0.9333333333333333
+pixsnv_all,1608,0.8666666666666667
+index_dist,40,0.6083333333333333
+probe_wbi,2,0.5
+probe_wbi_ndwi,4,0.7916666666666667
+morph,13,0.775
+texture,36,0.9416666666666667
+spatial,49,0.8583333333333333
+dist_all+spatial,1657,0.95
+mean+index_dist+spatial,290,0.975

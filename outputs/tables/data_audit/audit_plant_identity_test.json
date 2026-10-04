@@ -1,0 +1,8 @@
+{
+  "statistic_mean_dist_diff_minus_same": 0.0162872464957311,
+  "null_mean": 2.7742766562162345e-05,
+  "null_sd": 0.011021712521357004,
+  "p_value_one_sided": 0.06996501749125437,
+  "n_perm": 2000,
+  "interpretation": "no evidence that imaging order encodes a persistent plant identity"
+}

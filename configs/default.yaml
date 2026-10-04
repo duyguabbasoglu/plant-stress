@@ -1,0 +1,29 @@
+# Study configuration, read by plant_stress.utils.common.
+# Protocol definitions and the classifier grid live in code
+# (src/plant_stress/evaluation/protocols.py) and are documented in docs/METHODOLOGY.md.
+seed: 20260914
+
+primary_dataset:
+  name: annual sowthistle + little mallow abiotic-stress handheld HSI
+  zenodo_doi: 10.5281/zenodo.17398082
+  article_doi: 10.1016/j.dib.2026.112858
+  # Licence of the Zenodo dataset record (verified against the Zenodo and DataCite APIs).
+  # The Data in Brief article is separately licensed CC BY-NC-ND 4.0; see article_licence.
+  licence: CC BY 4.0
+  article_licence: CC BY-NC-ND 4.0
+  # Single 43.2 GB ZIP; members are range-fetched, never the whole archive.
+  url: https://zenodo.org/api/records/17398082/files/HSI-annual-sowthistle-little-mallow.zip/content
+  archive_size_bytes: 43153956305
+  # calendar dates on which both species were imaged (S2/S3 protocols)
+  shared_dates: ["2025-01-24", "2025-02-05"]
+
+external_dataset:
+  name: potato water-deficit / nematode HSI (true plant IDs)
+  zenodo_doi: 10.5281/zenodo.14267877
+  # Lapajne et al. (2025) Plant Phenomics 7(4):100127 - the paper that analyses this
+  # experiment and names this Zenodo record in its data-availability statement.
+  # Not 10.3390/plants13141918, which is a different potato experiment (Zenodo 7936850).
+  article_doi: 10.1016/j.plaphe.2025.100127
+  licence: CC BY 4.0
+  url: https://zenodo.org/api/records/14267877/files/data.zip/content
+  md5: d58ff1f583201853e49f781d916d3e1a

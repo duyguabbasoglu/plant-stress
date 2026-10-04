@@ -1,0 +1,1847 @@
+dataset,scope,term,wavelength_nm,ss_fraction
+weeds,annual_sowthistle,session,403.09,0.17211720567411504
+weeds,annual_sowthistle,session,405.97,0.11646936620510326
+weeds,annual_sowthistle,session,408.85,0.0860271164204146
+weeds,annual_sowthistle,session,411.74,0.07112574180089179
+weeds,annual_sowthistle,session,414.63,0.06051892325512467
+weeds,annual_sowthistle,session,417.52,0.05372292879059095
+weeds,annual_sowthistle,session,420.4,0.047868510052788776
+weeds,annual_sowthistle,session,423.29,0.04558806786407272
+weeds,annual_sowthistle,session,426.19,0.042684073042042275
+weeds,annual_sowthistle,session,429.08,0.04116398573275422
+weeds,annual_sowthistle,session,431.97,0.040274709783268206
+weeds,annual_sowthistle,session,434.87,0.04335511352655708
+weeds,annual_sowthistle,session,437.76,0.03990158410325124
+weeds,annual_sowthistle,session,440.66,0.035912229757074414
+weeds,annual_sowthistle,session,443.56,0.034926469626442226
+weeds,annual_sowthistle,session,446.45,0.034044083574065756
+weeds,annual_sowthistle,session,449.35,0.03470824797225461
+weeds,annual_sowthistle,session,452.25,0.03581950323846939
+weeds,annual_sowthistle,session,455.16,0.03903542203312856
+weeds,annual_sowthistle,session,458.06,0.04411376457686366
+weeds,annual_sowthistle,session,460.96,0.05045169884618297
+weeds,annual_sowthistle,session,463.87,0.055327895330627985
+weeds,annual_sowthistle,session,466.77,0.06017230306826925
+weeds,annual_sowthistle,session,469.68,0.06390327250028362
+weeds,annual_sowthistle,session,472.59,0.06806554709247523
+weeds,annual_sowthistle,session,475.5,0.06973560055087685
+weeds,annual_sowthistle,session,478.41,0.07086734520474888
+weeds,annual_sowthistle,session,481.32,0.07013690293232615
+weeds,annual_sowthistle,session,484.23,0.0695559433753125
+weeds,annual_sowthistle,session,487.14,0.06663560248151305
+weeds,annual_sowthistle,session,490.06,0.0644797254031499
+weeds,annual_sowthistle,session,492.97,0.06002790399617889
+weeds,annual_sowthistle,session,495.89,0.05490147916100062
+weeds,annual_sowthistle,session,498.8,0.046967026067666603
+weeds,annual_sowthistle,session,501.72,0.036040238624212656
+weeds,annual_sowthistle,session,504.64,0.020345535972781915
+weeds,annual_sowthistle,session,507.56,0.008974484777234242
+weeds,annual_sowthistle,session,510.48,0.02436210088092115
+weeds,annual_sowthistle,session,513.4,0.09555554763774948
+weeds,annual_sowthistle,session,516.33,0.21039497491253098
+weeds,annual_sowthistle,session,519.25,0.3159009175184941
+weeds,annual_sowthistle,session,522.18,0.4036549091193188
+weeds,annual_sowthistle,session,525.1,0.48937789752162825
+weeds,annual_sowthistle,session,528.03,0.5499805412168637
+weeds,annual_sowthistle,session,530.96,0.6047199782040913
+weeds,annual_sowthistle,session,533.89,0.6403074189887938
+weeds,annual_sowthistle,session,536.82,0.660829838688855
+weeds,annual_sowthistle,session,539.75,0.66819453215941
+weeds,annual_sowthistle,session,542.68,0.6697350915650189
+weeds,annual_sowthistle,session,545.62,0.666898941315025
+weeds,annual_sowthistle,session,548.55,0.6638513939158119
+weeds,annual_sowthistle,session,551.49,0.6582576265965306
+weeds,annual_sowthistle,session,554.43,0.6528282183968094
+weeds,annual_sowthistle,session,557.36,0.6465543132002047
+weeds,annual_sowthistle,session,560.3,0.6400786091709244
+weeds,annual_sowthistle,session,563.24,0.6319329562528898
+weeds,annual_sowthistle,session,566.18,0.6204175263461674
+weeds,annual_sowthistle,session,569.12,0.6048207739985683
+weeds,annual_sowthistle,session,572.07,0.5845297659661253
+weeds,annual_sowthistle,session,575.01,0.5667934802839202
+weeds,annual_sowthistle,session,577.96,0.5468931511811691
+weeds,annual_sowthistle,session,580.9,0.5283578737047447
+weeds,annual_sowthistle,session,583.85,0.5033094196218485
+weeds,annual_sowthistle,session,586.8,0.4755944956497252
+weeds,annual_sowthistle,session,589.75,0.43668476424858527
+weeds,annual_sowthistle,session,592.7,0.381382757832798
+weeds,annual_sowthistle,session,595.65,0.306019662104949
+weeds,annual_sowthistle,session,598.6,0.20899568263005536
+weeds,annual_sowthistle,session,601.55,0.11965675647145743
+weeds,annual_sowthistle,session,604.51,0.06217376613236613
+weeds,annual_sowthistle,session,607.46,0.05387486352222178
+weeds,annual_sowthistle,session,610.42,0.07669496849986578
+weeds,annual_sowthistle,session,613.38,0.10768827853189578
+weeds,annual_sowthistle,session,616.34,0.1486179662052919
+weeds,annual_sowthistle,session,619.3,0.18690681032092438
+weeds,annual_sowthistle,session,622.26,0.2200739632309997
+weeds,annual_sowthistle,session,625.22,0.24416760085323916
+weeds,annual_sowthistle,session,628.18,0.2629378652156553
+weeds,annual_sowthistle,session,631.15,0.2718072476830646
+weeds,annual_sowthistle,session,634.11,0.2803114808479686
+weeds,annual_sowthistle,session,637.08,0.28825440951245684
+weeds,annual_sowthistle,session,640.04,0.3012957219092732
+weeds,annual_sowthistle,session,643.01,0.32079255923184585
+weeds,annual_sowthistle,session,645.98,0.34478871287790536
+weeds,annual_sowthistle,session,648.95,0.3705175959939411
+weeds,annual_sowthistle,session,651.92,0.3978683591831565
+weeds,annual_sowthistle,session,654.89,0.42097880209631955
+weeds,annual_sowthistle,session,657.87,0.43759647154095715
+weeds,annual_sowthistle,session,660.84,0.45044036171152935
+weeds,annual_sowthistle,session,663.81,0.46845419891768303
+weeds,annual_sowthistle,session,666.79,0.492900636052593
+weeds,annual_sowthistle,session,669.77,0.5197946643023115
+weeds,annual_sowthistle,session,672.75,0.5412082305013366
+weeds,annual_sowthistle,session,675.73,0.5566304872631804
+weeds,annual_sowthistle,session,678.71,0.562864450269655
+weeds,annual_sowthistle,session,681.69,0.5628716894479374
+weeds,annual_sowthistle,session,684.67,0.5570319043778131
+weeds,annual_sowthistle,session,687.65,0.5248909642594369
+weeds,annual_sowthistle,session,690.64,0.4681051120608775
+weeds,annual_sowthistle,session,693.62,0.39794584975837616
+weeds,annual_sowthistle,session,696.61,0.3277417500638067
+weeds,annual_sowthistle,session,699.6,0.27882404171127834
+weeds,annual_sowthistle,session,702.58,0.2333215262122345
+weeds,annual_sowthistle,session,705.57,0.19872987956378968
+weeds,annual_sowthistle,session,708.57,0.16881571544523793
+weeds,annual_sowthistle,session,711.56,0.1534318028582716
+weeds,annual_sowthistle,session,714.55,0.14794644810990748
+weeds,annual_sowthistle,session,717.54,0.15330290257279577
+weeds,annual_sowthistle,session,720.54,0.17260443163666903
+weeds,annual_sowthistle,session,723.53,0.1966485482423487
+weeds,annual_sowthistle,session,726.53,0.2343434162351329
+weeds,annual_sowthistle,session,729.53,0.2716800266664503
+weeds,annual_sowthistle,session,732.53,0.3192799922991871
+weeds,annual_sowthistle,session,735.53,0.3587318820285376
+weeds,annual_sowthistle,session,738.53,0.37533156577091853
+weeds,annual_sowthistle,session,741.53,0.3774998668519395
+weeds,annual_sowthistle,session,744.53,0.36891323484060656
+weeds,annual_sowthistle,session,747.54,0.3463304971939662
+weeds,annual_sowthistle,session,750.54,0.31854991035803876
+weeds,annual_sowthistle,session,753.55,0.2936454101457507
+weeds,annual_sowthistle,session,756.56,0.2658989467321417
+weeds,annual_sowthistle,session,759.56,0.24652761709517074
+weeds,annual_sowthistle,session,762.57,0.26573282337179455
+weeds,annual_sowthistle,session,765.58,0.27066669243445723
+weeds,annual_sowthistle,session,768.6,0.2464782295014549
+weeds,annual_sowthistle,session,771.61,0.20787749801083502
+weeds,annual_sowthistle,session,774.62,0.18200255711990496
+weeds,annual_sowthistle,session,777.64,0.1578132832584245
+weeds,annual_sowthistle,session,780.65,0.13967026546644998
+weeds,annual_sowthistle,session,783.67,0.13195685922343428
+weeds,annual_sowthistle,session,786.68,0.126920026997902
+weeds,annual_sowthistle,session,789.7,0.12716211373899308
+weeds,annual_sowthistle,session,792.72,0.11847162957949105
+weeds,annual_sowthistle,session,795.74,0.10576354036343777
+weeds,annual_sowthistle,session,798.77,0.10515388911122729
+weeds,annual_sowthistle,session,801.79,0.09073365191949102
+weeds,annual_sowthistle,session,804.81,0.08926894651275082
+weeds,annual_sowthistle,session,807.84,0.07814741486367334
+weeds,annual_sowthistle,session,810.86,0.08249055742712703
+weeds,annual_sowthistle,session,813.89,0.0693408436859419
+weeds,annual_sowthistle,session,816.92,0.07076750398037682
+weeds,annual_sowthistle,session,819.95,0.0799818043702305
+weeds,annual_sowthistle,session,822.98,0.10638467348558713
+weeds,annual_sowthistle,session,826.01,0.10242042395898068
+weeds,annual_sowthistle,session,829.04,0.11986018820446055
+weeds,annual_sowthistle,session,832.07,0.12427822267438021
+weeds,annual_sowthistle,session,835.11,0.14501703655067205
+weeds,annual_sowthistle,session,838.14,0.1697615990501037
+weeds,annual_sowthistle,session,841.18,0.17526248643916997
+weeds,annual_sowthistle,session,844.22,0.1912590826658842
+weeds,annual_sowthistle,session,847.25,0.2020288459383804
+weeds,annual_sowthistle,session,850.29,0.20280870533072093
+weeds,annual_sowthistle,session,853.33,0.2267483252504056
+weeds,annual_sowthistle,session,856.37,0.2807128598007217
+weeds,annual_sowthistle,session,859.42,0.29394227245819143
+weeds,annual_sowthistle,session,862.46,0.3184901236881865
+weeds,annual_sowthistle,session,865.5,0.3332918619816313
+weeds,annual_sowthistle,session,868.55,0.3534543106135089
+weeds,annual_sowthistle,session,871.6,0.40589839289695856
+weeds,annual_sowthistle,session,874.64,0.42712323425932186
+weeds,annual_sowthistle,session,877.69,0.42612148705148367
+weeds,annual_sowthistle,session,880.74,0.4477136523519467
+weeds,annual_sowthistle,session,883.79,0.47978191708627815
+weeds,annual_sowthistle,session,886.84,0.47175488865958887
+weeds,annual_sowthistle,session,889.9,0.5235954160579291
+weeds,annual_sowthistle,session,892.95,0.5276048846278383
+weeds,annual_sowthistle,session,896.01,0.5344678773607054
+weeds,annual_sowthistle,session,899.06,0.46953255920950066
+weeds,annual_sowthistle,session,902.12,0.5438696133769018
+weeds,annual_sowthistle,session,905.18,0.5133636326655396
+weeds,annual_sowthistle,session,908.24,0.47510453027110033
+weeds,annual_sowthistle,session,911.3,0.41926471254209075
+weeds,annual_sowthistle,session,914.36,0.379138446678222
+weeds,annual_sowthistle,session,917.42,0.33036869119497525
+weeds,annual_sowthistle,session,920.48,0.2876253614400339
+weeds,annual_sowthistle,session,923.55,0.2842371168934415
+weeds,annual_sowthistle,session,926.61,0.31160336328193106
+weeds,annual_sowthistle,session,929.68,0.26749114192661405
+weeds,annual_sowthistle,session,932.74,0.27178149064169177
+weeds,annual_sowthistle,session,935.81,0.18905983371413831
+weeds,annual_sowthistle,session,938.88,0.19475209149150052
+weeds,annual_sowthistle,session,941.95,0.17636817127032217
+weeds,annual_sowthistle,session,945.02,0.14988129404890127
+weeds,annual_sowthistle,session,948.1,0.19437997415401947
+weeds,annual_sowthistle,session,951.17,0.18925366607907892
+weeds,annual_sowthistle,session,954.24,0.22296092686620508
+weeds,annual_sowthistle,session,957.32,0.1806395026063817
+weeds,annual_sowthistle,session,960.4,0.17873539298726224
+weeds,annual_sowthistle,session,963.47,0.15110352826965576
+weeds,annual_sowthistle,session,966.55,0.16633800923064818
+weeds,annual_sowthistle,session,969.63,0.15034926450080557
+weeds,annual_sowthistle,session,972.71,0.17348561553050681
+weeds,annual_sowthistle,session,975.79,0.1733263709186426
+weeds,annual_sowthistle,session,978.88,0.21970595167190218
+weeds,annual_sowthistle,session,981.96,0.19334147822351558
+weeds,annual_sowthistle,session,985.05,0.2097522584239625
+weeds,annual_sowthistle,session,988.13,0.20790309368192156
+weeds,annual_sowthistle,session,991.22,0.21933687143009023
+weeds,annual_sowthistle,session,994.31,0.2344084949226354
+weeds,annual_sowthistle,session,997.4,0.23791213158254448
+weeds,annual_sowthistle,session,1000.49,0.24348666413603798
+weeds,annual_sowthistle,treatment,403.09,0.23737168867059277
+weeds,annual_sowthistle,treatment,405.97,0.3374679072378473
+weeds,annual_sowthistle,treatment,408.85,0.38996764437942616
+weeds,annual_sowthistle,treatment,411.74,0.4192478846194563
+weeds,annual_sowthistle,treatment,414.63,0.4381624159710733
+weeds,annual_sowthistle,treatment,417.52,0.4504154408914651
+weeds,annual_sowthistle,treatment,420.4,0.45760203331351557
+weeds,annual_sowthistle,treatment,423.29,0.4595020600486611
+weeds,annual_sowthistle,treatment,426.19,0.46128700702951203
+weeds,annual_sowthistle,treatment,429.08,0.4539290717460419
+weeds,annual_sowthistle,treatment,431.97,0.43049489585223366
+weeds,annual_sowthistle,treatment,434.87,0.42405386782405197
+weeds,annual_sowthistle,treatment,437.76,0.4293601003901569
+weeds,annual_sowthistle,treatment,440.66,0.4352333576616888
+weeds,annual_sowthistle,treatment,443.56,0.43607773669976757
+weeds,annual_sowthistle,treatment,446.45,0.4377608822492001
+weeds,annual_sowthistle,treatment,449.35,0.43879424789192334
+weeds,annual_sowthistle,treatment,452.25,0.43695317782062026
+weeds,annual_sowthistle,treatment,455.16,0.4351015817948286
+weeds,annual_sowthistle,treatment,458.06,0.43046765797779457
+weeds,annual_sowthistle,treatment,460.96,0.4263732674097204
+weeds,annual_sowthistle,treatment,463.87,0.4248553919604989
+weeds,annual_sowthistle,treatment,466.77,0.42344213844864576
+weeds,annual_sowthistle,treatment,469.68,0.4245267241457485
+weeds,annual_sowthistle,treatment,472.59,0.423386753485059
+weeds,annual_sowthistle,treatment,475.5,0.4249550941996463
+weeds,annual_sowthistle,treatment,478.41,0.42568828085621374
+weeds,annual_sowthistle,treatment,481.32,0.4292054726236049
+weeds,annual_sowthistle,treatment,484.23,0.4323551595073062
+weeds,annual_sowthistle,treatment,487.14,0.43805934898817844
+weeds,annual_sowthistle,treatment,490.06,0.4419384693410505
+weeds,annual_sowthistle,treatment,492.97,0.45057099167538917
+weeds,annual_sowthistle,treatment,495.89,0.461562927388068
+weeds,annual_sowthistle,treatment,498.8,0.47586506746566715
+weeds,annual_sowthistle,treatment,501.72,0.48777754063776857
+weeds,annual_sowthistle,treatment,504.64,0.4924254341516259
+weeds,annual_sowthistle,treatment,507.56,0.47683653228953793
+weeds,annual_sowthistle,treatment,510.48,0.4126052435800196
+weeds,annual_sowthistle,treatment,513.4,0.30238278800252855
+weeds,annual_sowthistle,treatment,516.33,0.18038894009860354
+weeds,annual_sowthistle,treatment,519.25,0.10892771635929631
+weeds,annual_sowthistle,treatment,522.18,0.07901317404566308
+weeds,annual_sowthistle,treatment,525.1,0.07053078356769418
+weeds,annual_sowthistle,treatment,528.03,0.06914805993607759
+weeds,annual_sowthistle,treatment,530.96,0.07227750196825147
+weeds,annual_sowthistle,treatment,533.89,0.07643429114245355
+weeds,annual_sowthistle,treatment,536.82,0.0814111826106786
+weeds,annual_sowthistle,treatment,539.75,0.08586188015966771
+weeds,annual_sowthistle,treatment,542.68,0.08978337627067029
+weeds,annual_sowthistle,treatment,545.62,0.0929885506334794
+weeds,annual_sowthistle,treatment,548.55,0.09637264052137506
+weeds,annual_sowthistle,treatment,551.49,0.10128891580789022
+weeds,annual_sowthistle,treatment,554.43,0.10629860701596719
+weeds,annual_sowthistle,treatment,557.36,0.11129330498991165
+weeds,annual_sowthistle,treatment,560.3,0.11359565012840234
+weeds,annual_sowthistle,treatment,563.24,0.11485511737655704
+weeds,annual_sowthistle,treatment,566.18,0.11363819614664654
+weeds,annual_sowthistle,treatment,569.12,0.11219486847311919
+weeds,annual_sowthistle,treatment,572.07,0.1073861572920337
+weeds,annual_sowthistle,treatment,575.01,0.10303633452201869
+weeds,annual_sowthistle,treatment,577.96,0.09652145423171159
+weeds,annual_sowthistle,treatment,580.9,0.08974537424962083
+weeds,annual_sowthistle,treatment,583.85,0.07933030242831142
+weeds,annual_sowthistle,treatment,586.8,0.0695213591410495
+weeds,annual_sowthistle,treatment,589.75,0.05972645264395523
+weeds,annual_sowthistle,treatment,592.7,0.06149982892885076
+weeds,annual_sowthistle,treatment,595.65,0.08396662749685768
+weeds,annual_sowthistle,treatment,598.6,0.13933968854949932
+weeds,annual_sowthistle,treatment,601.55,0.2133229215127839
+weeds,annual_sowthistle,treatment,604.51,0.27660213198093336
+weeds,annual_sowthistle,treatment,607.46,0.30462746812531716
+weeds,annual_sowthistle,treatment,610.42,0.31553692272489137
+weeds,annual_sowthistle,treatment,613.38,0.3178202119282604
+weeds,annual_sowthistle,treatment,616.34,0.3222507093296911
+weeds,annual_sowthistle,treatment,619.3,0.32744293338880964
+weeds,annual_sowthistle,treatment,622.26,0.3372287995856448
+weeds,annual_sowthistle,treatment,625.22,0.3447786913944306
+weeds,annual_sowthistle,treatment,628.18,0.3486910249368464
+weeds,annual_sowthistle,treatment,631.15,0.34876732255678733
+weeds,annual_sowthistle,treatment,634.11,0.34132898084859853
+weeds,annual_sowthistle,treatment,637.08,0.324762532462617
+weeds,annual_sowthistle,treatment,640.04,0.301463457367601
+weeds,annual_sowthistle,treatment,643.01,0.27706925826846457
+weeds,annual_sowthistle,treatment,645.98,0.25528796676089205
+weeds,annual_sowthistle,treatment,648.95,0.2381630388082908
+weeds,annual_sowthistle,treatment,651.92,0.22418622316327877
+weeds,annual_sowthistle,treatment,654.89,0.21048108151994777
+weeds,annual_sowthistle,treatment,657.87,0.19253008713602682
+weeds,annual_sowthistle,treatment,660.84,0.17310422712888546
+weeds,annual_sowthistle,treatment,663.81,0.15305462318226812
+weeds,annual_sowthistle,treatment,666.79,0.13352265894181356
+weeds,annual_sowthistle,treatment,669.77,0.11694660655604644
+weeds,annual_sowthistle,treatment,672.75,0.1035440688832714
+weeds,annual_sowthistle,treatment,675.73,0.09461130172030055
+weeds,annual_sowthistle,treatment,678.71,0.09177915221661939
+weeds,annual_sowthistle,treatment,681.69,0.09643345279648403
+weeds,annual_sowthistle,treatment,684.67,0.10814471595763489
+weeds,annual_sowthistle,treatment,687.65,0.13231617422051595
+weeds,annual_sowthistle,treatment,690.64,0.16490367690433347
+weeds,annual_sowthistle,treatment,693.62,0.20986853476668854
+weeds,annual_sowthistle,treatment,696.61,0.2569727912925349
+weeds,annual_sowthistle,treatment,699.6,0.2919738193915225
+weeds,annual_sowthistle,treatment,702.58,0.3302953767586351
+weeds,annual_sowthistle,treatment,705.57,0.36854821728137943
+weeds,annual_sowthistle,treatment,708.57,0.40362989779113434
+weeds,annual_sowthistle,treatment,711.56,0.4208353933949589
+weeds,annual_sowthistle,treatment,714.55,0.42777202319396335
+weeds,annual_sowthistle,treatment,717.54,0.4158765859373127
+weeds,annual_sowthistle,treatment,720.54,0.38133660981426115
+weeds,annual_sowthistle,treatment,723.53,0.3537046185101538
+weeds,annual_sowthistle,treatment,726.53,0.31241371753347175
+weeds,annual_sowthistle,treatment,729.53,0.26020421896031026
+weeds,annual_sowthistle,treatment,732.53,0.2028911968337208
+weeds,annual_sowthistle,treatment,735.53,0.15282162805253127
+weeds,annual_sowthistle,treatment,738.53,0.11123684701019014
+weeds,annual_sowthistle,treatment,741.53,0.09265269476589555
+weeds,annual_sowthistle,treatment,744.53,0.08474004883544274
+weeds,annual_sowthistle,treatment,747.54,0.08896446999103025
+weeds,annual_sowthistle,treatment,750.54,0.09976357013524845
+weeds,annual_sowthistle,treatment,753.55,0.11057411297385546
+weeds,annual_sowthistle,treatment,756.56,0.12920949358639344
+weeds,annual_sowthistle,treatment,759.56,0.1350663420577707
+weeds,annual_sowthistle,treatment,762.57,0.1242591462766987
+weeds,annual_sowthistle,treatment,765.58,0.12309101192430373
+weeds,annual_sowthistle,treatment,768.6,0.1518185921953402
+weeds,annual_sowthistle,treatment,771.61,0.16068535927406785
+weeds,annual_sowthistle,treatment,774.62,0.15754228077966928
+weeds,annual_sowthistle,treatment,777.64,0.14662669171619389
+weeds,annual_sowthistle,treatment,780.65,0.14821332597375206
+weeds,annual_sowthistle,treatment,783.67,0.1448733525761292
+weeds,annual_sowthistle,treatment,786.68,0.13629891305276343
+weeds,annual_sowthistle,treatment,789.7,0.12186544105076469
+weeds,annual_sowthistle,treatment,792.72,0.11876210669385712
+weeds,annual_sowthistle,treatment,795.74,0.11951370274666168
+weeds,annual_sowthistle,treatment,798.77,0.1152547168834128
+weeds,annual_sowthistle,treatment,801.79,0.11626790737935234
+weeds,annual_sowthistle,treatment,804.81,0.11143965053236897
+weeds,annual_sowthistle,treatment,807.84,0.11868591423181822
+weeds,annual_sowthistle,treatment,810.86,0.10790304505299958
+weeds,annual_sowthistle,treatment,813.89,0.11446045245714306
+weeds,annual_sowthistle,treatment,816.92,0.11574101132783678
+weeds,annual_sowthistle,treatment,819.95,0.11238920218893206
+weeds,annual_sowthistle,treatment,822.98,0.11529598631223131
+weeds,annual_sowthistle,treatment,826.01,0.10581119794303663
+weeds,annual_sowthistle,treatment,829.04,0.10766727233213884
+weeds,annual_sowthistle,treatment,832.07,0.09972641780669612
+weeds,annual_sowthistle,treatment,835.11,0.09333904599557634
+weeds,annual_sowthistle,treatment,838.14,0.0862126664846058
+weeds,annual_sowthistle,treatment,841.18,0.07992507762970064
+weeds,annual_sowthistle,treatment,844.22,0.08118583606452756
+weeds,annual_sowthistle,treatment,847.25,0.07907940463011291
+weeds,annual_sowthistle,treatment,850.29,0.07895065435767615
+weeds,annual_sowthistle,treatment,853.33,0.07868923999685726
+weeds,annual_sowthistle,treatment,856.37,0.07032953061727584
+weeds,annual_sowthistle,treatment,859.42,0.06347015027469413
+weeds,annual_sowthistle,treatment,862.46,0.060279846456595544
+weeds,annual_sowthistle,treatment,865.5,0.05933917458575207
+weeds,annual_sowthistle,treatment,868.55,0.06201152960606741
+weeds,annual_sowthistle,treatment,871.6,0.0749278726878954
+weeds,annual_sowthistle,treatment,874.64,0.06171450869636123
+weeds,annual_sowthistle,treatment,877.69,0.057008172373901426
+weeds,annual_sowthistle,treatment,880.74,0.06475250068654428
+weeds,annual_sowthistle,treatment,883.79,0.07895766058408205
+weeds,annual_sowthistle,treatment,886.84,0.07054393194488207
+weeds,annual_sowthistle,treatment,889.9,0.07388602683233997
+weeds,annual_sowthistle,treatment,892.95,0.07754933244945224
+weeds,annual_sowthistle,treatment,896.01,0.07338824074611539
+weeds,annual_sowthistle,treatment,899.06,0.12385729798328352
+weeds,annual_sowthistle,treatment,902.12,0.11235546051644105
+weeds,annual_sowthistle,treatment,905.18,0.09189710019271989
+weeds,annual_sowthistle,treatment,908.24,0.10864959714475217
+weeds,annual_sowthistle,treatment,911.3,0.07874712982492174
+weeds,annual_sowthistle,treatment,914.36,0.12051130859723685
+weeds,annual_sowthistle,treatment,917.42,0.11001170653777652
+weeds,annual_sowthistle,treatment,920.48,0.05016578673535814
+weeds,annual_sowthistle,treatment,923.55,0.05298557000980226
+weeds,annual_sowthistle,treatment,926.61,0.04725213497718758
+weeds,annual_sowthistle,treatment,929.68,0.06940361621271346
+weeds,annual_sowthistle,treatment,932.74,0.036705315951643905
+weeds,annual_sowthistle,treatment,935.81,0.04908928862030046
+weeds,annual_sowthistle,treatment,938.88,0.05910375635563761
+weeds,annual_sowthistle,treatment,941.95,0.04035448531523396
+weeds,annual_sowthistle,treatment,945.02,0.029820717197253283
+weeds,annual_sowthistle,treatment,948.1,0.03826997665768094
+weeds,annual_sowthistle,treatment,951.17,0.04713615516524488
+weeds,annual_sowthistle,treatment,954.24,0.031978148294798205
+weeds,annual_sowthistle,treatment,957.32,0.025850635734806428
+weeds,annual_sowthistle,treatment,960.4,0.04032702000582429
+weeds,annual_sowthistle,treatment,963.47,0.04322581380827852
+weeds,annual_sowthistle,treatment,966.55,0.04679036468083114
+weeds,annual_sowthistle,treatment,969.63,0.0255219033591897
+weeds,annual_sowthistle,treatment,972.71,0.04158543477486502
+weeds,annual_sowthistle,treatment,975.79,0.034000396559312154
+weeds,annual_sowthistle,treatment,978.88,0.05304856460085967
+weeds,annual_sowthistle,treatment,981.96,0.024445250049345148
+weeds,annual_sowthistle,treatment,985.05,0.04677783282342348
+weeds,annual_sowthistle,treatment,988.13,0.02361433017885654
+weeds,annual_sowthistle,treatment,991.22,0.018951294194215092
+weeds,annual_sowthistle,treatment,994.31,0.02090054117655471
+weeds,annual_sowthistle,treatment,997.4,0.020212492406728
+weeds,annual_sowthistle,treatment,1000.49,0.018729322048921932
+weeds,annual_sowthistle,session x treatment,403.09,0.15850958593517053
+weeds,annual_sowthistle,session x treatment,405.97,0.08341977091742181
+weeds,annual_sowthistle,session x treatment,408.85,0.06061915842645432
+weeds,annual_sowthistle,session x treatment,411.74,0.05694821891993792
+weeds,annual_sowthistle,session x treatment,414.63,0.05742566496002696
+weeds,annual_sowthistle,session x treatment,417.52,0.058072070850736665
+weeds,annual_sowthistle,session x treatment,420.4,0.059727022397261395
+weeds,annual_sowthistle,session x treatment,423.29,0.061428869242427804
+weeds,annual_sowthistle,session x treatment,426.19,0.06235610813816601
+weeds,annual_sowthistle,session x treatment,429.08,0.06653545910522905
+weeds,annual_sowthistle,session x treatment,431.97,0.07943151232977795
+weeds,annual_sowthistle,session x treatment,434.87,0.0859954755040661
+weeds,annual_sowthistle,session x treatment,437.76,0.08548799883775644
+weeds,annual_sowthistle,session x treatment,440.66,0.08348753744381247
+weeds,annual_sowthistle,session x treatment,443.56,0.08275451429812315
+weeds,annual_sowthistle,session x treatment,446.45,0.08252238351877783
+weeds,annual_sowthistle,session x treatment,449.35,0.08194684051705077
+weeds,annual_sowthistle,session x treatment,452.25,0.08253093859700673
+weeds,annual_sowthistle,session x treatment,455.16,0.0834275372012332
+weeds,annual_sowthistle,session x treatment,458.06,0.08746472107675118
+weeds,annual_sowthistle,session x treatment,460.96,0.09231610886892631
+weeds,annual_sowthistle,session x treatment,463.87,0.09601196851180896
+weeds,annual_sowthistle,session x treatment,466.77,0.09897417912460522
+weeds,annual_sowthistle,session x treatment,469.68,0.09960645085227916
+weeds,annual_sowthistle,session x treatment,472.59,0.10138613605010872
+weeds,annual_sowthistle,session x treatment,475.5,0.10014040825385244
+weeds,annual_sowthistle,session x treatment,478.41,0.10014378762374256
+weeds,annual_sowthistle,session x treatment,481.32,0.0985123016569876
+weeds,annual_sowthistle,session x treatment,484.23,0.0970698610462564
+weeds,annual_sowthistle,session x treatment,487.14,0.09225156597922662
+weeds,annual_sowthistle,session x treatment,490.06,0.09095755437282292
+weeds,annual_sowthistle,session x treatment,492.97,0.08572094919200501
+weeds,annual_sowthistle,session x treatment,495.89,0.08147019241155298
+weeds,annual_sowthistle,session x treatment,498.8,0.07533428310086966
+weeds,annual_sowthistle,session x treatment,501.72,0.07373108603306273
+weeds,annual_sowthistle,session x treatment,504.64,0.08220056609328771
+weeds,annual_sowthistle,session x treatment,507.56,0.1151167570881207
+weeds,annual_sowthistle,session x treatment,510.48,0.19474245054085887
+weeds,annual_sowthistle,session x treatment,513.4,0.29097474533497797
+weeds,annual_sowthistle,session x treatment,516.33,0.36297599366543126
+weeds,annual_sowthistle,session x treatment,519.25,0.3708863426693674
+weeds,annual_sowthistle,session x treatment,522.18,0.33248293528997236
+weeds,annual_sowthistle,session x treatment,525.1,0.26492044810613025
+weeds,annual_sowthistle,session x treatment,528.03,0.21272800534541267
+weeds,annual_sowthistle,session x treatment,530.96,0.15885958866787406
+weeds,annual_sowthistle,session x treatment,533.89,0.12250877469696411
+weeds,annual_sowthistle,session x treatment,536.82,0.09908263111444789
+weeds,annual_sowthistle,session x treatment,539.75,0.08891280949793325
+weeds,annual_sowthistle,session x treatment,542.68,0.08412346539094266
+weeds,annual_sowthistle,session x treatment,545.62,0.08298701561521311
+weeds,annual_sowthistle,session x treatment,548.55,0.08295307069261525
+weeds,annual_sowthistle,session x treatment,551.49,0.0825598464615183
+weeds,annual_sowthistle,session x treatment,554.43,0.08242524605953068
+weeds,annual_sowthistle,session x treatment,557.36,0.08314352493915589
+weeds,annual_sowthistle,session x treatment,560.3,0.0865871544756439
+weeds,annual_sowthistle,session x treatment,563.24,0.09189322044543041
+weeds,annual_sowthistle,session x treatment,566.18,0.10279591096616071
+weeds,annual_sowthistle,session x treatment,569.12,0.11678950179871657
+weeds,annual_sowthistle,session x treatment,572.07,0.13695030003827252
+weeds,annual_sowthistle,session x treatment,575.01,0.15191308954866117
+weeds,annual_sowthistle,session x treatment,577.96,0.16727281760867035
+weeds,annual_sowthistle,session x treatment,580.9,0.1770701022701641
+weeds,annual_sowthistle,session x treatment,583.85,0.19278755723572738
+weeds,annual_sowthistle,session x treatment,586.8,0.20460098486645334
+weeds,annual_sowthistle,session x treatment,589.75,0.2202050826534078
+weeds,annual_sowthistle,session x treatment,592.7,0.2260002937026922
+weeds,annual_sowthistle,session x treatment,595.65,0.2243038286598987
+weeds,annual_sowthistle,session x treatment,598.6,0.2115029310434999
+weeds,annual_sowthistle,session x treatment,601.55,0.20289014822434942
+weeds,annual_sowthistle,session x treatment,604.51,0.20603248160358187
+weeds,annual_sowthistle,session x treatment,607.46,0.23819856784444293
+weeds,annual_sowthistle,session x treatment,610.42,0.2379236128334846
+weeds,annual_sowthistle,session x treatment,613.38,0.24497135434932263
+weeds,annual_sowthistle,session x treatment,616.34,0.22090982686355964
+weeds,annual_sowthistle,session x treatment,619.3,0.19249839289927292
+weeds,annual_sowthistle,session x treatment,622.26,0.15673578429438667
+weeds,annual_sowthistle,session x treatment,625.22,0.1288762165248232
+weeds,annual_sowthistle,session x treatment,628.18,0.11082582311053393
+weeds,annual_sowthistle,session x treatment,631.15,0.10756682876138057
+weeds,annual_sowthistle,session x treatment,634.11,0.11451934438820059
+weeds,annual_sowthistle,session x treatment,637.08,0.1352683621362898
+weeds,annual_sowthistle,session x treatment,640.04,0.15735433579231964
+weeds,annual_sowthistle,session x treatment,643.01,0.17347080320330086
+weeds,annual_sowthistle,session x treatment,645.98,0.17676586247377551
+weeds,annual_sowthistle,session x treatment,648.95,0.16972433978165646
+weeds,annual_sowthistle,session x treatment,651.92,0.15450681916707917
+weeds,annual_sowthistle,session x treatment,654.89,0.1440408657315285
+weeds,annual_sowthistle,session x treatment,657.87,0.14950850675172558
+weeds,annual_sowthistle,session x treatment,660.84,0.16431227843907656
+weeds,annual_sowthistle,session x treatment,663.81,0.1708323345463503
+weeds,annual_sowthistle,session x treatment,666.79,0.16617814609197734
+weeds,annual_sowthistle,session x treatment,669.77,0.15360390936301163
+weeds,annual_sowthistle,session x treatment,672.75,0.140046011895725
+weeds,annual_sowthistle,session x treatment,675.73,0.1292530871645642
+weeds,annual_sowthistle,session x treatment,678.71,0.12142515087056976
+weeds,annual_sowthistle,session x treatment,681.69,0.11334237009038914
+weeds,annual_sowthistle,session x treatment,684.67,0.1077368289380971
+weeds,annual_sowthistle,session x treatment,687.65,0.12705418643516359
+weeds,annual_sowthistle,session x treatment,690.64,0.1685542580343432
+weeds,annual_sowthistle,session x treatment,693.62,0.1996080801685815
+weeds,annual_sowthistle,session x treatment,696.61,0.22180629070134683
+weeds,annual_sowthistle,session x treatment,699.6,0.23547070549606106
+weeds,annual_sowthistle,session x treatment,702.58,0.23883149842622706
+weeds,annual_sowthistle,session x treatment,705.57,0.23173380791006976
+weeds,annual_sowthistle,session x treatment,708.57,0.2235224809802903
+weeds,annual_sowthistle,session x treatment,711.56,0.22320615652719186
+weeds,annual_sowthistle,session x treatment,714.55,0.22489127890291097
+weeds,annual_sowthistle,session x treatment,717.54,0.23532606265369393
+weeds,annual_sowthistle,session x treatment,720.54,0.2593865865176817
+weeds,annual_sowthistle,session x treatment,723.53,0.26579024068638557
+weeds,annual_sowthistle,session x treatment,726.53,0.26288113607051977
+weeds,annual_sowthistle,session x treatment,729.53,0.2653726748845858
+weeds,annual_sowthistle,session x treatment,732.53,0.2551477901152322
+weeds,annual_sowthistle,session x treatment,735.53,0.22932792601319438
+weeds,annual_sowthistle,session x treatment,738.53,0.20925034362320794
+weeds,annual_sowthistle,session x treatment,741.53,0.1856069222018666
+weeds,annual_sowthistle,session x treatment,744.53,0.1661593585157104
+weeds,annual_sowthistle,session x treatment,747.54,0.15117586951394096
+weeds,annual_sowthistle,session x treatment,750.54,0.1409245902149771
+weeds,annual_sowthistle,session x treatment,753.55,0.1363659223501125
+weeds,annual_sowthistle,session x treatment,756.56,0.1262987449501138
+weeds,annual_sowthistle,session x treatment,759.56,0.1423610423302123
+weeds,annual_sowthistle,session x treatment,762.57,0.14104785238660644
+weeds,annual_sowthistle,session x treatment,765.58,0.13884889043156473
+weeds,annual_sowthistle,session x treatment,768.6,0.15001837919835995
+weeds,annual_sowthistle,session x treatment,771.61,0.12675003710355282
+weeds,annual_sowthistle,session x treatment,774.62,0.1207689835349814
+weeds,annual_sowthistle,session x treatment,777.64,0.12749923773639105
+weeds,annual_sowthistle,session x treatment,780.65,0.12411705417769307
+weeds,annual_sowthistle,session x treatment,783.67,0.12419303168712696
+weeds,annual_sowthistle,session x treatment,786.68,0.13657760021739468
+weeds,annual_sowthistle,session x treatment,789.7,0.14182616343099577
+weeds,annual_sowthistle,session x treatment,792.72,0.15340344072096693
+weeds,annual_sowthistle,session x treatment,795.74,0.15738326491116356
+weeds,annual_sowthistle,session x treatment,798.77,0.1497547520804143
+weeds,annual_sowthistle,session x treatment,801.79,0.14102967657188795
+weeds,annual_sowthistle,session x treatment,804.81,0.13900612511436747
+weeds,annual_sowthistle,session x treatment,807.84,0.12959303526505633
+weeds,annual_sowthistle,session x treatment,810.86,0.12676064940168624
+weeds,annual_sowthistle,session x treatment,813.89,0.12742828347540425
+weeds,annual_sowthistle,session x treatment,816.92,0.12354182097913478
+weeds,annual_sowthistle,session x treatment,819.95,0.1267841629661066
+weeds,annual_sowthistle,session x treatment,822.98,0.12444763984997824
+weeds,annual_sowthistle,session x treatment,826.01,0.11744587412292609
+weeds,annual_sowthistle,session x treatment,829.04,0.1226277220379896
+weeds,annual_sowthistle,session x treatment,832.07,0.1120598145563386
+weeds,annual_sowthistle,session x treatment,835.11,0.11408603015576885
+weeds,annual_sowthistle,session x treatment,838.14,0.11660155557965239
+weeds,annual_sowthistle,session x treatment,841.18,0.107820474800279
+weeds,annual_sowthistle,session x treatment,844.22,0.10313036895794137
+weeds,annual_sowthistle,session x treatment,847.25,0.08959117864019626
+weeds,annual_sowthistle,session x treatment,850.29,0.09407777305856169
+weeds,annual_sowthistle,session x treatment,853.33,0.08206206221414523
+weeds,annual_sowthistle,session x treatment,856.37,0.08612032188951523
+weeds,annual_sowthistle,session x treatment,859.42,0.09264871873479037
+weeds,annual_sowthistle,session x treatment,862.46,0.08516095429766353
+weeds,annual_sowthistle,session x treatment,865.5,0.07678063370775906
+weeds,annual_sowthistle,session x treatment,868.55,0.07449445172897613
+weeds,annual_sowthistle,session x treatment,871.6,0.06465138365231216
+weeds,annual_sowthistle,session x treatment,874.64,0.06453759410984711
+weeds,annual_sowthistle,session x treatment,877.69,0.07272330745185167
+weeds,annual_sowthistle,session x treatment,880.74,0.05538567455479171
+weeds,annual_sowthistle,session x treatment,883.79,0.06294620866871457
+weeds,annual_sowthistle,session x treatment,886.84,0.06585610405537741
+weeds,annual_sowthistle,session x treatment,889.9,0.07340883781505178
+weeds,annual_sowthistle,session x treatment,892.95,0.05178742193529447
+weeds,annual_sowthistle,session x treatment,896.01,0.06408946838511259
+weeds,annual_sowthistle,session x treatment,899.06,0.07197482019813606
+weeds,annual_sowthistle,session x treatment,902.12,0.09281551259936793
+weeds,annual_sowthistle,session x treatment,905.18,0.1293102199015651
+weeds,annual_sowthistle,session x treatment,908.24,0.08448499403865913
+weeds,annual_sowthistle,session x treatment,911.3,0.10492433047184581
+weeds,annual_sowthistle,session x treatment,914.36,0.16094149094058016
+weeds,annual_sowthistle,session x treatment,917.42,0.1805557616446578
+weeds,annual_sowthistle,session x treatment,920.48,0.19677534311754663
+weeds,annual_sowthistle,session x treatment,923.55,0.22595681972574774
+weeds,annual_sowthistle,session x treatment,926.61,0.2391146624652323
+weeds,annual_sowthistle,session x treatment,929.68,0.16443152987514129
+weeds,annual_sowthistle,session x treatment,932.74,0.23164097051264096
+weeds,annual_sowthistle,session x treatment,935.81,0.339136166608829
+weeds,annual_sowthistle,session x treatment,938.88,0.16767988587710242
+weeds,annual_sowthistle,session x treatment,941.95,0.1031714010757649
+weeds,annual_sowthistle,session x treatment,945.02,0.19539062624267592
+weeds,annual_sowthistle,session x treatment,948.1,0.2016636904163328
+weeds,annual_sowthistle,session x treatment,951.17,0.17659971199972008
+weeds,annual_sowthistle,session x treatment,954.24,0.15968532873094807
+weeds,annual_sowthistle,session x treatment,957.32,0.1848883423382085
+weeds,annual_sowthistle,session x treatment,960.4,0.16896461105597363
+weeds,annual_sowthistle,session x treatment,963.47,0.1847882460236325
+weeds,annual_sowthistle,session x treatment,966.55,0.13371394588333713
+weeds,annual_sowthistle,session x treatment,969.63,0.14955809949920987
+weeds,annual_sowthistle,session x treatment,972.71,0.15541592585987862
+weeds,annual_sowthistle,session x treatment,975.79,0.16636576646795376
+weeds,annual_sowthistle,session x treatment,978.88,0.13786435856674772
+weeds,annual_sowthistle,session x treatment,981.96,0.13255020194128295
+weeds,annual_sowthistle,session x treatment,985.05,0.12901157021426263
+weeds,annual_sowthistle,session x treatment,988.13,0.1296753690792556
+weeds,annual_sowthistle,session x treatment,991.22,0.13614317230200226
+weeds,annual_sowthistle,session x treatment,994.31,0.12805314293255296
+weeds,annual_sowthistle,session x treatment,997.4,0.1401912581399306
+weeds,annual_sowthistle,session x treatment,1000.49,0.13090840016214783
+weeds,little_mallow,session,403.09,0.30283410774559855
+weeds,little_mallow,session,405.97,0.03657980691434063
+weeds,little_mallow,session,408.85,0.022669351326966455
+weeds,little_mallow,session,411.74,0.06818624542169706
+weeds,little_mallow,session,414.63,0.11431702445861133
+weeds,little_mallow,session,417.52,0.15484532666702358
+weeds,little_mallow,session,420.4,0.18153792338815863
+weeds,little_mallow,session,423.29,0.19506195306837526
+weeds,little_mallow,session,426.19,0.21075759106184952
+weeds,little_mallow,session,429.08,0.22768748111534773
+weeds,little_mallow,session,431.97,0.23284757292429134
+weeds,little_mallow,session,434.87,0.2194643496419215
+weeds,little_mallow,session,437.76,0.2470128894207284
+weeds,little_mallow,session,440.66,0.2844078115221999
+weeds,little_mallow,session,443.56,0.30127153052074823
+weeds,little_mallow,session,446.45,0.3156348957365701
+weeds,little_mallow,session,449.35,0.32566127677894857
+weeds,little_mallow,session,452.25,0.3287683348464835
+weeds,little_mallow,session,455.16,0.32875504931788735
+weeds,little_mallow,session,458.06,0.3186228132350731
+weeds,little_mallow,session,460.96,0.3081451028193095
+weeds,little_mallow,session,463.87,0.3025127643310708
+weeds,little_mallow,session,466.77,0.2995386903496874
+weeds,little_mallow,session,469.68,0.2973868867999709
+weeds,little_mallow,session,472.59,0.2890315054957648
+weeds,little_mallow,session,475.5,0.28837345599950925
+weeds,little_mallow,session,478.41,0.28261026434972386
+weeds,little_mallow,session,481.32,0.2817349299201321
+weeds,little_mallow,session,484.23,0.27749106059225565
+weeds,little_mallow,session,487.14,0.2821586841250799
+weeds,little_mallow,session,490.06,0.28152738852988235
+weeds,little_mallow,session,492.97,0.2906973880057239
+weeds,little_mallow,session,495.89,0.30560358439838603
+weeds,little_mallow,session,498.8,0.324178461287012
+weeds,little_mallow,session,501.72,0.34590542259170953
+weeds,little_mallow,session,504.64,0.3818692239925345
+weeds,little_mallow,session,507.56,0.42643348183389607
+weeds,little_mallow,session,510.48,0.5035858061933924
+weeds,little_mallow,session,513.4,0.5903985870911046
+weeds,little_mallow,session,516.33,0.6986182325936174
+weeds,little_mallow,session,519.25,0.7810110055656567
+weeds,little_mallow,session,522.18,0.8071490896457132
+weeds,little_mallow,session,525.1,0.7725096557485613
+weeds,little_mallow,session,528.03,0.7111188218550968
+weeds,little_mallow,session,530.96,0.5942413968820135
+weeds,little_mallow,session,533.89,0.4491434936786631
+weeds,little_mallow,session,536.82,0.29695313743897894
+weeds,little_mallow,session,539.75,0.17728312601870808
+weeds,little_mallow,session,542.68,0.09703909908044094
+weeds,little_mallow,session,545.62,0.06002543782820098
+weeds,little_mallow,session,548.55,0.030627246454595435
+weeds,little_mallow,session,551.49,0.00961242399689722
+weeds,little_mallow,session,554.43,0.002800769985220786
+weeds,little_mallow,session,557.36,0.036567319927413626
+weeds,little_mallow,session,560.3,0.1109158281584314
+weeds,little_mallow,session,563.24,0.2054262721789822
+weeds,little_mallow,session,566.18,0.3257427068318081
+weeds,little_mallow,session,569.12,0.44683425111646896
+weeds,little_mallow,session,572.07,0.5427720746439589
+weeds,little_mallow,session,575.01,0.5974080848000294
+weeds,little_mallow,session,577.96,0.6268069407115177
+weeds,little_mallow,session,580.9,0.638141803405238
+weeds,little_mallow,session,583.85,0.6432015581300793
+weeds,little_mallow,session,586.8,0.6376468772100202
+weeds,little_mallow,session,589.75,0.6308495559861219
+weeds,little_mallow,session,592.7,0.6109385829974003
+weeds,little_mallow,session,595.65,0.5919287232190645
+weeds,little_mallow,session,598.6,0.5662479460443477
+weeds,little_mallow,session,601.55,0.5704227954286029
+weeds,little_mallow,session,604.51,0.588361175710398
+weeds,little_mallow,session,607.46,0.6272724675561432
+weeds,little_mallow,session,610.42,0.6481872663373198
+weeds,little_mallow,session,613.38,0.6534384948338963
+weeds,little_mallow,session,616.34,0.6476044933370677
+weeds,little_mallow,session,619.3,0.6316333122730783
+weeds,little_mallow,session,622.26,0.5968939272107063
+weeds,little_mallow,session,625.22,0.5611913163178325
+weeds,little_mallow,session,628.18,0.5286835479316372
+weeds,little_mallow,session,631.15,0.5102827183911808
+weeds,little_mallow,session,634.11,0.5106005778948917
+weeds,little_mallow,session,637.08,0.5341071155589323
+weeds,little_mallow,session,640.04,0.5551494464271899
+weeds,little_mallow,session,643.01,0.565898759974675
+weeds,little_mallow,session,645.98,0.5553482443877016
+weeds,little_mallow,session,648.95,0.5313441970880999
+weeds,little_mallow,session,651.92,0.48821985597574635
+weeds,little_mallow,session,654.89,0.44548671220620595
+weeds,little_mallow,session,657.87,0.4377661740136807
+weeds,little_mallow,session,660.84,0.4496603137016586
+weeds,little_mallow,session,663.81,0.42726364843304787
+weeds,little_mallow,session,666.79,0.3736434490432387
+weeds,little_mallow,session,669.77,0.29526819330633736
+weeds,little_mallow,session,672.75,0.2160797785973837
+weeds,little_mallow,session,675.73,0.15169366394032743
+weeds,little_mallow,session,678.71,0.10951104523986169
+weeds,little_mallow,session,681.69,0.07248639438650807
+weeds,little_mallow,session,684.67,0.036321761734188523
+weeds,little_mallow,session,687.65,0.00875867470502258
+weeds,little_mallow,session,690.64,0.013214307713281427
+weeds,little_mallow,session,693.62,0.025073281976786887
+weeds,little_mallow,session,696.61,0.0409397794471004
+weeds,little_mallow,session,699.6,0.06747106641733648
+weeds,little_mallow,session,702.58,0.0782150356918186
+weeds,little_mallow,session,705.57,0.07708499364821782
+weeds,little_mallow,session,708.57,0.07310026332835334
+weeds,little_mallow,session,711.56,0.09130980095619114
+weeds,little_mallow,session,714.55,0.12296112457076651
+weeds,little_mallow,session,717.54,0.18433346456386618
+weeds,little_mallow,session,720.54,0.28697746193675305
+weeds,little_mallow,session,723.53,0.34388595642974007
+weeds,little_mallow,session,726.53,0.37423897417972257
+weeds,little_mallow,session,729.53,0.40232354294707434
+weeds,little_mallow,session,732.53,0.4049581739075237
+weeds,little_mallow,session,735.53,0.3810775036333038
+weeds,little_mallow,session,738.53,0.35048428177549973
+weeds,little_mallow,session,741.53,0.31647206666741795
+weeds,little_mallow,session,744.53,0.2738071607151656
+weeds,little_mallow,session,747.54,0.2367535321493391
+weeds,little_mallow,session,750.54,0.20488074844828416
+weeds,little_mallow,session,753.55,0.1845734499056011
+weeds,little_mallow,session,756.56,0.17257645293081036
+weeds,little_mallow,session,759.56,0.20548772531693252
+weeds,little_mallow,session,762.57,0.19844987122090824
+weeds,little_mallow,session,765.58,0.143888295750921
+weeds,little_mallow,session,768.6,0.14339814732046852
+weeds,little_mallow,session,771.61,0.14372365701433717
+weeds,little_mallow,session,774.62,0.14122301369217038
+weeds,little_mallow,session,777.64,0.1422146315266875
+weeds,little_mallow,session,780.65,0.13829358101765288
+weeds,little_mallow,session,783.67,0.13855951946825865
+weeds,little_mallow,session,786.68,0.13662490394711244
+weeds,little_mallow,session,789.7,0.13845975908219899
+weeds,little_mallow,session,792.72,0.14512810484857383
+weeds,little_mallow,session,795.74,0.14307179349056665
+weeds,little_mallow,session,798.77,0.14486966860399395
+weeds,little_mallow,session,801.79,0.14338243840144715
+weeds,little_mallow,session,804.81,0.14362689082916882
+weeds,little_mallow,session,807.84,0.14031721205944392
+weeds,little_mallow,session,810.86,0.1457151703879608
+weeds,little_mallow,session,813.89,0.15238353207225075
+weeds,little_mallow,session,816.92,0.15280882012103472
+weeds,little_mallow,session,819.95,0.14978858147790744
+weeds,little_mallow,session,822.98,0.1465005339173439
+weeds,little_mallow,session,826.01,0.1490019978402521
+weeds,little_mallow,session,829.04,0.15166205922854323
+weeds,little_mallow,session,832.07,0.14243052727180566
+weeds,little_mallow,session,835.11,0.14163980742953156
+weeds,little_mallow,session,838.14,0.13606958126725266
+weeds,little_mallow,session,841.18,0.14199168025780248
+weeds,little_mallow,session,844.22,0.13736537349437103
+weeds,little_mallow,session,847.25,0.13137884368889607
+weeds,little_mallow,session,850.29,0.12658334315819422
+weeds,little_mallow,session,853.33,0.12637224806444838
+weeds,little_mallow,session,856.37,0.13013419212276287
+weeds,little_mallow,session,859.42,0.12863197514344496
+weeds,little_mallow,session,862.46,0.11808389699700589
+weeds,little_mallow,session,865.5,0.13009927517450426
+weeds,little_mallow,session,868.55,0.12195263408538244
+weeds,little_mallow,session,871.6,0.12039099565100585
+weeds,little_mallow,session,874.64,0.12390806818147317
+weeds,little_mallow,session,877.69,0.0992417718132445
+weeds,little_mallow,session,880.74,0.1225591682242108
+weeds,little_mallow,session,883.79,0.12793523036171156
+weeds,little_mallow,session,886.84,0.12217666086254812
+weeds,little_mallow,session,889.9,0.14475769587000953
+weeds,little_mallow,session,892.95,0.1540109637974478
+weeds,little_mallow,session,896.01,0.2899530494605269
+weeds,little_mallow,session,899.06,0.36222406523284695
+weeds,little_mallow,session,902.12,0.230422738269862
+weeds,little_mallow,session,905.18,0.1472978946855782
+weeds,little_mallow,session,908.24,0.27587624593662363
+weeds,little_mallow,session,911.3,0.30346759310677834
+weeds,little_mallow,session,914.36,0.24364541856534738
+weeds,little_mallow,session,917.42,0.23724971123216798
+weeds,little_mallow,session,920.48,0.24165123850837883
+weeds,little_mallow,session,923.55,0.2363928883472219
+weeds,little_mallow,session,926.61,0.2774642417851823
+weeds,little_mallow,session,929.68,0.2853433446464039
+weeds,little_mallow,session,932.74,0.2884930538293826
+weeds,little_mallow,session,935.81,0.27079038705890535
+weeds,little_mallow,session,938.88,0.19852526433784823
+weeds,little_mallow,session,941.95,0.19797727669973708
+weeds,little_mallow,session,945.02,0.2123068060603603
+weeds,little_mallow,session,948.1,0.20723539528537496
+weeds,little_mallow,session,951.17,0.18760134803727105
+weeds,little_mallow,session,954.24,0.1970301539437986
+weeds,little_mallow,session,957.32,0.1986017868260439
+weeds,little_mallow,session,960.4,0.16200924515519693
+weeds,little_mallow,session,963.47,0.15795929684188145
+weeds,little_mallow,session,966.55,0.17157081503516947
+weeds,little_mallow,session,969.63,0.16740228193548745
+weeds,little_mallow,session,972.71,0.14683869504529792
+weeds,little_mallow,session,975.79,0.16149494998261563
+weeds,little_mallow,session,978.88,0.16122832497474365
+weeds,little_mallow,session,981.96,0.1931237188034437
+weeds,little_mallow,session,985.05,0.16832802241017802
+weeds,little_mallow,session,988.13,0.16678708602632705
+weeds,little_mallow,session,991.22,0.1606820345555151
+weeds,little_mallow,session,994.31,0.1569267709872804
+weeds,little_mallow,session,997.4,0.21547407351637674
+weeds,little_mallow,session,1000.49,0.18514317985245204
+weeds,little_mallow,treatment,403.09,0.08922719955244837
+weeds,little_mallow,treatment,405.97,0.15017165349043168
+weeds,little_mallow,treatment,408.85,0.172851410189701
+weeds,little_mallow,treatment,411.74,0.18063761535235828
+weeds,little_mallow,treatment,414.63,0.18089041345777868
+weeds,little_mallow,treatment,417.52,0.17804697373417291
+weeds,little_mallow,treatment,420.4,0.17648554467708377
+weeds,little_mallow,treatment,423.29,0.17688644765147674
+weeds,little_mallow,treatment,426.19,0.17347672134393718
+weeds,little_mallow,treatment,429.08,0.1678362851307708
+weeds,little_mallow,treatment,431.97,0.16955863311142844
+weeds,little_mallow,treatment,434.87,0.1787100650642595
+weeds,little_mallow,treatment,437.76,0.17538580563370146
+weeds,little_mallow,treatment,440.66,0.17094788378987427
+weeds,little_mallow,treatment,443.56,0.16995738378967745
+weeds,little_mallow,treatment,446.45,0.1695752494176431
+weeds,little_mallow,treatment,449.35,0.16988936672863553
+weeds,little_mallow,treatment,452.25,0.1711815449360615
+weeds,little_mallow,treatment,455.16,0.17370636025715447
+weeds,little_mallow,treatment,458.06,0.17806069552764664
+weeds,little_mallow,treatment,460.96,0.18357093325706247
+weeds,little_mallow,treatment,463.87,0.18597774017391253
+weeds,little_mallow,treatment,466.77,0.1875822823730565
+weeds,little_mallow,treatment,469.68,0.18940077886499254
+weeds,little_mallow,treatment,472.59,0.19227328731309695
+weeds,little_mallow,treatment,475.5,0.19515683841593967
+weeds,little_mallow,treatment,478.41,0.19812183282780432
+weeds,little_mallow,treatment,481.32,0.19974855828411286
+weeds,little_mallow,treatment,484.23,0.19946271556959866
+weeds,little_mallow,treatment,487.14,0.19747359173668894
+weeds,little_mallow,treatment,490.06,0.19927803085280826
+weeds,little_mallow,treatment,492.97,0.19920377473214806
+weeds,little_mallow,treatment,495.89,0.1964146589634096
+weeds,little_mallow,treatment,498.8,0.19080301183689619
+weeds,little_mallow,treatment,501.72,0.18436202994929626
+weeds,little_mallow,treatment,504.64,0.1754987664784253
+weeds,little_mallow,treatment,507.56,0.16105725409701754
+weeds,little_mallow,treatment,510.48,0.13501882814797558
+weeds,little_mallow,treatment,513.4,0.10227038058198606
+weeds,little_mallow,treatment,516.33,0.06363048979925312
+weeds,little_mallow,treatment,519.25,0.03684631819550655
+weeds,little_mallow,treatment,522.18,0.02682830244439475
+weeds,little_mallow,treatment,525.1,0.03649062599190845
+weeds,little_mallow,treatment,528.03,0.057312327478660156
+weeds,little_mallow,treatment,530.96,0.09516649138998508
+weeds,little_mallow,treatment,533.89,0.14410403539903777
+weeds,little_mallow,treatment,536.82,0.1962951415478488
+weeds,little_mallow,treatment,539.75,0.2409371573727811
+weeds,little_mallow,treatment,542.68,0.27065525131071294
+weeds,little_mallow,treatment,545.62,0.2888375670332535
+weeds,little_mallow,treatment,548.55,0.29939152761663146
+weeds,little_mallow,treatment,551.49,0.30972916306386683
+weeds,little_mallow,treatment,554.43,0.31598971694156497
+weeds,little_mallow,treatment,557.36,0.3145483912336571
+weeds,little_mallow,treatment,560.3,0.2978384444057034
+weeds,little_mallow,treatment,563.24,0.27222462967404887
+weeds,little_mallow,treatment,566.18,0.2364239926096219
+weeds,little_mallow,treatment,569.12,0.19890385199687127
+weeds,little_mallow,treatment,572.07,0.16700736180695094
+weeds,little_mallow,treatment,575.01,0.1476808219768169
+weeds,little_mallow,treatment,577.96,0.13708551023105414
+weeds,little_mallow,treatment,580.9,0.13191229726768466
+weeds,little_mallow,treatment,583.85,0.12911795801931877
+weeds,little_mallow,treatment,586.8,0.13044051585408675
+weeds,little_mallow,treatment,589.75,0.13170397648493448
+weeds,little_mallow,treatment,592.7,0.1365789646975751
+weeds,little_mallow,treatment,595.65,0.13993973762101528
+weeds,little_mallow,treatment,598.6,0.14653386685721287
+weeds,little_mallow,treatment,601.55,0.14403063487944417
+weeds,little_mallow,treatment,604.51,0.1366974676476191
+weeds,little_mallow,treatment,607.46,0.12216406636955024
+weeds,little_mallow,treatment,610.42,0.11120838373455211
+weeds,little_mallow,treatment,613.38,0.10755377022994218
+weeds,little_mallow,treatment,616.34,0.10508029265838581
+weeds,little_mallow,treatment,619.3,0.10547699951582098
+weeds,little_mallow,treatment,622.26,0.11185966099592566
+weeds,little_mallow,treatment,625.22,0.11978964723571747
+weeds,little_mallow,treatment,628.18,0.12556907545181753
+weeds,little_mallow,treatment,631.15,0.12888218842008198
+weeds,little_mallow,treatment,634.11,0.12522562870652623
+weeds,little_mallow,treatment,637.08,0.11501188393479377
+weeds,little_mallow,treatment,640.04,0.10575391483431866
+weeds,little_mallow,treatment,643.01,0.09847355770382472
+weeds,little_mallow,treatment,645.98,0.09573797196886634
+weeds,little_mallow,treatment,648.95,0.09628210944423185
+weeds,little_mallow,treatment,651.92,0.1022947142386446
+weeds,little_mallow,treatment,654.89,0.10736405438072731
+weeds,little_mallow,treatment,657.87,0.10681679794971086
+weeds,little_mallow,treatment,660.84,0.10188485060954641
+weeds,little_mallow,treatment,663.81,0.10373316073106295
+weeds,little_mallow,treatment,666.79,0.11108138697488604
+weeds,little_mallow,treatment,669.77,0.11932821979880491
+weeds,little_mallow,treatment,672.75,0.12581428610935175
+weeds,little_mallow,treatment,675.73,0.13046986029606863
+weeds,little_mallow,treatment,678.71,0.131311865677875
+weeds,little_mallow,treatment,681.69,0.13249760087713272
+weeds,little_mallow,treatment,684.67,0.1414035940120408
+weeds,little_mallow,treatment,687.65,0.16897822825521638
+weeds,little_mallow,treatment,690.64,0.20435873885683703
+weeds,little_mallow,treatment,693.62,0.23804341892003003
+weeds,little_mallow,treatment,696.61,0.2617799142350452
+weeds,little_mallow,treatment,699.6,0.27044784891145
+weeds,little_mallow,treatment,702.58,0.27342054023227563
+weeds,little_mallow,treatment,705.57,0.27415957006297026
+weeds,little_mallow,treatment,708.57,0.2691528189150038
+weeds,little_mallow,treatment,711.56,0.2534539003853045
+weeds,little_mallow,treatment,714.55,0.23286012883056117
+weeds,little_mallow,treatment,717.54,0.2015249610966234
+weeds,little_mallow,treatment,720.54,0.15509465316333632
+weeds,little_mallow,treatment,723.53,0.12702845886362354
+weeds,little_mallow,treatment,726.53,0.10639331986739799
+weeds,little_mallow,treatment,729.53,0.09083027912543917
+weeds,little_mallow,treatment,732.53,0.08496760238882016
+weeds,little_mallow,treatment,735.53,0.08977868519176704
+weeds,little_mallow,treatment,738.53,0.10080669299114356
+weeds,little_mallow,treatment,741.53,0.11401666754458974
+weeds,little_mallow,treatment,744.53,0.13323588063208874
+weeds,little_mallow,treatment,747.54,0.15151474954896035
+weeds,little_mallow,treatment,750.54,0.17008215455127149
+weeds,little_mallow,treatment,753.55,0.184749860026371
+weeds,little_mallow,treatment,756.56,0.19798439921547936
+weeds,little_mallow,treatment,759.56,0.2094260614417499
+weeds,little_mallow,treatment,762.57,0.20982216295380862
+weeds,little_mallow,treatment,765.58,0.22065990650903264
+weeds,little_mallow,treatment,768.6,0.22874129137074198
+weeds,little_mallow,treatment,771.61,0.22756384141271982
+weeds,little_mallow,treatment,774.62,0.2208035456473261
+weeds,little_mallow,treatment,777.64,0.2188714110412801
+weeds,little_mallow,treatment,780.65,0.21445498059066662
+weeds,little_mallow,treatment,783.67,0.21554219752113402
+weeds,little_mallow,treatment,786.68,0.21784088142666846
+weeds,little_mallow,treatment,789.7,0.2185242629588504
+weeds,little_mallow,treatment,792.72,0.2218339087391271
+weeds,little_mallow,treatment,795.74,0.2225602675497402
+weeds,little_mallow,treatment,798.77,0.21947489194656558
+weeds,little_mallow,treatment,801.79,0.21921731775866932
+weeds,little_mallow,treatment,804.81,0.21336669275600098
+weeds,little_mallow,treatment,807.84,0.21144251111607512
+weeds,little_mallow,treatment,810.86,0.21331946362766369
+weeds,little_mallow,treatment,813.89,0.21799273963059976
+weeds,little_mallow,treatment,816.92,0.2178271322847904
+weeds,little_mallow,treatment,819.95,0.22576980518405218
+weeds,little_mallow,treatment,822.98,0.21855857333949802
+weeds,little_mallow,treatment,826.01,0.21470001364255822
+weeds,little_mallow,treatment,829.04,0.2215111798998174
+weeds,little_mallow,treatment,832.07,0.21073426572372558
+weeds,little_mallow,treatment,835.11,0.2248451439025681
+weeds,little_mallow,treatment,838.14,0.21408831823363184
+weeds,little_mallow,treatment,841.18,0.2128108340206522
+weeds,little_mallow,treatment,844.22,0.20896372863976548
+weeds,little_mallow,treatment,847.25,0.2159784602246223
+weeds,little_mallow,treatment,850.29,0.2139242913449275
+weeds,little_mallow,treatment,853.33,0.23234239170943805
+weeds,little_mallow,treatment,856.37,0.22364316025632958
+weeds,little_mallow,treatment,859.42,0.2365925853835896
+weeds,little_mallow,treatment,862.46,0.23261710935518393
+weeds,little_mallow,treatment,865.5,0.22337672357733063
+weeds,little_mallow,treatment,868.55,0.2153680614405695
+weeds,little_mallow,treatment,871.6,0.21318640722155482
+weeds,little_mallow,treatment,874.64,0.22205551148664093
+weeds,little_mallow,treatment,877.69,0.20749378863883436
+weeds,little_mallow,treatment,880.74,0.21464742611459545
+weeds,little_mallow,treatment,883.79,0.1989155003372932
+weeds,little_mallow,treatment,886.84,0.19598668439640934
+weeds,little_mallow,treatment,889.9,0.20347837173477443
+weeds,little_mallow,treatment,892.95,0.1922825212495894
+weeds,little_mallow,treatment,896.01,0.18990991808318683
+weeds,little_mallow,treatment,899.06,0.12450663630243386
+weeds,little_mallow,treatment,902.12,0.11068979692181159
+weeds,little_mallow,treatment,905.18,0.14188071366247712
+weeds,little_mallow,treatment,908.24,0.12432749034326482
+weeds,little_mallow,treatment,911.3,0.1074216747486306
+weeds,little_mallow,treatment,914.36,0.13893647352793412
+weeds,little_mallow,treatment,917.42,0.1266387489295222
+weeds,little_mallow,treatment,920.48,0.16781424309287257
+weeds,little_mallow,treatment,923.55,0.12381492007037445
+weeds,little_mallow,treatment,926.61,0.14392673376405601
+weeds,little_mallow,treatment,929.68,0.13830267314843564
+weeds,little_mallow,treatment,932.74,0.13993478549609098
+weeds,little_mallow,treatment,935.81,0.1374617417572137
+weeds,little_mallow,treatment,938.88,0.1206247897335081
+weeds,little_mallow,treatment,941.95,0.1344675588913529
+weeds,little_mallow,treatment,945.02,0.11200524700849397
+weeds,little_mallow,treatment,948.1,0.13503262067971722
+weeds,little_mallow,treatment,951.17,0.13560226032547992
+weeds,little_mallow,treatment,954.24,0.13363666529386195
+weeds,little_mallow,treatment,957.32,0.13186472528948157
+weeds,little_mallow,treatment,960.4,0.14726234230449303
+weeds,little_mallow,treatment,963.47,0.1435440913978881
+weeds,little_mallow,treatment,966.55,0.14587846987843428
+weeds,little_mallow,treatment,969.63,0.15225056231664527
+weeds,little_mallow,treatment,972.71,0.148100985126889
+weeds,little_mallow,treatment,975.79,0.1439135972090604
+weeds,little_mallow,treatment,978.88,0.1614010051548337
+weeds,little_mallow,treatment,981.96,0.13378396411658786
+weeds,little_mallow,treatment,985.05,0.16135639438762886
+weeds,little_mallow,treatment,988.13,0.15150939159330465
+weeds,little_mallow,treatment,991.22,0.13990132025186178
+weeds,little_mallow,treatment,994.31,0.14280334042293125
+weeds,little_mallow,treatment,997.4,0.13604190032855984
+weeds,little_mallow,treatment,1000.49,0.13562177269382028
+weeds,little_mallow,session x treatment,403.09,0.13930591209549895
+weeds,little_mallow,session x treatment,405.97,0.21084091579316824
+weeds,little_mallow,session x treatment,408.85,0.22753237458611228
+weeds,little_mallow,session x treatment,411.74,0.2222187747143021
+weeds,little_mallow,session x treatment,414.63,0.213611232753834
+weeds,little_mallow,session x treatment,417.52,0.20268237098044636
+weeds,little_mallow,session x treatment,420.4,0.19556373588138634
+weeds,little_mallow,session x treatment,423.29,0.18987819137269146
+weeds,little_mallow,session x treatment,426.19,0.18499696863389567
+weeds,little_mallow,session x treatment,429.08,0.1781027884119229
+weeds,little_mallow,session x treatment,431.97,0.17750945868510376
+weeds,little_mallow,session x treatment,434.87,0.17848806936628195
+weeds,little_mallow,session x treatment,437.76,0.17244477978157807
+weeds,little_mallow,session x treatment,440.66,0.16590428779700503
+weeds,little_mallow,session x treatment,443.56,0.163810874733706
+weeds,little_mallow,session x treatment,446.45,0.1611422254070378
+weeds,little_mallow,session x treatment,449.35,0.16086585631906228
+weeds,little_mallow,session x treatment,452.25,0.16144495255901717
+weeds,little_mallow,session x treatment,455.16,0.1625159050514403
+weeds,little_mallow,session x treatment,458.06,0.16557755750570458
+weeds,little_mallow,session x treatment,460.96,0.16736998879325368
+weeds,little_mallow,session x treatment,463.87,0.16941885740758963
+weeds,little_mallow,session x treatment,466.77,0.1696691423276787
+weeds,little_mallow,session x treatment,469.68,0.1692014798933704
+weeds,little_mallow,session x treatment,472.59,0.17118591421171211
+weeds,little_mallow,session x treatment,475.5,0.17010646863364662
+weeds,little_mallow,session x treatment,478.41,0.17296191551012907
+weeds,little_mallow,session x treatment,481.32,0.17280648921695668
+weeds,little_mallow,session x treatment,484.23,0.1739960628498888
+weeds,little_mallow,session x treatment,487.14,0.17300847940344435
+weeds,little_mallow,session x treatment,490.06,0.17529412625101548
+weeds,little_mallow,session x treatment,492.97,0.17475583789524268
+weeds,little_mallow,session x treatment,495.89,0.17406166656399763
+weeds,little_mallow,session x treatment,498.8,0.17330871387977867
+weeds,little_mallow,session x treatment,501.72,0.17338111798891842
+weeds,little_mallow,session x treatment,504.64,0.17174302114350304
+weeds,little_mallow,session x treatment,507.56,0.1698601058279254
+weeds,little_mallow,session x treatment,510.48,0.16110809343827373
+weeds,little_mallow,session x treatment,513.4,0.14870459157348437
+weeds,little_mallow,session x treatment,516.33,0.12244817037361788
+weeds,little_mallow,session x treatment,519.25,0.09161435511737225
+weeds,little_mallow,session x treatment,522.18,0.06726827107121994
+weeds,little_mallow,session x treatment,525.1,0.05191479525351248
+weeds,little_mallow,session x treatment,528.03,0.03961538227699276
+weeds,little_mallow,session x treatment,530.96,0.03698341286361202
+weeds,little_mallow,session x treatment,533.89,0.03816329274849707
+weeds,little_mallow,session x treatment,536.82,0.04367169258292585
+weeds,little_mallow,session x treatment,539.75,0.04900089284181158
+weeds,little_mallow,session x treatment,542.68,0.05209381441514597
+weeds,little_mallow,session x treatment,545.62,0.05345399068970259
+weeds,little_mallow,session x treatment,548.55,0.05422315703440705
+weeds,little_mallow,session x treatment,551.49,0.055140789151580764
+weeds,little_mallow,session x treatment,554.43,0.05564683691307662
+weeds,little_mallow,session x treatment,557.36,0.05495372807854086
+weeds,little_mallow,session x treatment,560.3,0.05071625902911365
+weeds,little_mallow,session x treatment,563.24,0.04468234887978112
+weeds,little_mallow,session x treatment,566.18,0.03829413596445214
+weeds,little_mallow,session x treatment,569.12,0.03201290390838994
+weeds,little_mallow,session x treatment,572.07,0.027555556697794564
+weeds,little_mallow,session x treatment,575.01,0.025887641433908416
+weeds,little_mallow,session x treatment,577.96,0.026752364817476018
+weeds,little_mallow,session x treatment,580.9,0.029963389021115526
+weeds,little_mallow,session x treatment,583.85,0.03484039301626449
+weeds,little_mallow,session x treatment,586.8,0.04335578965602107
+weeds,little_mallow,session x treatment,589.75,0.05187984649851039
+weeds,little_mallow,session x treatment,592.7,0.06160809610619566
+weeds,little_mallow,session x treatment,595.65,0.07255408993055547
+weeds,little_mallow,session x treatment,598.6,0.08350131480576445
+weeds,little_mallow,session x treatment,601.55,0.0887524223705727
+weeds,little_mallow,session x treatment,604.51,0.08920219775046935
+weeds,little_mallow,session x treatment,607.46,0.08495495140182135
+weeds,little_mallow,session x treatment,610.42,0.08638979687119407
+weeds,little_mallow,session x treatment,613.38,0.08962050629333813
+weeds,little_mallow,session x treatment,616.34,0.09556289760128746
+weeds,little_mallow,session x treatment,619.3,0.10497803479223408
+weeds,little_mallow,session x treatment,622.26,0.11872187827614003
+weeds,little_mallow,session x treatment,625.22,0.13136700260950898
+weeds,little_mallow,session x treatment,628.18,0.1435424733790227
+weeds,little_mallow,session x treatment,631.15,0.1502830991183182
+weeds,little_mallow,session x treatment,634.11,0.15144673811411893
+weeds,little_mallow,session x treatment,637.08,0.1450599438863811
+weeds,little_mallow,session x treatment,640.04,0.13907912421623309
+weeds,little_mallow,session x treatment,643.01,0.1359061178019435
+weeds,little_mallow,session x treatment,645.98,0.13846417624097607
+weeds,little_mallow,session x treatment,648.95,0.1449439201702544
+weeds,little_mallow,session x treatment,651.92,0.15733409243480606
+weeds,little_mallow,session x treatment,654.89,0.17039727673649432
+weeds,little_mallow,session x treatment,657.87,0.17144604765622123
+weeds,little_mallow,session x treatment,660.84,0.16743508801170662
+weeds,little_mallow,session x treatment,663.81,0.17166270156622954
+weeds,little_mallow,session x treatment,666.79,0.1816538594694889
+weeds,little_mallow,session x treatment,669.77,0.19543503282253602
+weeds,little_mallow,session x treatment,672.75,0.20680766289518954
+weeds,little_mallow,session x treatment,675.73,0.21409573218535374
+weeds,little_mallow,session x treatment,678.71,0.22275941853031048
+weeds,little_mallow,session x treatment,681.69,0.2359849599604997
+weeds,little_mallow,session x treatment,684.67,0.26120461092133973
+weeds,little_mallow,session x treatment,687.65,0.2986939277835894
+weeds,little_mallow,session x treatment,690.64,0.3216072505024129
+weeds,little_mallow,session x treatment,693.62,0.32374138060586105
+weeds,little_mallow,session x treatment,696.61,0.3091908328024489
+weeds,little_mallow,session x treatment,699.6,0.2807156425709344
+weeds,little_mallow,session x treatment,702.58,0.2591026478760945
+weeds,little_mallow,session x treatment,705.57,0.2473777071961826
+weeds,little_mallow,session x treatment,708.57,0.2414461430510041
+weeds,little_mallow,session x treatment,711.56,0.2347159057346816
+weeds,little_mallow,session x treatment,714.55,0.22894765511536008
+weeds,little_mallow,session x treatment,717.54,0.2203369251424375
+weeds,little_mallow,session x treatment,720.54,0.2019347164267086
+weeds,little_mallow,session x treatment,723.53,0.1948753029305965
+weeds,little_mallow,session x treatment,726.53,0.19233975924491553
+weeds,little_mallow,session x treatment,729.53,0.1862484290928244
+weeds,little_mallow,session x treatment,732.53,0.184609066614727
+weeds,little_mallow,session x treatment,735.53,0.182437670794476
+weeds,little_mallow,session x treatment,738.53,0.1771883910738388
+weeds,little_mallow,session x treatment,741.53,0.1714569262948102
+weeds,little_mallow,session x treatment,744.53,0.1661245435801824
+weeds,little_mallow,session x treatment,747.54,0.1587121050522102
+weeds,little_mallow,session x treatment,750.54,0.15715361121819285
+weeds,little_mallow,session x treatment,753.55,0.14932934471085663
+weeds,little_mallow,session x treatment,756.56,0.1511455507310628
+weeds,little_mallow,session x treatment,759.56,0.1311944435083787
+weeds,little_mallow,session x treatment,762.57,0.12012560339744564
+weeds,little_mallow,session x treatment,765.58,0.14229536996777747
+weeds,little_mallow,session x treatment,768.6,0.14771890612470073
+weeds,little_mallow,session x treatment,771.61,0.1449196346706519
+weeds,little_mallow,session x treatment,774.62,0.15039309611888796
+weeds,little_mallow,session x treatment,777.64,0.15437562814972952
+weeds,little_mallow,session x treatment,780.65,0.16061284355139083
+weeds,little_mallow,session x treatment,783.67,0.15873854124323664
+weeds,little_mallow,session x treatment,786.68,0.16366640753198108
+weeds,little_mallow,session x treatment,789.7,0.1638345372146006
+weeds,little_mallow,session x treatment,792.72,0.15911192774502578
+weeds,little_mallow,session x treatment,795.74,0.1667346009719122
+weeds,little_mallow,session x treatment,798.77,0.1717650144134785
+weeds,little_mallow,session x treatment,801.79,0.16615373180218437
+weeds,little_mallow,session x treatment,804.81,0.1732919140274352
+weeds,little_mallow,session x treatment,807.84,0.1783052357482258
+weeds,little_mallow,session x treatment,810.86,0.17665757994802567
+weeds,little_mallow,session x treatment,813.89,0.1783872454299786
+weeds,little_mallow,session x treatment,816.92,0.17698041085801294
+weeds,little_mallow,session x treatment,819.95,0.17891228218369762
+weeds,little_mallow,session x treatment,822.98,0.18319271355403394
+weeds,little_mallow,session x treatment,826.01,0.1866252530930612
+weeds,little_mallow,session x treatment,829.04,0.18291188912959194
+weeds,little_mallow,session x treatment,832.07,0.19931879901411395
+weeds,little_mallow,session x treatment,835.11,0.19958766897223076
+weeds,little_mallow,session x treatment,838.14,0.20830987841652504
+weeds,little_mallow,session x treatment,841.18,0.20911883389053915
+weeds,little_mallow,session x treatment,844.22,0.21718656300032402
+weeds,little_mallow,session x treatment,847.25,0.21595187242320596
+weeds,little_mallow,session x treatment,850.29,0.22220099122612455
+weeds,little_mallow,session x treatment,853.33,0.2216223378354078
+weeds,little_mallow,session x treatment,856.37,0.23035634232261945
+weeds,little_mallow,session x treatment,859.42,0.228562166512418
+weeds,little_mallow,session x treatment,862.46,0.23530990922729086
+weeds,little_mallow,session x treatment,865.5,0.23498790582664814
+weeds,little_mallow,session x treatment,868.55,0.2528304927338339
+weeds,little_mallow,session x treatment,871.6,0.25293501911820393
+weeds,little_mallow,session x treatment,874.64,0.26478198715112716
+weeds,little_mallow,session x treatment,877.69,0.2821790634948149
+weeds,little_mallow,session x treatment,880.74,0.2644246972656936
+weeds,little_mallow,session x treatment,883.79,0.2685961887619063
+weeds,little_mallow,session x treatment,886.84,0.2879795567844954
+weeds,little_mallow,session x treatment,889.9,0.2757128389708683
+weeds,little_mallow,session x treatment,892.95,0.27817306363543615
+weeds,little_mallow,session x treatment,896.01,0.17059721720544202
+weeds,little_mallow,session x treatment,899.06,0.11885138907614257
+weeds,little_mallow,session x treatment,902.12,0.11343518945640904
+weeds,little_mallow,session x treatment,905.18,0.1124745850505277
+weeds,little_mallow,session x treatment,908.24,0.07180490482180511
+weeds,little_mallow,session x treatment,911.3,0.09499124204164924
+weeds,little_mallow,session x treatment,914.36,0.08652223139331831
+weeds,little_mallow,session x treatment,917.42,0.07887140369422004
+weeds,little_mallow,session x treatment,920.48,0.08209081112865219
+weeds,little_mallow,session x treatment,923.55,0.12399616307044758
+weeds,little_mallow,session x treatment,926.61,0.10767842025809228
+weeds,little_mallow,session x treatment,929.68,0.13199686889178955
+weeds,little_mallow,session x treatment,932.74,0.16829840593871476
+weeds,little_mallow,session x treatment,935.81,0.15809511131607032
+weeds,little_mallow,session x treatment,938.88,0.19525518325359179
+weeds,little_mallow,session x treatment,941.95,0.18410243725852463
+weeds,little_mallow,session x treatment,945.02,0.16400746652718606
+weeds,little_mallow,session x treatment,948.1,0.16538935261129645
+weeds,little_mallow,session x treatment,951.17,0.16350656392664956
+weeds,little_mallow,session x treatment,954.24,0.15160812862246906
+weeds,little_mallow,session x treatment,957.32,0.16712673754152846
+weeds,little_mallow,session x treatment,960.4,0.15834375116915403
+weeds,little_mallow,session x treatment,963.47,0.18222068927760346
+weeds,little_mallow,session x treatment,966.55,0.1676757155519223
+weeds,little_mallow,session x treatment,969.63,0.15943404865529684
+weeds,little_mallow,session x treatment,972.71,0.15551462514578163
+weeds,little_mallow,session x treatment,975.79,0.124981449858419
+weeds,little_mallow,session x treatment,978.88,0.1513210779174261
+weeds,little_mallow,session x treatment,981.96,0.14317650395709267
+weeds,little_mallow,session x treatment,985.05,0.13312397892359484
+weeds,little_mallow,session x treatment,988.13,0.15071337843272833
+weeds,little_mallow,session x treatment,991.22,0.1473324336279035
+weeds,little_mallow,session x treatment,994.31,0.1404429710869235
+weeds,little_mallow,session x treatment,997.4,0.1330308910014497
+weeds,little_mallow,session x treatment,1000.49,0.12099098644512364
+potato,all_plants,session,409.759827,0.6438221252809168
+potato,all_plants,session,413.398185,0.5406100661875046
+potato,all_plants,session,417.036543,0.5028310068094746
+potato,all_plants,session,420.674901,0.4599638994799786
+potato,all_plants,session,424.313259,0.39684833029620914
+potato,all_plants,session,427.951617,0.3456649348382117
+potato,all_plants,session,431.589975,0.32417255511951426
+potato,all_plants,session,435.228332,0.2882121447088077
+potato,all_plants,session,438.86669,0.29709613588829975
+potato,all_plants,session,442.505048,0.3536056324224306
+potato,all_plants,session,446.143406,0.3703820230680617
+potato,all_plants,session,449.781764,0.41002968261900496
+potato,all_plants,session,453.420122,0.4419420638297645
+potato,all_plants,session,457.05848,0.48937363235707476
+potato,all_plants,session,460.696838,0.5354271670565989
+potato,all_plants,session,464.335196,0.5707070206486742
+potato,all_plants,session,467.973553,0.5939039269316592
+potato,all_plants,session,471.611911,0.6230805575856174
+potato,all_plants,session,475.250269,0.6423331044511538
+potato,all_plants,session,478.888627,0.6579943408051728
+potato,all_plants,session,482.526985,0.6726345723383397
+potato,all_plants,session,486.165343,0.6758645146344273
+potato,all_plants,session,489.803701,0.6851472394710308
+potato,all_plants,session,493.442059,0.7007184269955135
+potato,all_plants,session,497.080416,0.7074746038434383
+potato,all_plants,session,500.718774,0.711962015525782
+potato,all_plants,session,504.357132,0.7214136091382445
+potato,all_plants,session,507.99549,0.71392021160773
+potato,all_plants,session,511.633848,0.6945839724067767
+potato,all_plants,session,515.272206,0.5029210727529844
+potato,all_plants,session,518.910564,0.5518861063091768
+potato,all_plants,session,522.548922,0.6989575973472831
+potato,all_plants,session,526.187279,0.7081256096380731
+potato,all_plants,session,529.825637,0.7006983392023124
+potato,all_plants,session,533.463995,0.6876794637738002
+potato,all_plants,session,537.102353,0.6881979077329452
+potato,all_plants,session,540.740711,0.6776376114783476
+potato,all_plants,session,544.379069,0.6687027696193683
+potato,all_plants,session,548.017427,0.679838923777706
+potato,all_plants,session,551.655785,0.690205405862786
+potato,all_plants,session,555.294143,0.6942123998690013
+potato,all_plants,session,558.9325,0.6985643357255491
+potato,all_plants,session,562.570858,0.6999545177316544
+potato,all_plants,session,566.209216,0.6986546091334149
+potato,all_plants,session,569.847574,0.6967714306240105
+potato,all_plants,session,573.485932,0.6892284722978393
+potato,all_plants,session,577.12429,0.6802751286698913
+potato,all_plants,session,580.762648,0.6714901121886028
+potato,all_plants,session,584.401006,0.6500046147627528
+potato,all_plants,session,588.039363,0.62893382262762
+potato,all_plants,session,591.677721,0.6103453244570302
+potato,all_plants,session,595.316079,0.5944282523084061
+potato,all_plants,session,598.954437,0.5788943971458582
+potato,all_plants,session,602.592795,0.5508057273187444
+potato,all_plants,session,606.231153,0.5158580287006491
+potato,all_plants,session,609.869511,0.47208470603691555
+potato,all_plants,session,613.507869,0.38743524194655143
+potato,all_plants,session,617.146227,0.34602610779025755
+potato,all_plants,session,620.784584,0.3938394315915257
+potato,all_plants,session,624.422942,0.42940877794225196
+potato,all_plants,session,628.0613,0.44595756840712975
+potato,all_plants,session,631.699658,0.46044521274132594
+potato,all_plants,session,635.338016,0.5209341813918155
+potato,all_plants,session,638.976374,0.616973891190792
+potato,all_plants,session,642.614732,0.6985665543956636
+potato,all_plants,session,646.25309,0.7324978399368011
+potato,all_plants,session,649.891447,0.7422910180565266
+potato,all_plants,session,653.529805,0.7444696227180007
+potato,all_plants,session,657.168163,0.7435479893770153
+potato,all_plants,session,660.806521,0.7412971547327453
+potato,all_plants,session,664.444879,0.7379281710742235
+potato,all_plants,session,668.083237,0.7351302379245305
+potato,all_plants,session,671.721595,0.731902183488434
+potato,all_plants,session,675.359953,0.7301951772182105
+potato,all_plants,session,678.998311,0.7278103512781521
+potato,all_plants,session,682.636668,0.7285159175656034
+potato,all_plants,session,686.275026,0.7247715297636101
+potato,all_plants,session,689.913384,0.6402129976733351
+potato,all_plants,session,693.551742,0.45298599113952565
+potato,all_plants,session,697.1901,0.6992870372699511
+potato,all_plants,session,700.828458,0.7242565921664482
+potato,all_plants,session,704.466816,0.7183919509756488
+potato,all_plants,session,708.105174,0.7036180384009633
+potato,all_plants,session,711.743531,0.6820869030554577
+potato,all_plants,session,715.381889,0.6425751839851316
+potato,all_plants,session,719.020247,0.5786469752379068
+potato,all_plants,session,722.658605,0.5038540315180102
+potato,all_plants,session,726.296963,0.40537911364807
+potato,all_plants,session,729.935321,0.3090620714840641
+potato,all_plants,session,733.573679,0.22929705027532496
+potato,all_plants,session,737.212037,0.16190025557468854
+potato,all_plants,session,740.850395,0.10391920758100788
+potato,all_plants,session,744.488752,0.05510269035572709
+potato,all_plants,session,748.12711,0.016694661649918254
+potato,all_plants,session,751.765468,0.012388261221194647
+potato,all_plants,session,755.403826,0.08973205026304025
+potato,all_plants,session,759.042184,0.5192602041350469
+potato,all_plants,session,762.680542,0.04283106094141643
+potato,all_plants,session,766.3189,0.0983798056444359
+potato,all_plants,session,769.957258,0.033321586770612345
+potato,all_plants,session,773.595615,0.01727461614828347
+potato,all_plants,session,777.233973,0.009929453440406823
+potato,all_plants,session,780.872331,0.008615540037418597
+potato,all_plants,session,784.510689,0.01100068020855572
+potato,all_plants,session,788.149047,0.01684391850395955
+potato,all_plants,session,791.787405,0.006143788560622215
+potato,all_plants,session,795.425763,0.006557702644404908
+potato,all_plants,session,799.064121,0.009949218681322756
+potato,all_plants,session,802.702479,0.004179286277693801
+potato,all_plants,session,806.340836,0.009813619387580819
+potato,all_plants,session,809.979194,0.038073756180062146
+potato,all_plants,session,813.617552,0.15998243107217025
+potato,all_plants,session,817.25591,0.11502514598635492
+potato,all_plants,session,820.894268,0.1214394746511186
+potato,all_plants,session,824.532626,0.045043676097725895
+potato,all_plants,session,828.170984,0.03589891948911461
+potato,all_plants,session,831.809342,0.015341605610227902
+potato,all_plants,session,835.447699,0.009713997193298959
+potato,all_plants,session,839.086057,0.0077663754200415665
+potato,all_plants,session,842.724415,0.004136961299066833
+potato,all_plants,session,846.362773,0.00607266296024237
+potato,all_plants,session,850.001131,0.005594698039386996
+potato,all_plants,session,853.639489,0.006072775695743961
+potato,all_plants,session,857.277847,0.0033929923596350093
+potato,all_plants,session,860.916205,0.004596595165938802
+potato,all_plants,session,864.554562,0.011947844823265703
+potato,all_plants,session,868.19292,0.01162620885824329
+potato,all_plants,session,871.831278,0.01995324586133322
+potato,all_plants,session,875.469636,0.02017944899620186
+potato,all_plants,session,879.107994,0.0205428502183214
+potato,all_plants,session,882.746352,0.013282851512264382
+potato,all_plants,session,886.38471,0.024695274945157008
+potato,all_plants,session,890.023068,0.05825489191326716
+potato,all_plants,session,893.661426,0.2804936856035496
+potato,all_plants,session,897.299783,0.1255297668221896
+potato,all_plants,session,900.938141,0.06347763755816385
+potato,all_plants,session,904.576499,0.22107250326898906
+potato,all_plants,session,908.214857,0.0922950384605312
+potato,all_plants,session,911.853215,0.027264418040188074
+potato,all_plants,session,915.491573,0.016580211549216288
+potato,all_plants,session,919.129931,0.006255069117612564
+potato,all_plants,session,922.768289,0.1499329732006763
+potato,all_plants,session,926.406646,0.1867323229462549
+potato,all_plants,session,930.045004,0.07391699394301254
+potato,all_plants,session,933.683362,0.06959963814031712
+potato,all_plants,session,937.32172,0.08523864379297888
+potato,all_plants,session,940.960078,0.11095891412362288
+potato,all_plants,session,944.598436,0.08573704848109834
+potato,all_plants,session,948.236794,0.1383879259128693
+potato,all_plants,session,951.875152,0.12702148089531418
+potato,all_plants,session,955.51351,0.14184573190713812
+potato,all_plants,session,959.151867,0.13052703003516442
+potato,all_plants,session,962.790225,0.1747238018107983
+potato,all_plants,session,966.428583,0.06755065596164783
+potato,all_plants,session,970.066941,0.2221480024330914
+potato,all_plants,session,973.705299,0.008076777163538945
+potato,all_plants,session,977.343657,0.09839950395623667
+potato,all_plants,session,980.982015,0.02762931897372176
+potato,all_plants,session,984.620373,0.03360155504979191
+potato,all_plants,session,988.25873,0.016335768897225884
+potato,all_plants,water,409.759827,0.000323775356107282
+potato,all_plants,water,413.398185,0.0006252237093628964
+potato,all_plants,water,417.036543,0.0040952003071112845
+potato,all_plants,water,420.674901,0.0045996737336405835
+potato,all_plants,water,424.313259,0.007875885819889598
+potato,all_plants,water,427.951617,0.010161461179165434
+potato,all_plants,water,431.589975,0.01180800942940603
+potato,all_plants,water,435.228332,0.013769979735652142
+potato,all_plants,water,438.86669,0.014054328130541568
+potato,all_plants,water,442.505048,0.019595034285427592
+potato,all_plants,water,446.143406,0.0214178696512838
+potato,all_plants,water,449.781764,0.02063159268224863
+potato,all_plants,water,453.420122,0.020855363439381044
+potato,all_plants,water,457.05848,0.021437824879425964
+potato,all_plants,water,460.696838,0.01879798981820737
+potato,all_plants,water,464.335196,0.021610609671319163
+potato,all_plants,water,467.973553,0.019635016507202615
+potato,all_plants,water,471.611911,0.02086668018565229
+potato,all_plants,water,475.250269,0.019533865220939986
+potato,all_plants,water,478.888627,0.019620882131608994
+potato,all_plants,water,482.526985,0.021941957788616656
+potato,all_plants,water,486.165343,0.02137543994565389
+potato,all_plants,water,489.803701,0.02152238530445811
+potato,all_plants,water,493.442059,0.021437948636622982
+potato,all_plants,water,497.080416,0.021255042850991442
+potato,all_plants,water,500.718774,0.02112477668961039
+potato,all_plants,water,504.357132,0.01891771129103233
+potato,all_plants,water,507.99549,0.01712572617130106
+potato,all_plants,water,511.633848,0.012683242526084241
+potato,all_plants,water,515.272206,0.0018710578734076743
+potato,all_plants,water,518.910564,0.029576639207805414
+potato,all_plants,water,522.548922,0.02916979409620012
+potato,all_plants,water,526.187279,0.02702061415207197
+potato,all_plants,water,529.825637,0.02788603437986295
+potato,all_plants,water,533.463995,0.02838505390538217
+potato,all_plants,water,537.102353,0.026655325803152816
+potato,all_plants,water,540.740711,0.025559093995497995
+potato,all_plants,water,544.379069,0.026559064977678584
+potato,all_plants,water,548.017427,0.025914407627811886
+potato,all_plants,water,551.655785,0.0261883725469128
+potato,all_plants,water,555.294143,0.025687955581065892
+potato,all_plants,water,558.9325,0.02432150365363146
+potato,all_plants,water,562.570858,0.024611890444482934
+potato,all_plants,water,566.209216,0.02572580744967414
+potato,all_plants,water,569.847574,0.02637452204291481
+potato,all_plants,water,573.485932,0.02713585430938287
+potato,all_plants,water,577.12429,0.026999705660854745
+potato,all_plants,water,580.762648,0.028248433523672664
+potato,all_plants,water,584.401006,0.02786367526429615
+potato,all_plants,water,588.039363,0.02648735745581349
+potato,all_plants,water,591.677721,0.02618593673923733
+potato,all_plants,water,595.316079,0.025025998744085284
+potato,all_plants,water,598.954437,0.024737955235875044
+potato,all_plants,water,602.592795,0.02441663904930494
+potato,all_plants,water,606.231153,0.021742880662121006
+potato,all_plants,water,609.869511,0.015656191080413155
+potato,all_plants,water,613.507869,0.008027339692292107
+potato,all_plants,water,617.146227,0.0013605855561499686
+potato,all_plants,water,620.784584,3.941993537442292e-05
+potato,all_plants,water,624.422942,0.0005427082980114086
+potato,all_plants,water,628.0613,0.001225230350944824
+potato,all_plants,water,631.699658,0.0012316261488633767
+potato,all_plants,water,635.338016,0.0040895949275977185
+potato,all_plants,water,638.976374,0.008879306223590483
+potato,all_plants,water,642.614732,0.013895120396211923
+potato,all_plants,water,646.25309,0.01874446516901402
+potato,all_plants,water,649.891447,0.021271274945280128
+potato,all_plants,water,653.529805,0.022876148923546235
+potato,all_plants,water,657.168163,0.0230346505379857
+potato,all_plants,water,660.806521,0.023843527998976075
+potato,all_plants,water,664.444879,0.024358028678490507
+potato,all_plants,water,668.083237,0.024336356864290965
+potato,all_plants,water,671.721595,0.024257917576810166
+potato,all_plants,water,675.359953,0.024473551888876864
+potato,all_plants,water,678.998311,0.024121639316954508
+potato,all_plants,water,682.636668,0.024330419252871674
+potato,all_plants,water,686.275026,0.023290666197006385
+potato,all_plants,water,689.913384,0.01334847112972996
+potato,all_plants,water,693.551742,0.01945572677492823
+potato,all_plants,water,697.1901,0.028733758893966035
+potato,all_plants,water,700.828458,0.026333950214950674
+potato,all_plants,water,704.466816,0.0236452113767136
+potato,all_plants,water,708.105174,0.021070723549432572
+potato,all_plants,water,711.743531,0.0187585938970503
+potato,all_plants,water,715.381889,0.015751183637614852
+potato,all_plants,water,719.020247,0.01225522039241094
+potato,all_plants,water,722.658605,0.009208354874136447
+potato,all_plants,water,726.296963,0.005930336469522185
+potato,all_plants,water,729.935321,0.002797920546441827
+potato,all_plants,water,733.573679,0.001109548982169892
+potato,all_plants,water,737.212037,8.087012572635884e-05
+potato,all_plants,water,740.850395,0.00031979627224391736
+potato,all_plants,water,744.488752,0.0015939326199585515
+potato,all_plants,water,748.12711,0.005553176809035322
+potato,all_plants,water,751.765468,0.013572336790559646
+potato,all_plants,water,755.403826,0.00705324935860449
+potato,all_plants,water,759.042184,0.009443885072375986
+potato,all_plants,water,762.680542,0.04472394809910305
+potato,all_plants,water,766.3189,0.12839143958430912
+potato,all_plants,water,769.957258,0.0018455358635654567
+potato,all_plants,water,773.595615,0.00017661828286011014
+potato,all_plants,water,777.233973,9.755007128437575e-05
+potato,all_plants,water,780.872331,0.00019831211836389501
+potato,all_plants,water,784.510689,0.0009323120833817678
+potato,all_plants,water,788.149047,0.0013622606730357147
+potato,all_plants,water,791.787405,0.0014045214826066293
+potato,all_plants,water,795.425763,0.000763095342418706
+potato,all_plants,water,799.064121,0.0014016884739867146
+potato,all_plants,water,802.702479,0.0014032528550121076
+potato,all_plants,water,806.340836,0.0016194566343874007
+potato,all_plants,water,809.979194,0.001635298721952012
+potato,all_plants,water,813.617552,7.0568974551051286e-06
+potato,all_plants,water,817.25591,0.000385124367267813
+potato,all_plants,water,820.894268,0.00036124269851701225
+potato,all_plants,water,824.532626,0.0004609911478115242
+potato,all_plants,water,828.170984,0.0018482021052868031
+potato,all_plants,water,831.809342,0.0028819337197460845
+potato,all_plants,water,835.447699,0.005906468237162836
+potato,all_plants,water,839.086057,0.006277705580468118
+potato,all_plants,water,842.724415,0.009455980908455302
+potato,all_plants,water,846.362773,0.010091317619982719
+potato,all_plants,water,850.001131,0.007237632540140643
+potato,all_plants,water,853.639489,0.004589882835076254
+potato,all_plants,water,857.277847,0.006712762123555937
+potato,all_plants,water,860.916205,0.010905495489779076
+potato,all_plants,water,864.554562,0.0064522719374826105
+potato,all_plants,water,868.19292,0.003582847277534158
+potato,all_plants,water,871.831278,0.010197185354862129
+potato,all_plants,water,875.469636,0.004693344271595105
+potato,all_plants,water,879.107994,0.007911526535192248
+potato,all_plants,water,882.746352,0.011090310988335223
+potato,all_plants,water,886.38471,0.012476946410542868
+potato,all_plants,water,890.023068,0.020811644727287075
+potato,all_plants,water,893.661426,0.019593556916157755
+potato,all_plants,water,897.299783,0.0022680845266383623
+potato,all_plants,water,900.938141,0.004872139003235608
+potato,all_plants,water,904.576499,0.058775959564122765
+potato,all_plants,water,908.214857,2.3424950001728645e-05
+potato,all_plants,water,911.853215,0.00020241551454351184
+potato,all_plants,water,915.491573,0.00565538797327139
+potato,all_plants,water,919.129931,0.0010108487743961576
+potato,all_plants,water,922.768289,0.011599910283896488
+potato,all_plants,water,926.406646,0.007122265142934647
+potato,all_plants,water,930.045004,0.004905378438370721
+potato,all_plants,water,933.683362,0.015541474760655451
+potato,all_plants,water,937.32172,0.02843516249741817
+potato,all_plants,water,940.960078,0.01664728635908615
+potato,all_plants,water,944.598436,0.02189897203044019
+potato,all_plants,water,948.236794,0.026137267887255154
+potato,all_plants,water,951.875152,0.02594022495853214
+potato,all_plants,water,955.51351,0.020415584851975095
+potato,all_plants,water,959.151867,0.04005193851700834
+potato,all_plants,water,962.790225,0.054359734854279494
+potato,all_plants,water,966.428583,0.04855266663888537
+potato,all_plants,water,970.066941,0.004959184772506139
+potato,all_plants,water,973.705299,0.0299140475899276
+potato,all_plants,water,977.343657,0.0366944401723513
+potato,all_plants,water,980.982015,0.02044981470364051
+potato,all_plants,water,984.620373,0.0025076560841338063
+potato,all_plants,water,988.25873,0.022530403573015334
+potato,all_plants,plant within treatment,409.759827,0.09738155427041664
+potato,all_plants,plant within treatment,413.398185,0.11817556543121109
+potato,all_plants,plant within treatment,417.036543,0.13821593067588148
+potato,all_plants,plant within treatment,420.674901,0.1380553791529269
+potato,all_plants,plant within treatment,424.313259,0.15282601476755564
+potato,all_plants,plant within treatment,427.951617,0.1708708422832619
+potato,all_plants,plant within treatment,431.589975,0.1848523166664187
+potato,all_plants,plant within treatment,435.228332,0.1790809918794555
+potato,all_plants,plant within treatment,438.86669,0.18793690291475634
+potato,all_plants,plant within treatment,442.505048,0.16972503953668686
+potato,all_plants,plant within treatment,446.143406,0.16580364152644705
+potato,all_plants,plant within treatment,449.781764,0.1531059809233981
+potato,all_plants,plant within treatment,453.420122,0.14736971277635813
+potato,all_plants,plant within treatment,457.05848,0.13654127813573588
+potato,all_plants,plant within treatment,460.696838,0.12379851197937905
+potato,all_plants,plant within treatment,464.335196,0.11261489783969258
+potato,all_plants,plant within treatment,467.973553,0.11152569353328426
+potato,all_plants,plant within treatment,471.611911,0.10324453578221919
+potato,all_plants,plant within treatment,475.250269,0.09527752841128827
+potato,all_plants,plant within treatment,478.888627,0.09103083516415508
+potato,all_plants,plant within treatment,482.526985,0.08864199535996822
+potato,all_plants,plant within treatment,486.165343,0.08781095829854174
+potato,all_plants,plant within treatment,489.803701,0.08401016891226747
+potato,all_plants,plant within treatment,493.442059,0.08097562833259084
+potato,all_plants,plant within treatment,497.080416,0.07823330339652568
+potato,all_plants,plant within treatment,500.718774,0.07797562115194949
+potato,all_plants,plant within treatment,504.357132,0.07646869574404094
+potato,all_plants,plant within treatment,507.99549,0.07599195582413672
+potato,all_plants,plant within treatment,511.633848,0.08589203011187213
+potato,all_plants,plant within treatment,515.272206,0.14510378815440958
+potato,all_plants,plant within treatment,518.910564,0.14088709401236396
+potato,all_plants,plant within treatment,522.548922,0.08775400743971253
+potato,all_plants,plant within treatment,526.187279,0.08587967203258275
+potato,all_plants,plant within treatment,529.825637,0.08559467367936872
+potato,all_plants,plant within treatment,533.463995,0.08834297913386238
+potato,all_plants,plant within treatment,537.102353,0.08740750091190112
+potato,all_plants,plant within treatment,540.740711,0.08976831343994329
+potato,all_plants,plant within treatment,544.379069,0.09089776850941737
+potato,all_plants,plant within treatment,548.017427,0.08758705426122348
+potato,all_plants,plant within treatment,551.655785,0.08314825610068002
+potato,all_plants,plant within treatment,555.294143,0.08188295452834082
+potato,all_plants,plant within treatment,558.9325,0.08057846946594098
+potato,all_plants,plant within treatment,562.570858,0.07882539904075346
+potato,all_plants,plant within treatment,566.209216,0.0782822060574118
+potato,all_plants,plant within treatment,569.847574,0.07670263985791433
+potato,all_plants,plant within treatment,573.485932,0.07609239068215506
+potato,all_plants,plant within treatment,577.12429,0.077847332620141
+potato,all_plants,plant within treatment,580.762648,0.07873821977955547
+potato,all_plants,plant within treatment,584.401006,0.0817874595202521
+potato,all_plants,plant within treatment,588.039363,0.08612717707961516
+potato,all_plants,plant within treatment,591.677721,0.08937819992312387
+potato,all_plants,plant within treatment,595.316079,0.09296263596060572
+potato,all_plants,plant within treatment,598.954437,0.09708096977882691
+potato,all_plants,plant within treatment,602.592795,0.10404963775193557
+potato,all_plants,plant within treatment,606.231153,0.1104552680321893
+potato,all_plants,plant within treatment,609.869511,0.12457738519484719
+potato,all_plants,plant within treatment,613.507869,0.14064599669083885
+potato,all_plants,plant within treatment,617.146227,0.1511586015535915
+potato,all_plants,plant within treatment,620.784584,0.14492666580231708
+potato,all_plants,plant within treatment,624.422942,0.13618038401800853
+potato,all_plants,plant within treatment,628.0613,0.13160653501126943
+potato,all_plants,plant within treatment,631.699658,0.12736042098971734
+potato,all_plants,plant within treatment,635.338016,0.11655591134400209
+potato,all_plants,plant within treatment,638.976374,0.09834226441485917
+potato,all_plants,plant within treatment,642.614732,0.0773172325710788
+potato,all_plants,plant within treatment,646.25309,0.07082011625391367
+potato,all_plants,plant within treatment,649.891447,0.06729408965730604
+potato,all_plants,plant within treatment,653.529805,0.0664570829322892
+potato,all_plants,plant within treatment,657.168163,0.06709303984479958
+potato,all_plants,plant within treatment,660.806521,0.06722037811718008
+potato,all_plants,plant within treatment,664.444879,0.06835990014147948
+potato,all_plants,plant within treatment,668.083237,0.07038792478301403
+potato,all_plants,plant within treatment,671.721595,0.07167168543139502
+potato,all_plants,plant within treatment,675.359953,0.07128513258495137
+potato,all_plants,plant within treatment,678.998311,0.07127673471326848
+potato,all_plants,plant within treatment,682.636668,0.07064939918813588
+potato,all_plants,plant within treatment,686.275026,0.0697928347498624
+potato,all_plants,plant within treatment,689.913384,0.08688934741689872
+potato,all_plants,plant within treatment,693.551742,0.11312054853596452
+potato,all_plants,plant within treatment,697.1901,0.07206359525729214
+potato,all_plants,plant within treatment,700.828458,0.07059651587816207
+potato,all_plants,plant within treatment,704.466816,0.07479430749537623
+potato,all_plants,plant within treatment,708.105174,0.0815803081249864
+potato,all_plants,plant within treatment,711.743531,0.08853217028822823
+potato,all_plants,plant within treatment,715.381889,0.10142382199734086
+potato,all_plants,plant within treatment,719.020247,0.12081327583954554
+potato,all_plants,plant within treatment,722.658605,0.14100865697478315
+potato,all_plants,plant within treatment,726.296963,0.16831224540596493
+potato,all_plants,plant within treatment,729.935321,0.1924963185377271
+potato,all_plants,plant within treatment,733.573679,0.21138725588683102
+potato,all_plants,plant within treatment,737.212037,0.22546804364286158
+potato,all_plants,plant within treatment,740.850395,0.23843677019437245
+potato,all_plants,plant within treatment,744.488752,0.24610817420027697
+potato,all_plants,plant within treatment,748.12711,0.25501869596987164
+potato,all_plants,plant within treatment,751.765468,0.2494420169472274
+potato,all_plants,plant within treatment,755.403826,0.24529811344876262
+potato,all_plants,plant within treatment,759.042184,0.14126067467540088
+potato,all_plants,plant within treatment,762.680542,0.2216520327770851
+potato,all_plants,plant within treatment,766.3189,0.18061763663320105
+potato,all_plants,plant within treatment,769.957258,0.23690782078576408
+potato,all_plants,plant within treatment,773.595615,0.2526276270369743
+potato,all_plants,plant within treatment,777.233973,0.25050623996299226
+potato,all_plants,plant within treatment,780.872331,0.25101402984643834
+potato,all_plants,plant within treatment,784.510689,0.25258081628697976
+potato,all_plants,plant within treatment,788.149047,0.2529950214725601
+potato,all_plants,plant within treatment,791.787405,0.2559410123766227
+potato,all_plants,plant within treatment,795.425763,0.26110161686262573
+potato,all_plants,plant within treatment,799.064121,0.26164031904132734
+potato,all_plants,plant within treatment,802.702479,0.2652096637050847
+potato,all_plants,plant within treatment,806.340836,0.26255636817138595
+potato,all_plants,plant within treatment,809.979194,0.2538035365521994
+potato,all_plants,plant within treatment,813.617552,0.22226005864165083
+potato,all_plants,plant within treatment,817.25591,0.22556875683793554
+potato,all_plants,plant within treatment,820.894268,0.22468944415145464
+potato,all_plants,plant within treatment,824.532626,0.2388579846440131
+potato,all_plants,plant within treatment,828.170984,0.24381084659090854
+potato,all_plants,plant within treatment,831.809342,0.24792474777170687
+potato,all_plants,plant within treatment,835.447699,0.25645685265806883
+potato,all_plants,plant within treatment,839.086057,0.25490661973421397
+potato,all_plants,plant within treatment,842.724415,0.2534272822111461
+potato,all_plants,plant within treatment,846.362773,0.25995529212885043
+potato,all_plants,plant within treatment,850.001131,0.2616562544490272
+potato,all_plants,plant within treatment,853.639489,0.26770619627797637
+potato,all_plants,plant within treatment,857.277847,0.25418317012313
+potato,all_plants,plant within treatment,860.916205,0.2571059951198573
+potato,all_plants,plant within treatment,864.554562,0.2612885665519497
+potato,all_plants,plant within treatment,868.19292,0.26531602343713656
+potato,all_plants,plant within treatment,871.831278,0.2513699928135206
+potato,all_plants,plant within treatment,875.469636,0.25483488497527745
+potato,all_plants,plant within treatment,879.107994,0.26132279245332724
+potato,all_plants,plant within treatment,882.746352,0.2559415511954251
+potato,all_plants,plant within treatment,886.38471,0.2548493163959087
+potato,all_plants,plant within treatment,890.023068,0.247848459238591
+potato,all_plants,plant within treatment,893.661426,0.2057448718621273
+potato,all_plants,plant within treatment,897.299783,0.24499776704741272
+potato,all_plants,plant within treatment,900.938141,0.33478221029125177
+potato,all_plants,plant within treatment,904.576499,0.22123916857074075
+potato,all_plants,plant within treatment,908.214857,0.2198730531070207
+potato,all_plants,plant within treatment,911.853215,0.25073616261549847
+potato,all_plants,plant within treatment,915.491573,0.27640395401515966
+potato,all_plants,plant within treatment,919.129931,0.29691976865563235
+potato,all_plants,plant within treatment,922.768289,0.194359480456744
+potato,all_plants,plant within treatment,926.406646,0.18591186267976675
+potato,all_plants,plant within treatment,930.045004,0.22773727645781558
+potato,all_plants,plant within treatment,933.683362,0.23384252323252716
+potato,all_plants,plant within treatment,937.32172,0.24037504297700482
+potato,all_plants,plant within treatment,940.960078,0.21209538379544074
+potato,all_plants,plant within treatment,944.598436,0.24113702933161116
+potato,all_plants,plant within treatment,948.236794,0.20435933340660675
+potato,all_plants,plant within treatment,951.875152,0.22308580914994275
+potato,all_plants,plant within treatment,955.51351,0.22843800593441918
+potato,all_plants,plant within treatment,959.151867,0.2448553065956421
+potato,all_plants,plant within treatment,962.790225,0.2313516738870335
+potato,all_plants,plant within treatment,966.428583,0.2921521753067921
+potato,all_plants,plant within treatment,970.066941,0.31009126324322767
+potato,all_plants,plant within treatment,973.705299,0.3113842458493414
+potato,all_plants,plant within treatment,977.343657,0.31353677090489424
+potato,all_plants,plant within treatment,980.982015,0.324286983182855
+potato,all_plants,plant within treatment,984.620373,0.2730808640659406
+potato,all_plants,plant within treatment,988.25873,0.2174921174901087
+potato,all_plants,session x water,409.759827,0.011301196117056427
+potato,all_plants,session x water,413.398185,0.011369339535333345
+potato,all_plants,session x water,417.036543,0.008163306521460346
+potato,all_plants,session x water,420.674901,0.014277436193668731
+potato,all_plants,session x water,424.313259,0.021945152822675375
+potato,all_plants,session x water,427.951617,0.025702257987812397
+potato,all_plants,session x water,431.589975,0.025982698671991895
+potato,all_plants,session x water,435.228332,0.035235544206040616
+potato,all_plants,session x water,438.86669,0.038469754757204634
+potato,all_plants,session x water,442.505048,0.041559982389863415
+potato,all_plants,session x water,446.143406,0.05063975613551776
+potato,all_plants,session x water,449.781764,0.047908546899271647
+potato,all_plants,session x water,453.420122,0.048582374802245726
+potato,all_plants,session x water,457.05848,0.04953207641036779
+potato,all_plants,session x water,460.696838,0.047364515807468206
+potato,all_plants,session x water,464.335196,0.04651358454522818
+potato,all_plants,session x water,467.973553,0.04340949636859648
+potato,all_plants,session x water,471.611911,0.04580279651945713
+potato,all_plants,session x water,475.250269,0.04334726705892847
+potato,all_plants,session x water,478.888627,0.04137598727429092
+potato,all_plants,session x water,482.526985,0.040155579264999595
+potato,all_plants,session x water,486.165343,0.04339352319923583
+potato,all_plants,session x water,489.803701,0.040903513142817274
+potato,all_plants,session x water,493.442059,0.0389187347339887
+potato,all_plants,session x water,497.080416,0.03599249460312524
+potato,all_plants,session x water,500.718774,0.033731661200348026
+potato,all_plants,session x water,504.357132,0.03216300111548131
+potato,all_plants,session x water,507.99549,0.028237945331979677
+potato,all_plants,session x water,511.633848,0.017652683622548543
+potato,all_plants,session x water,515.272206,0.003633333966216368
+potato,all_plants,session x water,518.910564,0.05694125808913982
+potato,all_plants,session x water,522.548922,0.039794790802019794
+potato,all_plants,session x water,526.187279,0.03389491048277509
+potato,all_plants,session x water,529.825637,0.030591693832479006
+potato,all_plants,session x water,533.463995,0.029725699518909243
+potato,all_plants,session x water,537.102353,0.02900455097125549
+potato,all_plants,session x water,540.740711,0.027282849575206276
+potato,all_plants,session x water,544.379069,0.02662388660779314
+potato,all_plants,session x water,548.017427,0.027815720503691556
+potato,all_plants,session x water,551.655785,0.02967001081992897
+potato,all_plants,session x water,555.294143,0.030323606165337004
+potato,all_plants,session x water,558.9325,0.02976890215876891
+potato,all_plants,session x water,562.570858,0.031148188433397214
+potato,all_plants,session x water,566.209216,0.03403497865053392
+potato,all_plants,session x water,569.847574,0.037702039384670816
+potato,all_plants,session x water,573.485932,0.042242704003072305
+potato,all_plants,session x water,577.12429,0.04394070396157318
+potato,all_plants,session x water,580.762648,0.04675469266668524
+potato,all_plants,session x water,584.401006,0.05140157566801275
+potato,all_plants,session x water,588.039363,0.053371931483295436
+potato,all_plants,session x water,591.677721,0.05763905483433945
+potato,all_plants,session x water,595.316079,0.05901140088059305
+potato,all_plants,session x water,598.954437,0.06058983052877062
+potato,all_plants,session x water,602.592795,0.060901240796340586
+potato,all_plants,session x water,606.231153,0.060497617352622476
+potato,all_plants,session x water,609.869511,0.05476944603441973
+potato,all_plants,session x water,613.507869,0.046488859867622884
+potato,all_plants,session x water,617.146227,0.029723294827280682
+potato,all_plants,session x water,620.784584,0.016894129915927158
+potato,all_plants,session x water,624.422942,0.01118875101132272
+potato,all_plants,session x water,628.0613,0.010724332533515235
+potato,all_plants,session x water,631.699658,0.0075995678386781415
+potato,all_plants,session x water,635.338016,0.005584804823011249
+potato,all_plants,session x water,638.976374,0.006007815684144729
+potato,all_plants,session x water,642.614732,0.011365747876196248
+potato,all_plants,session x water,646.25309,0.0185499301228867
+potato,all_plants,session x water,649.891447,0.023301844237783566
+potato,all_plants,session x water,653.529805,0.025494953977323105
+potato,all_plants,session x water,657.168163,0.02817963558633982
+potato,all_plants,session x water,660.806521,0.031441954382809036
+potato,all_plants,session x water,664.444879,0.03338398670152022
+potato,all_plants,session x water,668.083237,0.03414559568877358
+potato,all_plants,session x water,671.721595,0.03516020699695032
+potato,all_plants,session x water,675.359953,0.03441881542837136
+potato,all_plants,session x water,678.998311,0.03485696421298595
+potato,all_plants,session x water,682.636668,0.033676500570066055
+potato,all_plants,session x water,686.275026,0.03003306158360802
+potato,all_plants,session x water,689.913384,0.015254661615782051
+potato,all_plants,session x water,693.551742,0.05698166451359237
+potato,all_plants,session x water,697.1901,0.05158934241977163
+potato,all_plants,session x water,700.828458,0.04209129875091861
+potato,all_plants,session x water,704.466816,0.0364404200203899
+potato,all_plants,session x water,708.105174,0.032305714384180104
+potato,all_plants,session x water,711.743531,0.02972601912206883
+potato,all_plants,session x water,715.381889,0.026180185495537616
+potato,all_plants,session x water,719.020247,0.024636755755989347
+potato,all_plants,session x water,722.658605,0.023618601463789475
+potato,all_plants,session x water,726.296963,0.02568485769810937
+potato,all_plants,session x water,729.935321,0.029926114123728736
+potato,all_plants,session x water,733.573679,0.03997995856074218
+potato,all_plants,session x water,737.212037,0.05807964944571067
+potato,all_plants,session x water,740.850395,0.0808440219088529
+potato,all_plants,session x water,744.488752,0.1181925538894654
+potato,all_plants,session x water,748.12711,0.17940492393805335
+potato,all_plants,session x water,751.765468,0.23359428769068266
+potato,all_plants,session x water,755.403826,0.2250454364775172
+potato,all_plants,session x water,759.042184,0.06821623699776166
+potato,all_plants,session x water,762.680542,0.04180034809435158
+potato,all_plants,session x water,766.3189,0.21686873039139476
+potato,all_plants,session x water,769.957258,0.029223722552058264
+potato,all_plants,session x water,773.595615,0.014035613921161174
+potato,all_plants,session x water,777.233973,0.008565177585325967
+potato,all_plants,session x water,780.872331,0.004068997751061071
+potato,all_plants,session x water,784.510689,0.0017318830108291488
+potato,all_plants,session x water,788.149047,0.0007514899741569546
+potato,all_plants,session x water,791.787405,0.0011539748233116113
+potato,all_plants,session x water,795.425763,0.0018980735827492864
+potato,all_plants,session x water,799.064121,0.004214481518347197
+potato,all_plants,session x water,802.702479,0.005439623888276345
+potato,all_plants,session x water,806.340836,0.00684480006192195
+potato,all_plants,session x water,809.979194,0.013491735975766568
+potato,all_plants,session x water,813.617552,0.05037592446107844
+potato,all_plants,session x water,817.25591,0.04510208601122932
+potato,all_plants,session x water,820.894268,0.03876912057226689
+potato,all_plants,session x water,824.532626,0.03397655454716042
+potato,all_plants,session x water,828.170984,0.04163239160661677
+potato,all_plants,session x water,831.809342,0.031315438385087394
+potato,all_plants,session x water,835.447699,0.02440480970077822
+potato,all_plants,session x water,839.086057,0.024608788370082877
+potato,all_plants,session x water,842.724415,0.02270292036206242
+potato,all_plants,session x water,846.362773,0.022646904512245426
+potato,all_plants,session x water,850.001131,0.03154376008268442
+potato,all_plants,session x water,853.639489,0.03377022769033025
+potato,all_plants,session x water,857.277847,0.021307843163991754
+potato,all_plants,session x water,860.916205,0.027326777655496536
+potato,all_plants,session x water,864.554562,0.031096133872884332
+potato,all_plants,session x water,868.19292,0.023132139849909774
+potato,all_plants,session x water,871.831278,0.026913946009636088
+potato,all_plants,session x water,875.469636,0.030374536942973755
+potato,all_plants,session x water,879.107994,0.024783737410967167
+potato,all_plants,session x water,882.746352,0.027870237890548988
+potato,all_plants,session x water,886.38471,0.030246704028280322
+potato,all_plants,session x water,890.023068,0.027267236052248664
+potato,all_plants,session x water,893.661426,0.06487601127324322
+potato,all_plants,session x water,897.299783,0.12567869120983943
+potato,all_plants,session x water,900.938141,0.066041929860935
+potato,all_plants,session x water,904.576499,0.10793424621168224
+potato,all_plants,session x water,908.214857,0.09345291155582305
+potato,all_plants,session x water,911.853215,0.07398695980565657
+potato,all_plants,session x water,915.491573,0.0556251931053742
+potato,all_plants,session x water,919.129931,0.18527730401426698
+potato,all_plants,session x water,922.768289,0.19404729410205693
+potato,all_plants,session x water,926.406646,0.11962177024034697
+potato,all_plants,session x water,930.045004,0.005303458379820885
+potato,all_plants,session x water,933.683362,0.017067375274004343
+potato,all_plants,session x water,937.32172,0.018864075828060604
+potato,all_plants,session x water,940.960078,0.007766362718926116
+potato,all_plants,session x water,944.598436,0.014456532996971746
+potato,all_plants,session x water,948.236794,0.022581015337227946
+potato,all_plants,session x water,951.875152,0.01980845716636611
+potato,all_plants,session x water,955.51351,0.01473991059217208
+potato,all_plants,session x water,959.151867,0.011913587679018664
+potato,all_plants,session x water,962.790225,0.020539512888258955
+potato,all_plants,session x water,966.428583,0.018980654708471826
+potato,all_plants,session x water,970.066941,0.009908796106498984
+potato,all_plants,session x water,973.705299,0.015347359771391022
+potato,all_plants,session x water,977.343657,0.03951117051915757
+potato,all_plants,session x water,980.982015,0.15697571105745675
+potato,all_plants,session x water,984.620373,0.23364993027668413
+potato,all_plants,session x water,988.25873,0.3432385255043426

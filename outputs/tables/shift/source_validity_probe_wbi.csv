@@ -1,0 +1,5 @@
+rep,task,direction,source_S1_bacc,source_S1_ci_acq,source_S1_ci_ses,chance,valid_acq_criterion,valid_session_criterion,transfer_S5_bacc,transfer_S5_ci_acq,interpretation
+probe_wbi,five_way,AS->LM,0.22000000000000003,"[0.162, 0.282]","[0.187, 0.247]",0.2,False,False,0.17777777777777776,"[0.113, 0.250]",NOT interpretable as isolated species generalization (source temporal validity not established)
+probe_wbi,five_way,LM->AS,0.2111111111111111,"[0.137, 0.293]","[0.200, 0.233]",0.2,False,False,0.2,"[0.143, 0.264]",NOT interpretable as isolated species generalization (source temporal validity not established)
+probe_wbi,binary,AS->LM,0.5666666666666667,"[0.467, 0.669]","[0.475, 0.658]",0.5,False,False,0.5,"[0.391, 0.613]",NOT interpretable as isolated species generalization (source temporal validity not established)
+probe_wbi,binary,LM->AS,0.4513888888888889,"[0.397, 0.525]","[0.354, 0.500]",0.5,False,False,0.5,"[0.500, 0.500]",NOT interpretable as isolated species generalization (source temporal validity not established)

@@ -1,0 +1,65 @@
+feature,contrast,scope,n_sessions,mean_g,sd_g,sign_consistency,n_ci_excluding_0,g_AS,g_LM,same_sign
+WBI_meanspec,drought-standard,within AS across sessions,5.0,0.16835326018989222,1.2541813882351318,0.6,1.0,,,
+WBI_meanspec,drought-standard,within LM across sessions,3.0,-1.1733389066688575,1.4940430331682149,0.6666666666666666,2.0,,,
+WBI_meanspec,drought-standard,AS vs LM on 2025-01-24,,,,,,0.049168507706372766,-1.3688712912094219,False
+WBI_meanspec,drought-standard,AS vs LM on 2025-02-05,,,,,,-0.7839542197895644,-2.5599883906514873,True
+WBI_meanspec,overwater-standard,within AS across sessions,5.0,0.6412062795037932,1.1958149396401971,0.6,2.0,,,
+WBI_meanspec,overwater-standard,within LM across sessions,3.0,-0.3775894869790007,0.45405632322013506,0.6666666666666666,0.0,,,
+WBI_meanspec,overwater-standard,AS vs LM on 2025-01-24,,,,,,1.5869379297366115,-0.4864822629688071,False
+WBI_meanspec,overwater-standard,AS vs LM on 2025-02-05,,,,,,-0.41217899786938433,-0.7672983839454646,True
+WBI_meanspec,highfert-standard,within AS across sessions,5.0,0.7130639366845072,0.5729664334478489,0.8,3.0,,,
+WBI_meanspec,highfert-standard,within LM across sessions,3.0,0.33873595260686457,0.7807937822765453,0.6666666666666666,1.0,,,
+WBI_meanspec,highfert-standard,AS vs LM on 2025-01-24,,,,,,0.4994493842034928,-0.44966147564835374,False
+WBI_meanspec,highfert-standard,AS vs LM on 2025-02-05,,,,,,1.2863520901075218,0.3541721398365087,True
+WBI_meanspec,lowfert-standard,within AS across sessions,5.0,0.11506738901589841,0.5706468419006645,0.6,0.0,,,
+WBI_meanspec,lowfert-standard,within LM across sessions,3.0,0.13594959122941852,0.23508583483315496,0.6666666666666666,0.0,,,
+WBI_meanspec,lowfert-standard,AS vs LM on 2025-01-24,,,,,,-0.32957646872570606,0.07137546763943826,False
+WBI_meanspec,lowfert-standard,AS vs LM on 2025-02-05,,,,,,0.767754346785122,-0.06010078731584935,False
+NDWI970_meanspec,drought-standard,within AS across sessions,5.0,0.5790916117152539,1.8440533937353865,0.6,1.0,,,
+NDWI970_meanspec,drought-standard,within LM across sessions,3.0,-1.3068503156814828,1.473985227198248,0.6666666666666666,2.0,,,
+NDWI970_meanspec,drought-standard,AS vs LM on 2025-01-24,,,,,,0.16104140234688538,-1.37967376980942,False
+NDWI970_meanspec,drought-standard,AS vs LM on 2025-02-05,,,,,,-0.5917194313835388,-2.7430739842247664,True
+NDWI970_meanspec,overwater-standard,within AS across sessions,5.0,0.9937272238552923,1.4834807745659881,0.6,3.0,,,
+NDWI970_meanspec,overwater-standard,within LM across sessions,3.0,-0.32698463554586094,0.4167369471858981,0.6666666666666666,0.0,,,
+NDWI970_meanspec,overwater-standard,AS vs LM on 2025-01-24,,,,,,1.8640197313370697,-0.5065040055553818,False
+NDWI970_meanspec,overwater-standard,AS vs LM on 2025-02-05,,,,,,-0.7218148230029594,-0.6238763180459376,True
+NDWI970_meanspec,highfert-standard,within AS across sessions,5.0,0.8830143373928087,0.4730534806576436,1.0,2.0,,,
+NDWI970_meanspec,highfert-standard,within LM across sessions,3.0,0.36111407806841717,0.6848081692285097,0.6666666666666666,0.0,,,
+NDWI970_meanspec,highfert-standard,AS vs LM on 2025-01-24,,,,,,0.7490777760089654,-0.38335953349295937,False
+NDWI970_meanspec,highfert-standard,AS vs LM on 2025-02-05,,,,,,1.2127878358103024,0.5025230044482981,True
+NDWI970_meanspec,lowfert-standard,within AS across sessions,5.0,0.37363035534783384,0.8916360367720714,0.6,1.0,,,
+NDWI970_meanspec,lowfert-standard,within LM across sessions,3.0,0.1352867962734126,0.18625596496304098,0.6666666666666666,0.0,,,
+NDWI970_meanspec,lowfert-standard,AS vs LM on 2025-01-24,,,,,,-0.3891972852119834,0.16285738245023768,False
+NDWI970_meanspec,lowfert-standard,AS vs LM on 2025-02-05,,,,,,0.47745796783454425,-0.06321769334777301,False
+WBI_roi_median,drought-standard,within AS across sessions,5.0,0.16144344778777936,1.1729402865134706,0.6,1.0,,,
+WBI_roi_median,drought-standard,within LM across sessions,3.0,-1.0782499156046592,1.5366104992781502,0.6666666666666666,2.0,,,
+WBI_roi_median,drought-standard,AS vs LM on 2025-01-24,,,,,,0.10253675439699157,-1.310135309758335,False
+WBI_roi_median,drought-standard,AS vs LM on 2025-02-05,,,,,,-0.6586035080089137,-2.485738772446635,True
+WBI_roi_median,overwater-standard,within AS across sessions,5.0,0.5682293679435556,1.2312431517805804,0.6,2.0,,,
+WBI_roi_median,overwater-standard,within LM across sessions,3.0,-0.3432666387170226,0.41549396496913243,0.6666666666666666,0.0,,,
+WBI_roi_median,overwater-standard,AS vs LM on 2025-01-24,,,,,,1.9205151669353728,-0.48990773945845034,False
+WBI_roi_median,overwater-standard,AS vs LM on 2025-02-05,,,,,,-0.36827599228689123,-0.6655564087447754,True
+WBI_roi_median,highfert-standard,within AS across sessions,5.0,0.7614381372823076,0.5732556067704934,0.8,2.0,,,
+WBI_roi_median,highfert-standard,within LM across sessions,3.0,0.4385149401321696,0.8421381031083898,0.6666666666666666,1.0,,,
+WBI_roi_median,highfert-standard,AS vs LM on 2025-01-24,,,,,,0.8209295248303139,-0.4204771229800892,False
+WBI_roi_median,highfert-standard,AS vs LM on 2025-02-05,,,,,,1.3281519056204758,0.4733008738448236,True
+WBI_roi_median,lowfert-standard,within AS across sessions,5.0,0.08916802494268906,0.5635880512998859,0.6,0.0,,,
+WBI_roi_median,lowfert-standard,within LM across sessions,3.0,0.1640496531670841,0.19721101640432234,1.0,0.0,,,
+WBI_roi_median,lowfert-standard,AS vs LM on 2025-01-24,,,,,,-0.24740879270665878,0.0887308334603667,False
+WBI_roi_median,lowfert-standard,AS vs LM on 2025-02-05,,,,,,0.8347938526844575,0.015597560045166846,True
+NDWI970_roi_median,drought-standard,within AS across sessions,5.0,0.6474583863847772,1.917622858240834,0.6,1.0,,,
+NDWI970_roi_median,drought-standard,within LM across sessions,3.0,-1.259010960895019,1.5471177992651586,0.6666666666666666,2.0,,,
+NDWI970_roi_median,drought-standard,AS vs LM on 2025-01-24,,,,,,0.216949124764278,-1.321935497584336,False
+NDWI970_roi_median,drought-standard,AS vs LM on 2025-02-05,,,,,,-0.44217780502672216,-2.773706466457957,True
+NDWI970_roi_median,overwater-standard,within AS across sessions,5.0,0.975452495129099,1.4594933908697243,0.6,2.0,,,
+NDWI970_roi_median,overwater-standard,within LM across sessions,3.0,-0.26629982993838835,0.40454772960051744,0.6666666666666666,0.0,,,
+NDWI970_roi_median,overwater-standard,AS vs LM on 2025-01-24,,,,,,2.302450727393768,-0.4999825595755956,False
+NDWI970_roi_median,overwater-standard,AS vs LM on 2025-02-05,,,,,,-0.5866672179562142,-0.49974856193514045,True
+NDWI970_roi_median,highfert-standard,within AS across sessions,5.0,0.9136851839602537,0.4649762479458992,1.0,3.0,,,
+NDWI970_roi_median,highfert-standard,within LM across sessions,3.0,0.4521843924755369,0.725371554054317,0.6666666666666666,1.0,,,
+NDWI970_roi_median,highfert-standard,AS vs LM on 2025-01-24,,,,,,1.0982238730909784,-0.34518917000558064,False
+NDWI970_roi_median,highfert-standard,AS vs LM on 2025-02-05,,,,,,1.1516413174481916,0.6288116257941403,True
+NDWI970_roi_median,lowfert-standard,within AS across sessions,5.0,0.35451869405804065,0.7639060288893407,0.6,1.0,,,
+NDWI970_roi_median,lowfert-standard,within LM across sessions,3.0,0.15857476370905352,0.1564084313118301,1.0,0.0,,,
+NDWI970_roi_median,lowfert-standard,AS vs LM on 2025-01-24,,,,,,-0.26241766505696495,0.14939450194850828,False
+NDWI970_roi_median,lowfert-standard,AS vs LM on 2025-02-05,,,,,,0.5562780558045722,0.006958654378080476,True

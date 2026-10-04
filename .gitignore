@@ -1,0 +1,112 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+
+# ---------------------------------------------------------------------------
+# Virtual environments
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+
+# ---------------------------------------------------------------------------
+# Testing / lint / coverage
+# ---------------------------------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# OS
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Editors / IDEs / local AI tooling
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.claude/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Secrets
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------------------------------------------------------------------------
+# Logs
+# ---------------------------------------------------------------------------
+logs/
+outputs/logs/
+*.log
+
+# ---------------------------------------------------------------------------
+# Checkpoints / model binaries
+# ---------------------------------------------------------------------------
+checkpoints/
+models/checkpoints/
+outputs/models/
+*.ckpt
+*.pth
+*.pt
+*.joblib
+
+# ---------------------------------------------------------------------------
+# Datasets: nothing dataset-derived is redistributed from this repository.
+#
+# Both source records (Zenodo 10.5281/zenodo.17398082 and 10.5281/zenodo.14267877)
+# are CC BY 4.0, so redistribution would be permitted; keeping dataset-derived
+# arrays out of Git is this repository's own choice, so that every array is
+# provably regenerated from the public source by scripts/01_prepare_data.py.
+# See data/README.md and data/processed/README.md.
+# ---------------------------------------------------------------------------
+
+# inputs as published
+data/raw/**
+
+# intermediate representations
+data/interim/**
+
+# analysis-ready arrays and feature matrices rebuilt by scripts/01_prepare_data.py
+data/processed/**
+!data/processed/README.md
+
+# external dataset payloads (fetched by scripts/06_run_external_validation.py)
+data/external/**/data/**
+data/external/**/*.zip
+
+# ---------------------------------------------------------------------------
+# Archives, hyperspectral cubes and MATLAB products
+# ---------------------------------------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.hdr
+*.raw
+*.mat
+*.npy
+*.npz
+
+# ---------------------------------------------------------------------------
+# Kept on purpose (do not add blanket ignores that would catch these):
+#   src/, scripts/, tests/, configs/, docs/
+#   outputs/tables/**.csv, **.json   analysis results
+#   outputs/figures/**.png, **.pdf   final figures
+# ---------------------------------------------------------------------------

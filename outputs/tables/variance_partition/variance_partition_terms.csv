@@ -1,0 +1,51 @@
+dataset,scope,input,term,partition,plot_group,df,ss,ss_fraction,pseudo_F,F_error_term,p_perm,n_perm,permutation_scheme,n_obs,n_bands
+weeds,annual_sowthistle,snv_bandz,session,main,session,4,8053.120052985831,0.2671018259696793,20.940658239324538,residual (incl. unidentified plant),0.001,999,session labels within treatment,150,201
+weeds,annual_sowthistle,snv_bandz,treatment,main,treatment,4,5792.175465786041,0.19211195574746404,15.061487484748827,residual (incl. unidentified plant),0.001,999,treatment labels within session,150,201
+weeds,annual_sowthistle,snv_bandz,session x treatment,main,session x treatment,16,4286.935088324613,0.1421869017686439,2.786846650370314,residual (incl. unidentified plant),,0,,150,201
+weeds,annual_sowthistle,snv_bandz,residual,main,residual,125,12017.769392903514,0.3985993165142127,,,,0,,150,201
+weeds,annual_sowthistle,snv,session,main,session,4,43.69034906905053,0.27494612941969654,24.25470108959566,residual (incl. unidentified plant),0.001,999,session labels within treatment,150,201
+weeds,annual_sowthistle,snv,treatment,main,treatment,4,31.53256165136954,0.19843640441118635,17.505304346148954,residual (incl. unidentified plant),0.001,999,treatment labels within session,150,201
+weeds,annual_sowthistle,snv,session x treatment,main,session x treatment,16,27.39113062974816,0.17237411711167672,3.8015471384802537,residual (incl. unidentified plant),,0,,150,201
+weeds,annual_sowthistle,snv,residual,main,residual,125,56.291083669280944,0.3542433490574404,,,,0,,150,201
+weeds,little_mallow,snv_bandz,session,main,session,2,4975.359450332893,0.2750336899023158,26.044531153258404,residual (incl. unidentified plant),0.001,999,session labels within treatment,90,201
+weeds,little_mallow,snv_bandz,treatment,main,treatment,4,3085.658998236686,0.17057263671844589,8.07625486260399,residual (incl. unidentified plant),0.001,999,treatment labels within session,90,201
+weeds,little_mallow,snv_bandz,session x treatment,main,session x treatment,8,2865.2519265974106,0.15838871899377616,3.74968601812312,residual (incl. unidentified plant),,0,,90,201
+weeds,little_mallow,snv_bandz,residual,main,residual,75,7163.72962483301,0.3960049543854621,,,,0,,90,201
+weeds,little_mallow,snv,session,main,session,2,29.463042379561738,0.22650903302861938,19.209929449344955,residual (incl. unidentified plant),0.001,999,session labels within treatment,90,201
+weeds,little_mallow,snv,treatment,main,treatment,4,21.45476232681975,0.16494214704310117,6.994261918731321,residual (incl. unidentified plant),0.001,999,treatment labels within session,90,201
+weeds,little_mallow,snv,session x treatment,main,session x treatment,8,21.641404985343442,0.16637703783134572,3.527553753592823,residual (incl. unidentified plant),,0,,90,201
+weeds,little_mallow,snv,residual,main,residual,75,57.51526012352118,0.44217178209693364,,,,0,,90,201
+weeds,shared_dates_both_species,snv_bandz,species,main,species,1,4212.707390004362,0.1746561936154379,46.371360189211906,residual,,0,,120,201
+weeds,shared_dates_both_species,snv_bandz,date,main,date,1,2180.2066996111466,0.0903899958379414,23.998616755220855,residual,,0,,120,201
+weeds,shared_dates_both_species,snv_bandz,treatment,main,treatment,4,3909.862004769944,0.16210041479145706,10.759447697666554,residual,,0,,120,201
+weeds,shared_dates_both_species,snv_bandz,species x date,main,interactions,1,438.6542432839338,0.01818632849435878,4.8284848746222595,residual,,0,,120,201
+weeds,shared_dates_both_species,snv_bandz,species x treatment,main,interactions,4,2939.4425757012805,0.12186743680353568,8.08897567611548,residual,,0,,120,201
+weeds,shared_dates_both_species,snv_bandz,date x treatment,main,interactions,4,561.9033668030277,0.02329615948602934,1.5462872804421783,residual,,0,,120,201
+weeds,shared_dates_both_species,snv_bandz,species x date x treatment,main,interactions,4,792.5055385717671,0.03285678020612633,2.180875407359988,residual,,0,,120,201
+weeds,shared_dates_both_species,snv_bandz,residual,main,residual,100,9084.718181254537,0.3766466907651135,,,,0,,120,201
+weeds,shared_dates_both_species,snv,species,main,species,1,23.72980297121275,0.13497024596880344,36.54243078102983,residual,,0,,120,201
+weeds,shared_dates_both_species,snv,date,main,date,1,25.472714212264904,0.14488356717049986,39.226406432276974,residual,,0,,120,201
+weeds,shared_dates_both_species,snv,treatment,main,treatment,4,24.23266403296129,0.1378304164166858,9.329201438573756,residual,,0,,120,201
+weeds,shared_dates_both_species,snv,species x date,main,interactions,1,4.735061753455553,0.02693205882563246,7.291702614617549,residual,,0,,120,201
+weeds,shared_dates_both_species,snv,species x treatment,main,interactions,4,22.57915994472021,0.12842562473885105,8.692627898919842,residual,,0,,120,201
+weeds,shared_dates_both_species,snv,date x treatment,main,interactions,4,3.4369623441061368,0.019548735972745954,1.3231774270193803,residual,,0,,120,201
+weeds,shared_dates_both_species,snv,species x date x treatment,main,interactions,4,6.691033109511216,0.03805722220583539,2.5759444205511297,residual,,0,,120,201
+weeds,shared_dates_both_species,snv,residual,main,residual,100,64.93766961866022,0.3693521287009461,,,,0,,120,201
+potato,all_plants,snv_bandz,water,main,water,1,537.6656217672081,0.016001953028785956,5.727270630878243,plant within treatment,0.004,999,water labels among plants within nematode cell,210,160
+potato,all_plants,snv_bandz,nematode,main,nematode (+ water x nematode),4,447.0845838257589,0.013306088804338062,1.1905979770696298,plant within treatment,,0,,210,160
+potato,all_plants,snv_bandz,water x nematode,main,nematode (+ water x nematode),4,181.2292495705997,0.005393727665791658,0.4826182465926739,plant within treatment,,0,,210,160
+potato,all_plants,snv_bandz,plant within treatment,main,plant within treatment,60,5632.689527906178,0.16763956928292198,1.0083014692651846,residual,0.467,999,plant labels within treatment x session cell,210,160
+potato,all_plants,snv_bandz,session,main,session,2,12251.500592356104,0.3646279938201221,65.79382364378935,residual,0.001,999,session labels within plant,210,160
+potato,all_plants,snv_bandz,session x treatment,main,session x treatment,18,3377.200611764125,0.10051192296917039,2.0151630477615816,residual,,0,,210,160
+potato,all_plants,snv_bandz,residual,main,residual,120,11172.629812810028,0.33251874442886986,,,,0,,210,160
+potato,all_plants,snv_bandz,treatment,detail,,9,1165.9794551635666,0.03470176949891567,1.3800150583919395,plant within treatment,,0,,210,160
+potato,all_plants,snv_bandz,session x water,detail,,2,1487.466519849247,0.04426983690027521,7.988091674587405,residual,,0,,210,160
+potato,all_plants,snv,water,main,water,1,1.2288609589010495,0.016204508767200972,6.149406710751074,plant within treatment,0.007,999,water labels among plants within nematode cell,210,160
+potato,all_plants,snv,nematode,main,nematode (+ water x nematode),4,0.8686726885143075,0.011454846941712954,1.0867424873219922,plant within treatment,,0,,210,160
+potato,all_plants,snv,water x nematode,main,nematode (+ water x nematode),4,0.3608635860669972,0.004758566949197953,0.4514540359005695,plant within treatment,,0,,210,160
+potato,all_plants,snv,plant within treatment,main,plant within treatment,60,11.99004408102608,0.15810802110913028,0.98061247418578,residual,0.53,999,plant labels within treatment x session cell,210,160
+potato,all_plants,snv,session,main,session,2,30.62217375472184,0.40380262672100886,75.13354922043341,residual,0.001,999,session labels within plant,210,160
+potato,all_plants,snv,session x treatment,main,session x treatment,18,6.3096990069897885,0.08320353261820757,1.7201408971195695,residual,,0,,210,160
+potato,all_plants,snv,residual,main,residual,120,24.45419448897308,0.32246789689354133,,,,0,,210,160
+potato,all_plants,snv,treatment,detail,,9,2.458397233482354,0.03241792265811188,1.3669103115157022,plant within treatment,,0,,210,160
+potato,all_plants,snv,session x water,detail,,2,2.4377458491486372,0.03214560093117719,5.981172310331961,residual,,0,,210,160

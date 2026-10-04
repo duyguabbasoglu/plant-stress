@@ -1,0 +1,121 @@
+rep,task,direction,level,n,bacc,ci_acq,macro_f1
+mean_spectrum,binary,AS->LM,L0_same_species_random(S0),60,0.65625,"[0.488, 0.807]",0.5897101921198307
+mean_spectrum,binary,AS->LM,L1_same_species_unseen_session(S1),60,0.6458333333333333,"[0.497, 0.785]",0.546964663243733
+mean_spectrum,binary,AS->LM,L2_cross_species_shared_date(S2),60,0.5,"[0.500, 0.500]",0.4444444444444444
+mean_spectrum,binary,AS->LM,L3_cross_species_unseen_date(S3),60,0.5,"[0.500, 0.500]",0.4444444444444444
+mean_spectrum,binary,AS->LM,L4_full_cross_species_domain(S5),90,0.5,"[0.500, 0.500]",0.4444444444444444
+mean_spectrum,binary,AS->LM,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",48,0.50625,,
+mean_spectrum,binary,LM->AS,L0_same_species_random(S0),60,0.8229166666666667,"[0.698, 0.930]",0.7607828923523016
+mean_spectrum,binary,LM->AS,L1_same_species_unseen_session(S1),60,0.6875,"[0.539, 0.835]",0.6875
+mean_spectrum,binary,LM->AS,L2_cross_species_shared_date(S2),60,0.5416666666666666,"[0.510, 0.583]",0.253393665158371
+mean_spectrum,binary,LM->AS,L3_cross_species_unseen_date(S3),60,0.625,"[0.573, 0.682]",0.4
+mean_spectrum,binary,LM->AS,L4_full_cross_species_domain(S5),150,0.5125,"[0.459, 0.558]",0.2503714375759758
+mean_spectrum,binary,LM->AS,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",40,0.5347222222222222,,
+mean_spectrum,five_way,AS->LM,L0_same_species_random(S0),60,0.45,"[0.331, 0.567]",0.4537060041407867
+mean_spectrum,five_way,AS->LM,L1_same_species_unseen_session(S1),60,0.2833333333333333,"[0.180, 0.392]",0.2727136431784108
+mean_spectrum,five_way,AS->LM,L2_cross_species_shared_date(S2),60,0.2333333333333333,"[0.180, 0.292]",0.1386243386243386
+mean_spectrum,five_way,AS->LM,L3_cross_species_unseen_date(S3),60,0.2333333333333333,"[0.155, 0.316]",0.1610401891252955
+mean_spectrum,five_way,AS->LM,L4_full_cross_species_domain(S5),90,0.2666666666666667,"[0.197, 0.339]",0.2095238095238095
+mean_spectrum,five_way,AS->LM,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",48,0.2466666666666666,,
+mean_spectrum,five_way,LM->AS,L0_same_species_random(S0),60,0.7,"[0.586, 0.807]",0.701583208395802
+mean_spectrum,five_way,LM->AS,L1_same_species_unseen_session(S1),60,0.5333333333333333,"[0.411, 0.655]",0.5399295004512397
+mean_spectrum,five_way,LM->AS,L2_cross_species_shared_date(S2),60,0.3833333333333333,"[0.333, 0.436]",0.2488888888888888
+mean_spectrum,five_way,LM->AS,L3_cross_species_unseen_date(S3),60,0.3166666666666666,"[0.221, 0.411]",0.2540150995195607
+mean_spectrum,five_way,LM->AS,L4_full_cross_species_domain(S5),150,0.3399999999999999,"[0.280, 0.404]",0.2879672588884052
+mean_spectrum,five_way,LM->AS,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",40,0.3222222222222222,,
+dist_all,binary,AS->LM,L0_same_species_random(S0),60,0.7291666666666667,"[0.573, 0.863]",0.6571428571428571
+dist_all,binary,AS->LM,L1_same_species_unseen_session(S1),60,0.5,"[0.391, 0.637]",0.4990723562152134
+dist_all,binary,AS->LM,L2_cross_species_shared_date(S2),60,0.5,"[0.500, 0.500]",0.4444444444444444
+dist_all,binary,AS->LM,L3_cross_species_unseen_date(S3),60,0.5,"[0.389, 0.631]",0.4990723562152134
+dist_all,binary,AS->LM,L4_full_cross_species_domain(S5),90,0.5,"[0.500, 0.500]",0.4444444444444444
+dist_all,binary,AS->LM,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",48,0.5020833333333333,,
+dist_all,binary,LM->AS,L0_same_species_random(S0),60,0.75,"[0.591, 0.899]",0.7579560735096369
+dist_all,binary,LM->AS,L1_same_species_unseen_session(S1),60,0.5104166666666666,"[0.361, 0.675]",0.4998187749184487
+dist_all,binary,LM->AS,L2_cross_species_shared_date(S2),60,0.5833333333333334,"[0.533, 0.637]",0.3303571428571428
+dist_all,binary,LM->AS,L3_cross_species_unseen_date(S3),60,0.46875,"[0.310, 0.624]",0.3828571428571429
+dist_all,binary,LM->AS,L4_full_cross_species_domain(S5),150,0.4958333333333333,"[0.398, 0.594]",0.39792008757526
+dist_all,binary,LM->AS,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",40,0.5277777777777777,,
+dist_all,five_way,AS->LM,L0_same_species_random(S0),60,0.4000000000000001,"[0.280, 0.520]",0.400851322590453
+dist_all,five_way,AS->LM,L1_same_species_unseen_session(S1),60,0.3833333333333333,"[0.273, 0.496]",0.3474604157452455
+dist_all,five_way,AS->LM,L2_cross_species_shared_date(S2),60,0.2666666666666666,"[0.192, 0.346]",0.1896270396270396
+dist_all,five_way,AS->LM,L3_cross_species_unseen_date(S3),60,0.1999999999999999,"[0.123, 0.283]",0.1436006199526878
+dist_all,five_way,AS->LM,L4_full_cross_species_domain(S5),90,0.2888888888888888,"[0.218, 0.363]",0.2383055359799545
+dist_all,five_way,AS->LM,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",48,0.24,,
+dist_all,five_way,LM->AS,L0_same_species_random(S0),60,0.7000000000000001,"[0.582, 0.814]",0.6999717673630718
+dist_all,five_way,LM->AS,L1_same_species_unseen_session(S1),60,0.5833333333333334,"[0.473, 0.694]",0.5683838383838384
+dist_all,five_way,LM->AS,L2_cross_species_shared_date(S2),60,0.2666666666666666,"[0.197, 0.339]",0.1845454545454545
+dist_all,five_way,LM->AS,L3_cross_species_unseen_date(S3),60,0.2666666666666666,"[0.173, 0.359]",0.2223559120617944
+dist_all,five_way,LM->AS,L4_full_cross_species_domain(S5),150,0.2,"[0.147, 0.259]",0.1700340563638867
+dist_all,five_way,LM->AS,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",40,0.3055555555555556,,
+spatial,binary,AS->LM,L0_same_species_random(S0),60,0.5833333333333333,"[0.420, 0.746]",0.5485636114911081
+spatial,binary,AS->LM,L1_same_species_unseen_session(S1),60,0.5625,"[0.400, 0.730]",0.5238095238095238
+spatial,binary,AS->LM,L2_cross_species_shared_date(S2),60,0.4895833333333333,"[0.467, 0.500]",0.4392523364485981
+spatial,binary,AS->LM,L3_cross_species_unseen_date(S3),60,0.5,"[0.500, 0.500]",0.4444444444444444
+spatial,binary,AS->LM,L4_full_cross_species_domain(S5),90,0.4791666666666667,"[0.452, 0.500]",0.4339622641509434
+spatial,binary,AS->LM,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",48,0.48125,,
+spatial,binary,LM->AS,L0_same_species_random(S0),60,0.8333333333333334,"[0.691, 0.938]",0.7777777777777777
+spatial,binary,LM->AS,L1_same_species_unseen_session(S1),60,0.3854166666666667,"[0.333, 0.436]",0.3814432989690721
+spatial,binary,LM->AS,L2_cross_species_shared_date(S2),60,0.5,"[0.500, 0.500]",0.1666666666666666
+spatial,binary,LM->AS,L3_cross_species_unseen_date(S3),60,0.5625,"[0.410, 0.700]",0.4373401534526854
+spatial,binary,LM->AS,L4_full_cross_species_domain(S5),150,0.5,"[0.500, 0.500]",0.1666666666666666
+spatial,binary,LM->AS,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",40,0.5069444444444444,,
+spatial,five_way,AS->LM,L0_same_species_random(S0),60,0.3666666666666666,"[0.247, 0.486]",0.354655752931615
+spatial,five_way,AS->LM,L1_same_species_unseen_session(S1),60,0.3333333333333333,"[0.241, 0.422]",0.2452091767881241
+spatial,five_way,AS->LM,L2_cross_species_shared_date(S2),60,0.15,"[0.074, 0.235]",0.1107692307692307
+spatial,five_way,AS->LM,L3_cross_species_unseen_date(S3),60,0.1833333333333333,"[0.123, 0.236]",0.0856060606060606
+spatial,five_way,AS->LM,L4_full_cross_species_domain(S5),90,0.2,"[0.126, 0.273]",0.1627692717347889
+spatial,five_way,AS->LM,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",48,0.1333333333333333,,
+spatial,five_way,LM->AS,L0_same_species_random(S0),60,0.5333333333333333,"[0.416, 0.645]",0.5216117216117216
+spatial,five_way,LM->AS,L1_same_species_unseen_session(S1),60,0.45,"[0.346, 0.550]",0.4127574596540114
+spatial,five_way,LM->AS,L2_cross_species_shared_date(S2),60,0.1666666666666666,"[0.097, 0.240]",0.0992913856398873
+spatial,five_way,LM->AS,L3_cross_species_unseen_date(S3),60,0.1833333333333333,"[0.103, 0.264]",0.1049019607843137
+spatial,five_way,LM->AS,L4_full_cross_species_domain(S5),150,0.1466666666666666,"[0.100, 0.199]",0.092566410298369
+spatial,five_way,LM->AS,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",40,0.2055555555555555,,
+dist_all+spatial,binary,AS->LM,L0_same_species_random(S0),60,0.6770833333333333,"[0.520, 0.831]",0.671578947368421
+dist_all+spatial,binary,AS->LM,L1_same_species_unseen_session(S1),60,0.5729166666666666,"[0.438, 0.725]",0.5705263157894737
+dist_all+spatial,binary,AS->LM,L2_cross_species_shared_date(S2),60,0.5,"[0.500, 0.500]",0.4444444444444444
+dist_all+spatial,binary,AS->LM,L3_cross_species_unseen_date(S3),60,0.5,"[0.500, 0.500]",0.4444444444444444
+dist_all+spatial,binary,AS->LM,L4_full_cross_species_domain(S5),90,0.5,"[0.500, 0.500]",0.4444444444444444
+dist_all+spatial,binary,AS->LM,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",48,0.5,,
+dist_all+spatial,binary,LM->AS,L0_same_species_random(S0),60,0.7604166666666667,"[0.625, 0.885]",0.7017045454545454
+dist_all+spatial,binary,LM->AS,L1_same_species_unseen_session(S1),60,0.46875,"[0.387, 0.580]",0.4599999999999999
+dist_all+spatial,binary,LM->AS,L2_cross_species_shared_date(S2),60,0.5833333333333333,"[0.470, 0.673]",0.3831619894415115
+dist_all+spatial,binary,LM->AS,L3_cross_species_unseen_date(S3),60,0.5625,"[0.399, 0.722]",0.4998456313677061
+dist_all+spatial,binary,LM->AS,L4_full_cross_species_domain(S5),150,0.4875,"[0.391, 0.587]",0.4005787515502274
+dist_all+spatial,binary,LM->AS,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",40,0.5659722222222222,,
+dist_all+spatial,five_way,AS->LM,L0_same_species_random(S0),60,0.3999999999999999,"[0.284, 0.515]",0.4043849869936826
+dist_all+spatial,five_way,AS->LM,L1_same_species_unseen_session(S1),60,0.3666666666666666,"[0.258, 0.477]",0.3298906989696463
+dist_all+spatial,five_way,AS->LM,L2_cross_species_shared_date(S2),60,0.2333333333333333,"[0.152, 0.324]",0.1725500345065562
+dist_all+spatial,five_way,AS->LM,L3_cross_species_unseen_date(S3),60,0.2166666666666666,"[0.141, 0.300]",0.1544715447154471
+dist_all+spatial,five_way,AS->LM,L4_full_cross_species_domain(S5),90,0.2555555555555555,"[0.181, 0.328]",0.2014172440135929
+dist_all+spatial,five_way,AS->LM,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",48,0.2066666666666666,,
+dist_all+spatial,five_way,LM->AS,L0_same_species_random(S0),60,0.7,"[0.591, 0.802]",0.6889807126511932
+dist_all+spatial,five_way,LM->AS,L1_same_species_unseen_session(S1),60,0.5833333333333333,"[0.472, 0.690]",0.5651191720157237
+dist_all+spatial,five_way,LM->AS,L2_cross_species_shared_date(S2),60,0.2666666666666666,"[0.178, 0.353]",0.2124021164021163
+dist_all+spatial,five_way,LM->AS,L3_cross_species_unseen_date(S3),60,0.2666666666666666,"[0.173, 0.359]",0.2278344671201813
+dist_all+spatial,five_way,LM->AS,L4_full_cross_species_domain(S5),150,0.2066666666666666,"[0.148, 0.265]",0.17926933412142
+dist_all+spatial,five_way,LM->AS,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",40,0.2888888888888889,,
+pixsnv_all,binary,AS->LM,L0_same_species_random(S0),60,0.6354166666666667,"[0.478, 0.789]",0.5896032831737346
+pixsnv_all,binary,AS->LM,L1_same_species_unseen_session(S1),60,0.6458333333333334,"[0.587, 0.716]",0.4327030033370411
+pixsnv_all,binary,AS->LM,L2_cross_species_shared_date(S2),60,0.5,"[0.500, 0.500]",0.4444444444444444
+pixsnv_all,binary,AS->LM,L3_cross_species_unseen_date(S3),60,0.5,"[0.500, 0.500]",0.4444444444444444
+pixsnv_all,binary,AS->LM,L4_full_cross_species_domain(S5),90,0.4861111111111111,"[0.465, 0.500]",0.4375
+pixsnv_all,binary,AS->LM,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",48,0.5,,
+pixsnv_all,binary,LM->AS,L0_same_species_random(S0),60,0.8854166666666667,"[0.767, 0.981]",0.8736842105263158
+pixsnv_all,binary,LM->AS,L1_same_species_unseen_session(S1),60,0.7291666666666667,"[0.589, 0.871]",0.76
+pixsnv_all,binary,LM->AS,L2_cross_species_shared_date(S2),60,0.5729166666666666,"[0.530, 0.627]",0.3118881118881119
+pixsnv_all,binary,LM->AS,L3_cross_species_unseen_date(S3),60,0.5729166666666666,"[0.530, 0.625]",0.3118881118881119
+pixsnv_all,binary,LM->AS,L4_full_cross_species_domain(S5),150,0.5416666666666666,"[0.483, 0.593]",0.3035714285714285
+pixsnv_all,binary,LM->AS,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",40,0.5729166666666666,,
+pixsnv_all,five_way,AS->LM,L0_same_species_random(S0),60,0.3833333333333333,"[0.268, 0.504]",0.3912642912642913
+pixsnv_all,five_way,AS->LM,L1_same_species_unseen_session(S1),60,0.2833333333333333,"[0.177, 0.400]",0.2724953314659197
+pixsnv_all,five_way,AS->LM,L2_cross_species_shared_date(S2),60,0.2166666666666666,"[0.200, 0.257]",0.1077586206896551
+pixsnv_all,five_way,AS->LM,L3_cross_species_unseen_date(S3),60,0.2166666666666667,"[0.145, 0.286]",0.1261904761904762
+pixsnv_all,five_way,AS->LM,L4_full_cross_species_domain(S5),90,0.3,"[0.224, 0.370]",0.2598012281835811
+pixsnv_all,five_way,AS->LM,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",48,0.2,,
+pixsnv_all,five_way,LM->AS,L0_same_species_random(S0),60,0.75,"[0.638, 0.857]",0.7571564088085827
+pixsnv_all,five_way,LM->AS,L1_same_species_unseen_session(S1),60,0.6166666666666667,"[0.491, 0.738]",0.6271916489307794
+pixsnv_all,five_way,LM->AS,L2_cross_species_shared_date(S2),60,0.3666666666666666,"[0.291, 0.443]",0.2589635380333054
+pixsnv_all,five_way,LM->AS,L3_cross_species_unseen_date(S3),60,0.2833333333333333,"[0.206, 0.359]",0.2122507122507122
+pixsnv_all,five_way,LM->AS,L4_full_cross_species_domain(S5),150,0.3133333333333333,"[0.249, 0.379]",0.2669555457961255
+pixsnv_all,five_way,LM->AS,"L2m_cross_species_shared_date_size_matched(S2m, mean over drop choices)",40,0.2611111111111111,,

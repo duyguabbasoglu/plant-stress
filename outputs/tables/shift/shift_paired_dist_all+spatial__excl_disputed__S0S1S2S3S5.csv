@@ -1,0 +1,13 @@
+rep,task,direction,contrast,delta,lo,hi,p_le_0,n_boot
+dist_all+spatial__excl_disputed__S0S1S2S3S5,binary,AS->LM,species_shift_S1_to_S2,-0.07291666666666663,-0.22549019607843135,0.0625,0.861,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,binary,AS->LM,date_removal_S2_to_S3,-0.010416666666666685,-0.034090909090909116,0.0,1.0,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,binary,AS->LM,temporal_S0_to_S1,-0.10416666666666663,-0.30890538033395176,0.11137523191094593,0.844,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,binary,LM->AS,species_shift_S1_to_S2,0.04166666666666663,-0.12227427334570197,0.20676085841313252,0.3145,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,binary,LM->AS,date_removal_S2_to_S3,-0.02083333333333326,-0.180169635532638,0.1274607286096256,0.6015,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,binary,LM->AS,temporal_S0_to_S1,-0.20833333333333337,-0.423076923076923,0.024038461538461457,0.9635,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,five_way,AS->LM,species_shift_S1_to_S2,-0.1833333333333333,-0.32116747835497833,-0.03604312354312371,0.9925,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,five_way,AS->LM,date_removal_S2_to_S3,-0.016666666666666663,-0.08789015151515152,0.046153846153846156,0.6805,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,five_way,AS->LM,temporal_S0_to_S1,-0.033333333333333326,-0.17231168831168828,0.09922569207108677,0.697,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,five_way,LM->AS,species_shift_S1_to_S2,-0.28333333333333327,-0.42239835164835166,-0.14070022338772345,1.0,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,five_way,LM->AS,date_removal_S2_to_S3,0.0,-0.11039055389055392,0.10667307692307691,0.493,2000
+dist_all+spatial__excl_disputed__S0S1S2S3S5,five_way,LM->AS,temporal_S0_to_S1,-0.033333333333333326,-0.15750730519480516,0.08652408702408709,0.7205,2000

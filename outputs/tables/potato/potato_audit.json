@@ -1,0 +1,32 @@
+{
+  "duplicate_rows": [
+    {
+      "session": 1,
+      "plant_id": 14,
+      "n": 2,
+      "max_abs_diff_raw": 0.0178909600229743
+    },
+    {
+      "session": 1,
+      "plant_id": 15,
+      "n": 2,
+      "max_abs_diff_raw": 0.020281324473735485
+    },
+    {
+      "session": 1,
+      "plant_id": 19,
+      "n": 2,
+      "max_abs_diff_raw": 0.004552388022460885
+    }
+  ],
+  "raw_rows": {
+    "1": 73,
+    "2": 70,
+    "3": 70
+  },
+  "n_bands_total": 448,
+  "band_range": [
+    409.759827,
+    2509.552726
+  ]
+}

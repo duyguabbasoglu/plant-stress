@@ -1,0 +1,16 @@
+protocol,dataset,train → test,inner model selection,shift measured,headline
+S0,weeds,random image split (5-fold),random,none (diagnostic),no
+S0p,weeds,proxy-plant grouped 5-fold,proxy-plant,proxy identity only,no
+S1,weeds,leave-one-session-out within species,LOSO on training sessions,temporal / session,yes (in-domain)
+S4,weeds,train earliest k sessions → next / all later,LOSO on training sessions,forward temporal,supplementary
+S2,weeds,all source sessions → target at shared date d,LOSO on source,species (acquisition day partly controlled),yes
+S2m,weeds,S2 with one other source session dropped (size-matched to S3),LOSO on source,"species, size control",control
+S3,weeds,source without date d → target at d,LOSO on source minus d,species × unseen date,yes
+S5,weeds,all source → all target,LOSO on source,full cross-species domain,yes (comparison)
+P0,potato,random signature split,random,none,diagnostic
+P0w,potato,within-session plant CV,random within session,none (same-time),diagnostic
+P1,potato,TRUE plant-grouped 7-fold,plant-grouped,"unseen plants, seen sessions",yes
+P2,potato,leave-one-session-out,LOSO,temporal (plants recur),yes
+P3,potato,"forward DAI10→40, DAI10+40→70",plant/LOSO,forward temporal,yes
+P4,potato,unseen plant AND unseen session,plant×session,identity + temporal,yes
+P4f,potato,forward + unseen plants,plant(/session),identity + forward temporal,yes

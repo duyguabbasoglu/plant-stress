@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plant-stress"
+version = "1.0.0"
+description = "Temporal, species and representation shift in longitudinal hyperspectral plant-stress recognition"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.8",
+    "umap-learn>=0.5.6",
+    "joblib>=1.4",
+    "pyyaml>=6.0",
+    "requests>=2.32",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+# Only scripts/05_run_deep_models.py needs torch.
+deep = ["torch>=2.2"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+# Lets `pytest -q` work in a checkout where the package has not been installed.
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "scripts", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = [
+    "E501",  # results code uses wide, tabular literals; wrapping them hurts readability
+    "E702",  # same: short paired statements are kept on one line
+    "E741",  # `l` is a class-label loop variable in the metric helpers
+    "B007",  # unused loop variables are informative when unpacking pandas groupby keys
+    "B905",  # zip() lengths are asserted by the surrounding code, not by zip itself
+]

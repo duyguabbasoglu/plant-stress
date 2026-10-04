@@ -1,0 +1,44 @@
+{
+  "n_acquisitions": 240,
+  "n_bands": 204,
+  "wavelength_min_nm": 397.32,
+  "wavelength_max_nm": 1003.58,
+  "species_counts": {
+    "annual_sowthistle": 150,
+    "little_mallow": 90
+  },
+  "treatment_counts": {
+    "drought": 48,
+    "highfert": 48,
+    "lowfert": 48,
+    "overwater": 48,
+    "standard": 48
+  },
+  "sessions_per_species": {
+    "annual_sowthistle": 5,
+    "little_mallow": 3
+  },
+  "acquisition_dates": [
+    "2025-01-06",
+    "2025-01-09",
+    "2025-01-15",
+    "2025-01-24",
+    "2025-02-05",
+    "2025-03-03"
+  ],
+  "label_description_mismatches": 12,
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "seed": 20260914,
+    "scipy": "1.18.1",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.2",
+    "umap": "0.5.12",
+    "torch": "2.14.0",
+    "git_commit": "59b3650"
+  }
+}

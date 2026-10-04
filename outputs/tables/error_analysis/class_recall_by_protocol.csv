@@ -1,0 +1,31 @@
+target_species,protocol,class,recall,share_of_predictions,n
+AS,S0 random split,standard,0.6,0.16666666666666666,150
+AS,S0 random split,drought,0.6666666666666666,0.22666666666666666,150
+AS,S0 random split,overwater,0.8,0.26666666666666666,150
+AS,S0 random split,highfert,0.8,0.16666666666666666,150
+AS,S0 random split,lowfert,0.6,0.17333333333333334,150
+AS,S1 unseen session,standard,0.3333333333333333,0.12,150
+AS,S1 unseen session,drought,0.3,0.18666666666666668,150
+AS,S1 unseen session,overwater,0.5,0.3,150
+AS,S1 unseen session,highfert,0.8666666666666667,0.20666666666666667,150
+AS,S1 unseen session,lowfert,0.36666666666666664,0.18666666666666668,150
+AS,S5 trained on LM,standard,0.0,0.0,150
+AS,S5 trained on LM,drought,0.23333333333333334,0.20666666666666667,150
+AS,S5 trained on LM,overwater,0.2,0.19333333333333333,150
+AS,S5 trained on LM,highfert,0.8,0.31333333333333335,150
+AS,S5 trained on LM,lowfert,0.4666666666666667,0.2866666666666667,150
+LM,S0 random split,standard,0.2222222222222222,0.14444444444444443,90
+LM,S0 random split,drought,0.5,0.17777777777777778,90
+LM,S0 random split,overwater,0.3333333333333333,0.23333333333333334,90
+LM,S0 random split,highfert,0.5,0.2222222222222222,90
+LM,S0 random split,lowfert,0.5555555555555556,0.2222222222222222,90
+LM,S1 unseen session,standard,0.0,0.07777777777777778,90
+LM,S1 unseen session,drought,0.5,0.24444444444444444,90
+LM,S1 unseen session,overwater,0.4444444444444444,0.2,90
+LM,S1 unseen session,highfert,0.4444444444444444,0.3,90
+LM,S1 unseen session,lowfert,0.1111111111111111,0.17777777777777778,90
+LM,S5 trained on AS,standard,0.0,0.022222222222222223,90
+LM,S5 trained on AS,drought,0.16666666666666666,0.1,90
+LM,S5 trained on AS,overwater,0.2777777777777778,0.26666666666666666,90
+LM,S5 trained on AS,highfert,0.7777777777777778,0.5,90
+LM,S5 trained on AS,lowfert,0.1111111111111111,0.1111111111111111,90

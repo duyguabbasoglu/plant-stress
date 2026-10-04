@@ -1,0 +1,20 @@
+# Versions installed in the environment that produced the tracked results
+# (Python 3.12, macOS arm64). plant_stress.utils.common.environment_report()
+# records the versions actually used alongside every run.
+#
+#   pip install -r requirements.txt
+#   pip install -e .
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+umap-learn==0.5.12
+joblib==1.6.0
+pyyaml==6.0.3
+requests==2.34.2
+openpyxl==3.1.5
+pytest==9.1.1
+
+# Learned spectral-spatial models only (scripts/05_run_deep_models.py):
+torch==2.14.0

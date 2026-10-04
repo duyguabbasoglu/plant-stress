@@ -1,0 +1,22 @@
+{
+  "recomputed_NDVI": {
+    "pearson_r": 0.9910427601411468,
+    "mean_abs_diff": 0.011932413854595925,
+    "n": 240
+  },
+  "recomputed_PRI": {
+    "pearson_r": 0.9119456060425306,
+    "mean_abs_diff": 0.06535167795237933,
+    "n": 240
+  },
+  "recomputed_RedEdgeNDVI": {
+    "pearson_r": 0.9849384924884079,
+    "mean_abs_diff": 0.08234877989801387,
+    "n": 240
+  },
+  "recomputed_BandRatio_700_670": {
+    "pearson_r": 0.9579436377718982,
+    "mean_abs_diff": 0.6208934633604023,
+    "n": 240
+  }
+}

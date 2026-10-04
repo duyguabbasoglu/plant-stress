@@ -1,0 +1,5 @@
+rep,task,direction,source_S1_bacc,source_S1_ci_acq,source_S1_ci_ses,chance,valid_acq_criterion,valid_session_criterion,transfer_S5_bacc,transfer_S5_ci_acq,interpretation
+dist_all__excl_disputed__S0S1S2S3S5,five_way,AS->LM,0.4415652173913043,"[0.364, 0.517]","[0.347, 0.525]",0.2,True,True,0.2777777777777778,"[0.200, 0.356]",interpretable as species-transfer evidence (source temporally valid)
+dist_all__excl_disputed__S0S1S2S3S5,five_way,LM->AS,0.28888888888888886,"[0.210, 0.373]","[0.100, 0.400]",0.2,True,False,0.20672463768115942,"[0.149, 0.268]",partially interpretable (valid only under acquisition bootstrap)
+dist_all__excl_disputed__S0S1S2S3S5,binary,AS->LM,0.537962962962963,"[0.440, 0.635]","[0.396, 0.673]",0.5,False,False,0.4930555555555556,"[0.478, 0.500]",NOT interpretable as isolated species generalization (source temporal validity not established)
+dist_all__excl_disputed__S0S1S2S3S5,binary,LM->AS,0.5,"[0.427, 0.588]","[0.479, 0.521]",0.5,False,False,0.48796296296296293,"[0.388, 0.586]",NOT interpretable as isolated species generalization (source temporal validity not established)
