@@ -1,0 +1,13 @@
+analysis,n_reproduced,n_saved,n_matched,max_abs_prob_diff
+stress | N0 random rows,264,264,264,1.1102230246251565e-16
+stress | A plant-grouped,264,264,264,1.1102230246251565e-16
+stress | B leave-one-day-out,264,264,264,1.1102230246251565e-16
+stress | C deficit-bed held out,264,264,264,1.1102230246251565e-16
+stress | A2-D unseen plant + unseen day,264,264,264,1.1102230246251565e-16
+stress | A2-F forward chronological,192,192,192,1.1102230246251565e-16
+pre | spectra (plant pixels),209,209,209,1.1102230246251565e-16
+pre | B6-ref gray reference only,209,209,209,1.1102230246251565e-16
+pre | B6-bg background only,197,197,197,1.1102230246251565e-16
+stress | spectra (plant pixels),264,264,264,1.1102230246251565e-16
+stress | B6-ref gray reference only,264,264,264,1.1102230246251565e-16
+stress | B6-bg background only,198,198,198,1.1102230246251565e-16

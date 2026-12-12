@@ -18,3 +18,7 @@ pytest==9.1.1
 
 # Learned spectral-spatial models only (scripts/05_run_deep_models.py):
 torch==2.14.0
+
+# ADA 2025 sugar beet extension only (scripts/13_sugarbeet.py): JPEG 2000 cubes, parquet sensors
+imagecodecs==2026.11.11
+pyarrow==26.0.1

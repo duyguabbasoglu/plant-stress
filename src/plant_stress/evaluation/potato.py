@@ -160,7 +160,8 @@ def run() -> None:
     for sensor in ("vnir", "vnir+swir"):
         md, X, bands, audit = load_potato(sensor)
         if sensor == "vnir":
-            json.dump(audit, open(os.path.join(OUT, "potato_audit.json"), "w"), indent=2)
+            with open(os.path.join(OUT, "potato_audit.json"), "w") as fh:
+                json.dump(audit, fh, indent=2)
             md.to_csv(os.path.join(OUT, "potato_metadata.csv"), index=False)
             print("audit:", audit, "rows:", len(md), flush=True)
         plants, sess = md.plant_id.to_numpy(), md.session.to_numpy()

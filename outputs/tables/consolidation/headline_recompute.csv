@@ -1,0 +1,27 @@
+id,dataset,boundary,n_rows,duplicate_test_rows,ci_unit,ci_lo,ci_hi,bacc_recomputed,bacc_quoted,abs_diff,match,source
+weeds_AS_S0_5way,weeds (sowthistle),random/acquisition,150,0,sample_id,0.6203830899701868,0.7676501920122889,0.6933333333333335,0.693,0.0,True,shift/predictions_mean_spectrum.csv
+weeds_AS_S1_5way,weeds (sowthistle),session held out,150,0,sample_id,0.40116111985466824,0.5449221340540125,0.47333333333333333,0.473,0.0,True,shift/predictions_mean_spectrum.csv
+weeds_LM_S0_5way,weeds (mallow),random/acquisition,90,0,sample_id,0.32132339678295563,0.525973868494766,0.4222222222222222,0.422,0.0,True,shift/predictions_mean_spectrum.csv
+weeds_LM_S1_5way,weeds (mallow),session held out,90,0,sample_id,0.21172822234954589,0.3891862745098038,0.3,0.3,0.0,True,shift/predictions_mean_spectrum.csv
+potato2024_P0,potato 2024,random,210,0,plant_id,0.8218103853383459,0.9203349944629013,0.8714285714285714,0.871,0.0,True,potato/potato_predictions.csv
+potato2024_P1,potato 2024,plant,210,0,plant_id,0.7896527900560159,0.8954470641970642,0.8428571428571429,0.843,0.0,True,potato/potato_predictions.csv
+potato2024_P2,potato 2024,session,210,0,plant_id,0.430281957744338,0.5231641832448284,0.47619047619047616,0.476,0.0,True,potato/potato_predictions.csv
+potato2024_phys_P2,potato 2024 physiology,session,210,0,plant_id,0.5786900871459695,0.6942425286380878,0.638095238095238,0.638,0.0,True,potato_physiology/h2_physiology_predictions.csv
+potato2024_phys_P1,potato 2024 physiology,plant,210,0,plant_id,0.6068109815648528,0.7313705751205751,0.6714285714285715,0.671,0.0,True,potato_physiology/h2_physiology_predictions.csv
+potato2021_Q0,potato 2021,random,235,0,plant_id,0.5392357592350441,0.6888435064935065,0.6125,0.612,0.0010000000000000009,True,potato2021/predictions.csv
+potato2021_Q1,potato 2021,plant,235,0,plant_id,0.4940155179964963,0.6569215488215487,0.5789855072463768,0.579,0.0,True,potato2021/predictions.csv
+potato2021_Q2,potato 2021,session,235,0,plant_id,0.5021699315177576,0.6402210474308301,0.5692028985507247,0.569,0.0,True,potato2021/predictions.csv
+potato2021_Q4,potato 2021,plant+session,235,0,plant_id,0.5007516012252855,0.6617285714285713,0.5838768115942029,0.584,0.0,True,potato2021/predictions.csv
+potato2021_C1,potato 2021,cultivar,235,0,plant_id,0.5005408761528326,0.704787784679089,0.5990942028985506,0.599,0.0,True,potato2021/predictions.csv
+lettuce_spec_LR,lettuce,random,102,0,plant_id,0.7138954723765937,0.8696476351662521,0.7905092592592593,0.791,0.0,True,lettuce/predictions.csv
+lettuce_spec_LE,lettuce,growout,102,0,plant_id,0.6284411821332306,0.805169693663629,0.7175925925925926,0.718,0.0,True,lettuce/predictions.csv
+lettuce_met_LE,lettuce metabolome,growout,102,0,plant_id,0.8119731217603559,0.9317265101919356,0.8761574074074074,0.876,0.0,True,lettuce/predictions.csv
+lettuce_rna_LE,lettuce RNA,growout,102,0,plant_id,0.8155725931677018,0.9347834496678159,0.8773148148148149,0.877,0.0,True,lettuce/predictions.csv
+lettuce_DAT0_LR,lettuce DAT 0,random,54,0,plant_id,0.5161508467023173,0.7761081932773107,0.6481481481481481,0.648,0.0,True,lettuce/predictions.csv
+lettuce_DAT0_LE,lettuce DAT 0,growout,54,0,plant_id,0.6586135057471265,0.8808029453015427,0.7777777777777777,0.778,0.0,True,lettuce/predictions.csv
+maize_MP,maize,plant,942,0,pot,0.8295636928513053,0.8877342853573665,0.8594388573028482,0.859,0.0,True,maize_vib/predictions.csv
+maize_MW,maize,week,942,0,pot,0.7826080524344571,0.8358481900366189,0.8095000474166933,0.81,0.0,True,maize_vib/predictions.csv
+maize_MWP,maize,plant+week,942,0,pot,0.7513657728678584,0.8104339479975579,0.7813977538034962,0.781,0.0,True,maize_vib/predictions.csv
+maize_MG,maize,genotype,942,0,pot,0.7414244648205374,0.8108400102432712,0.7770286441986805,0.777,0.0,True,maize_vib/predictions.csv
+maize_MX,maize,experiment,162,0,pot,0.5443738859658542,0.6761595425571804,0.6132846715328467,0.613,0.0,True,maize_vib/predictions.csv
+maize_M0,maize day 0,plant,111,0,pot,0.2719118819776714,0.44982841594579653,0.35964912280701755,0.36,0.0,True,maize_vib/predictions.csv

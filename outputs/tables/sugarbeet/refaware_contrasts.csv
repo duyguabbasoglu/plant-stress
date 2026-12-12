@@ -1,0 +1,14 @@
+window,features,contrast,delta,row_lo,row_hi,n_rows
+pre,S plant spectra,P plant-grouped - RG bed-row grouped,0.07745336577453354,0.02430495689655175,0.1156162464985994,209
+pre,R gray reference only,P plant-grouped - RG bed-row grouped,0.0383718572587185,0.0009930746862565733,0.06498670490253848,209
+pre,G background only,P plant-grouped - RG bed-row grouped,0.012159304511278224,-0.09274500485031396,0.08076769674837235,197
+pre,Z canopy size only,P plant-grouped - RG bed-row grouped,0.006589618815896148,-0.014711369622475804,0.04436359867330015,209
+pre,"U1 uncorrected values, corrected-image mask",P plant-grouped - RG bed-row grouped,0.014243714517437223,-0.003381331506331528,0.03632812499999997,209
+pre,"U2 uncorrected values, reference-independent mask",P plant-grouped - RG bed-row grouped,-0.006589618815896259,-0.07619174265450857,0.027316528832165773,209
+stress,S plant spectra,P plant-grouped - RG bed-row grouped,0.02840909090909105,-0.00303030303030305,0.07672543449197845,264
+stress,R gray reference only,P plant-grouped - RG bed-row grouped,0.005681818181818232,-0.006060606060605989,0.022727272727272818,264
+stress,G background only,P plant-grouped - RG bed-row grouped,0.02314814814814814,0.0,0.046719284100548326,198
+stress,Z canopy size only,P plant-grouped - RG bed-row grouped,0.0028409090909091717,-0.008522727272727293,0.016233766233766267,264
+stress,"U1 uncorrected values, corrected-image mask",P plant-grouped - RG bed-row grouped,0.02840909090909105,0.0,0.07577985739750448,264
+stress,"U2 uncorrected values, reference-independent mask",P plant-grouped - RG bed-row grouped,0.0028409090909091717,-0.006060606060605989,0.01961007130124769,264
+stress,B plant-referenced (minus own pre mean),P plant-grouped - RG bed-row grouped,0.03409090909090906,0.0030080213903744767,0.07727472089314204,264

@@ -49,6 +49,13 @@ Thumbs.db
 *.key
 
 # ---------------------------------------------------------------------------
+# Private research material (supervisor reports, notes, drafts, freeze log).
+# Kept locally in private/; never part of the public repository.
+# ---------------------------------------------------------------------------
+private/
+/Research_Progress_Report*.pdf
+
+# ---------------------------------------------------------------------------
 # Logs
 # ---------------------------------------------------------------------------
 logs/
@@ -86,9 +93,12 @@ data/interim/**
 data/processed/**
 !data/processed/README.md
 
-# external dataset payloads (fetched by scripts/06_run_external_validation.py)
+# external dataset payloads (fetched by scripts/06, 08, 09 and 10); only README.md files are kept
 data/external/**/data/**
 data/external/**/*.zip
+data/external/**/*.7z
+data/external/**/*.xlsx
+data/external/**/*.parquet
 
 # ---------------------------------------------------------------------------
 # Archives, hyperspectral cubes and MATLAB products

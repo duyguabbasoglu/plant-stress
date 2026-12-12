@@ -66,6 +66,36 @@ both PNG (300 dpi) and PDF.
 | `fig7_spectral_variance_partition` | how much spectral variance session, treatment and species each explain |
 | `supplement/figS1`–`figS7` | confusion matrices, permutation nulls, water probe, per-session errors, EDA |
 
+## Extension and consolidation outputs
+
+Results of the extension analyses (E1–E6) and the cross-dataset consolidation. Reports that
+explain each folder are in `docs/extension/`.
+
+| Folder | Content | Produced by |
+|---|---|---|
+| `tables/potato_physiology/` | E1 Potato-NW physiology: label validity, alternative target, audits | `scripts/06 --stage physiology`, `physiology-audit` |
+| `tables/potato2021/` | E2 Potato-CV replication | `scripts/08` |
+| `tables/deployment_tiers/` | E2 deployment-matched tiers | `scripts/08 --stage tiers` |
+| `tables/lettuce/` | E3 lettuce spectra, transcriptome and metabolome | `scripts/09` |
+| `tables/maize_vib/` | E4 maize, independent laboratory | `scripts/10` |
+| `tables/maize_physiology/` | E5 maize physiology vs spectra | `scripts/14` |
+| `tables/sugarbeet/` | E6 sugar beet: prospective checklist (`results.csv`, `contrasts.csv`), post-review shared-reference audit (`refaudit_*`, `acquisition_ids.csv`) and reference-aware analyses (`refaware_*`) | `scripts/13` |
+| `tables/consolidation/` | recomputed headline numbers, structure checks, `results_table.csv` | `scripts/11` |
+| `tables/calibration/` | ranking and calibration under shift | `scripts/11 --stage calibration` |
+| `tables/methods_exploratory/` | exploratory methods M1–M4 | `scripts/11 --stage methods` |
+| `figures/extension/` | figE1, figE2 | `scripts/06`, `scripts/08` |
+| `figures/consolidation/` | figC1–C6, figE5, figE6 | `scripts/11 --stage figures`, `scripts/14`, `scripts/13` |
+| `figures/readme/` | the compact README figure | `scripts/11 --stage readme` |
+
+Two folders are historical and are kept for transparency only. They are **not** current results:
+
+- `tables/archive_pre_review_2026-12-10/` holds tables as they stood before the uncertainty
+  corrections of 2026-12-10 (see its README and `docs/extension/REVIEW_CORRECTIONS_2026-12-10.md`).
+- `tables/sugarbeet/archive_original_2026-12-10/` holds the E6 tables as first written. On
+  2026-12-12 the checks were re-run to save fold assignments for the shared-reference audit;
+  the results are identical (`refaudit_reproduction_check.csv`). Only the prediction files gained
+  a `split_id` column and the post-hoc row was relabelled.
+
 ## Not committed
 
 `outputs/logs/` (run records) and model checkpoints are git-ignored. They are provenance for a

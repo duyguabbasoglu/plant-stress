@@ -1,0 +1,13 @@
+analysis,test_rows,test_rows_sharing_exact_reference_with_training,share_exact_reference,test_rows_sharing_bed_row_date_with_training,n_folds
+stress | N0 random rows,264,106,0.4015151515151515,106,5
+stress | A plant-grouped,264,99,0.375,99,5
+stress | B leave-one-day-out,264,0,0.0,0,11
+stress | C deficit-bed held out,264,33,0.125,33,2
+stress | A2-D unseen plant + unseen day,264,0,0.0,0,55
+stress | A2-F forward chronological,192,0,0.0,0,8
+pre | spectra (plant pixels),209,79,0.37799043062200954,79,5
+pre | B6-ref gray reference only,209,79,0.37799043062200954,79,5
+pre | B6-bg background only,197,68,0.34517766497461927,68,5
+stress | spectra (plant pixels),264,99,0.375,99,5
+stress | B6-ref gray reference only,264,99,0.375,99,5
+stress | B6-bg background only,198,83,0.41919191919191917,83,5

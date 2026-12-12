@@ -1,0 +1,25 @@
+pot,early (wk 14-16),late (wk 19-21),mid (wk 17-18),treatment
+1,1,0,1,control
+11,3,2,2,control
+15,2,2,2,control
+18,2,2,2,control
+2,1,0,1,control
+20,1,0,1,drought
+21,1,0,1,drought
+22,1,0,1,drought
+23,1,0,1,drought
+24,1,0,1,drought
+25,1,0,1,drought
+26,1,0,1,drought
+27,1,0,1,drought
+28,1,0,0,drought
+29,3,2,2,drought
+3,1,0,1,control
+31,2,3,2,drought
+37,3,2,2,drought
+4,1,0,1,control
+5,1,0,1,control
+6,1,0,1,control
+7,1,0,1,control
+8,1,0,1,control
+9,1,0,0,control

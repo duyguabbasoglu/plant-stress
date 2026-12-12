@@ -17,7 +17,9 @@ pip install -e .
 
 `pip install -e .` puts `plant_stress` on the path; without it, scripts and tests must be run
 from the repository root with `PYTHONPATH=src`. `torch` is needed only by
-`scripts/05_run_deep_models.py`; every other stage runs without it.
+`scripts/05_run_deep_models.py`, and `imagecodecs` and `pyarrow` only by
+`scripts/13_sugarbeet.py`. The maize download needs `py7zr` or a `7z` binary to unpack its
+archive. Every other stage runs without them.
 
 Every run records its own environment — Python, platform, NumPy/scikit-learn/SciPy/pandas/
 matplotlib/UMAP/torch versions, seed and git commit — through
@@ -43,12 +45,12 @@ across machines; the classical pipeline does not have that caveat.
 ## What runs without any download
 
 `outputs/` is committed, so every result can be read and re-plotted from a fresh clone. Nothing
-dataset-derived is committed, so the analyses themselves need the four-minute data setup below
-first. With no download at all:
+dataset-derived is committed, so the analyses themselves need the data setup below first. With
+no download at all:
 
 ```bash
-pytest -q          # bare clone: 31 pass, 6 skip (2 need data/processed, 4 need potato data)
-ruff check .
+python -m pytest -q   # fresh clone: 58 pass, 12 skip (they need downloaded data); 70 pass with data
+uvx ruff check .      # or: pip install -e ".[dev]" && ruff check .
 python scripts/07_make_outputs.py --stage tables     # re-assembles every table from saved results
 python scripts/07_make_outputs.py --stage figures    # re-draws fig1-fig7 and figS1-S4
 ```
@@ -60,9 +62,16 @@ python scripts/07_make_outputs.py --stage figures    # re-draws fig1-fig7 and fi
 | **`data/processed/` — the required first step** | `scripts/01_prepare_data.py --stage products` then `--stage metadata` | 2.5 MB range-fetch, a few minutes |
 | `data/processed/features/` (14 representations) | `--stage cubes`, `--stage extract`, `--stage features` | 4.7 GB download + 1.7 GB interim, 2–3 h |
 | Learned spectral–spatial models | the cube stages above, then `scripts/05_run_deep_models.py` | ~1 h CPU |
-| External validation | `scripts/06_run_external_validation.py --stage fetch` | 877 kB |
+| External validation (Potato-NW) | `scripts/06_run_external_validation.py --stage fetch` | 877 kB |
+| Potato-CV (E2) | `scripts/08_potato2021.py --stage manifest`, then `--stage fetch` | ~5 MB listings; ~5.9 GB range reads, tiles reduced to statistics, 1–2 h |
+| Lettuce (E3) | `scripts/09_lettuce_multiomics.py --stage fetch` | ~25 MB |
+| Maize (E4, E5) | `scripts/10_maize_vib.py --stage fetch` | 12.9 MB |
+| Sugar beet (E6) | `scripts/13_sugarbeet.py --stage download` | ~23 GB transferred, 1.9 GB kept after extraction |
 
-Nothing dataset-derived is distributed from this repository. Both Zenodo records are CC BY 4.0,
+Each dataset README lists its source, licence, checksum and layout:
+[`data/README.md`](../data/README.md) and `data/external/*/README.md`.
+
+Nothing dataset-derived is distributed from this repository. All six source records are CC BY 4.0,
 so this is a deliberate choice rather than a licence constraint: derived arrays are only
 provenance-checkable when rebuilt from the authoritative source, so they are rebuilt locally
 instead. (The Data in Brief article describing the primary dataset is separately
@@ -80,6 +89,56 @@ python scripts/04_compare_representations.py
 python scripts/06_run_external_validation.py --stage all
 python scripts/07_make_outputs.py --stage all
 ```
+
+## Extension analyses (E1–E6) and consolidation
+
+These use the four further datasets above. Every analysis plan is in
+[`preregistration/`](preregistration/) and every result report in [`extension/`](extension/).
+Each script lists its stages in `--help` and in its docstring.
+
+```bash
+# E1 Potato-NW physiology (not part of `--stage all`, which reproduces the original results only)
+python scripts/06_run_external_validation.py --stage physiology
+python scripts/06_run_external_validation.py --stage physiology-audit
+python scripts/06_run_external_validation.py --stage physiology-figure
+
+# E2 Potato-CV replication (code name potato2021)
+python scripts/08_potato2021.py --stage all          # manifest, fetch, run, summarise, variance, tiers, figure
+
+# E3 lettuce spectra vs transcriptome vs metabolome
+python scripts/09_lettuce_multiomics.py --stage all  # fetch, run, summarise, posthoc
+
+# E4 maize, independent laboratory
+python scripts/10_maize_vib.py --stage all           # fetch, run, summarise
+
+# E5 maize physiology vs spectra
+python scripts/14_maize_physiology.py --stage all    # audit, predict, summarise, figures
+
+# E6 sugar beet prospective checklist test
+python scripts/13_sugarbeet.py --stage all           # download, features, audit, checks, figures (prospective plan)
+python scripts/13_sugarbeet.py --stage posthoc       # post-hoc: uncorrected values, corrected-image mask
+python scripts/13_sugarbeet.py --stage refaudit      # post-review: exact shared-reference audit
+python scripts/13_sugarbeet.py --stage refaware      # post-review: reference-aware sensitivity analyses
+
+# Consolidation across datasets
+python scripts/11_consolidation.py --stage headlines     # recomputed headline numbers, leakage checks
+python scripts/11_consolidation.py --stage krka          # Potato-CV leave-one-control-out (~25 min)
+python scripts/11_consolidation.py --stage fulltiles     # 40 complete Potato-CV tiles (~250 MB, not kept)
+python scripts/11_consolidation.py --stage prefix        # tile prefix vs full tiles
+python scripts/11_consolidation.py --stage lettuce       # lettuce record-structure checks
+python scripts/11_consolidation.py --stage maize         # maize day-0 audit
+python scripts/11_consolidation.py --stage e1            # Potato-NW dimension-matched check
+python scripts/11_consolidation.py --stage calibration   # ranking and calibration under shift
+python scripts/11_consolidation.py --stage methods       # exploratory methods (frozen plan)
+python scripts/11_consolidation.py --stage review        # clustered intervals after the review (saved predictions)
+python scripts/11_consolidation.py --stage figures       # figures C1-C6 and the results table
+python scripts/11_consolidation.py --stage readme        # the README figure
+```
+
+The E6 black reference is pinned to a GitHub commit and checked by SHA-256. Dataset versions and
+checksums are written to `outputs/tables/sugarbeet/provenance.csv`. The analysis plans were
+frozen internally (hashes kept in a local log); none was registered with an independent public
+registry.
 
 ## Stage-by-stage
 
@@ -123,9 +182,9 @@ python scripts/07_make_outputs.py --stage all
 
 ## What cannot be reproduced here
 
-* The datasets themselves, and anything derived from them. Neither archive nor any processed
-  version of it is redistributed here (a choice, not a licence requirement — both records are
-  CC BY 4.0); everything is fetched from Zenodo at the DOIs in `data/README.md` and rebuilt
+* The datasets themselves, and anything derived from them. No archive or processed version of
+  one is redistributed here (a choice, not a licence requirement: all six records are CC BY 4.0);
+  everything is fetched from the original repositories listed in `data/README.md` and rebuilt
   locally.
 * True plant identities for the primary dataset — they were never published. Analyses that
   need them (plant-grouped splits with real identities) run on the potato dataset instead.

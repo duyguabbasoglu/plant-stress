@@ -1,0 +1,593 @@
+sample_id,pot,date,y,block,protocol,features,prob,pred
+29|190403,29,190403,1,early (wk 14-16),T1 pot-grouped,physiology,0.7940856602953246,1
+11|190403,11,190403,0,early (wk 14-16),T1 pot-grouped,physiology,0.6399546759690048,1
+37|190403,37,190403,1,early (wk 14-16),T1 pot-grouped,physiology,0.6839367179695316,1
+29|190409,29,190409,1,early (wk 14-16),T1 pot-grouped,physiology,0.5654218367903955,1
+11|190409,11,190409,0,early (wk 14-16),T1 pot-grouped,physiology,0.5589127818531524,1
+15|190409,15,190409,0,early (wk 14-16),T1 pot-grouped,physiology,0.4332457282787776,0
+37|190409,37,190409,1,early (wk 14-16),T1 pot-grouped,physiology,0.6259005776041777,1
+31|190411,31,190411,1,early (wk 14-16),T1 pot-grouped,physiology,0.5147612227308597,1
+18|190411,18,190411,0,early (wk 14-16),T1 pot-grouped,physiology,0.5740702354535737,1
+29|190416,29,190416,1,early (wk 14-16),T1 pot-grouped,physiology,0.5123051493982148,1
+11|190416,11,190416,0,early (wk 14-16),T1 pot-grouped,physiology,0.3914520192678183,0
+15|190416,15,190416,0,early (wk 14-16),T1 pot-grouped,physiology,0.3841759292929552,0
+37|190416,37,190416,1,early (wk 14-16),T1 pot-grouped,physiology,0.6747721960344707,1
+31|190417,31,190417,1,early (wk 14-16),T1 pot-grouped,physiology,0.7471802964514296,1
+18|190417,18,190417,0,early (wk 14-16),T1 pot-grouped,physiology,0.47806540438115847,0
+29|190423,29,190423,1,mid (wk 17-18),T1 pot-grouped,physiology,0.5513084465239262,1
+11|190423,11,190423,0,mid (wk 17-18),T1 pot-grouped,physiology,0.25817011491314973,0
+15|190423,15,190423,0,mid (wk 17-18),T1 pot-grouped,physiology,0.401172038932269,0
+37|190423,37,190423,1,mid (wk 17-18),T1 pot-grouped,physiology,0.5366586904902586,1
+31|190424,31,190424,1,mid (wk 17-18),T1 pot-grouped,physiology,0.5645332622611068,1
+18|190424,18,190424,0,mid (wk 17-18),T1 pot-grouped,physiology,0.5342374473060058,1
+29|190429,29,190429,1,mid (wk 17-18),T1 pot-grouped,physiology,0.38239399026974646,0
+11|190429,11,190429,0,mid (wk 17-18),T1 pot-grouped,physiology,0.39972005134808186,0
+37|190429,37,190429,1,mid (wk 17-18),T1 pot-grouped,physiology,0.42723488593923253,0
+15|190429,15,190429,0,mid (wk 17-18),T1 pot-grouped,physiology,0.4375546978306185,0
+31|190430,31,190430,1,mid (wk 17-18),T1 pot-grouped,physiology,0.4381738320919113,0
+18|190430,18,190430,0,mid (wk 17-18),T1 pot-grouped,physiology,0.2308971976827326,0
+29|190506,29,190506,1,late (wk 19-21),T1 pot-grouped,physiology,0.5160886535936554,1
+11|190506,11,190506,0,late (wk 19-21),T1 pot-grouped,physiology,0.4149153489656215,0
+15|190506,15,190506,0,late (wk 19-21),T1 pot-grouped,physiology,0.47080492177175204,0
+37|190506,37,190506,1,late (wk 19-21),T1 pot-grouped,physiology,0.702908507349471,1
+31|190508,31,190508,1,late (wk 19-21),T1 pot-grouped,physiology,0.47149924530019977,0
+18|190508,18,190508,0,late (wk 19-21),T1 pot-grouped,physiology,0.37403221326322444,0
+29|190515,29,190515,1,late (wk 19-21),T1 pot-grouped,physiology,0.5605796678096782,1
+15|190515,15,190515,0,late (wk 19-21),T1 pot-grouped,physiology,0.7952676138151031,1
+37|190515,37,190515,1,late (wk 19-21),T1 pot-grouped,physiology,0.7500429127614255,1
+31|190516,31,190516,1,late (wk 19-21),T1 pot-grouped,physiology,0.4650517607644339,0
+31|190523,31,190523,1,late (wk 19-21),T1 pot-grouped,physiology,0.7291193619981836,1
+23|190407,23,190407,1,early (wk 14-16),T1 pot-grouped,physiology,0.4475026863078915,0
+28|190407,28,190407,1,early (wk 14-16),T1 pot-grouped,physiology,0.49872887780763236,0
+27|190407,27,190407,1,early (wk 14-16),T1 pot-grouped,physiology,0.6817915738663206,1
+20|190408,20,190408,1,early (wk 14-16),T1 pot-grouped,physiology,0.6147096346070318,1
+21|190408,21,190408,1,early (wk 14-16),T1 pot-grouped,physiology,0.7509958031733625,1
+1|190408,1,190408,0,early (wk 14-16),T1 pot-grouped,physiology,0.3745634399115433,0
+3|190408,3,190408,0,early (wk 14-16),T1 pot-grouped,physiology,0.5530086866588935,1
+2|190408,2,190408,0,early (wk 14-16),T1 pot-grouped,physiology,0.24232075342293063,0
+24|190408,24,190408,1,early (wk 14-16),T1 pot-grouped,physiology,0.6452523552479105,1
+25|190408,25,190408,1,early (wk 14-16),T1 pot-grouped,physiology,0.6612727069158983,1
+5|190408,5,190408,0,early (wk 14-16),T1 pot-grouped,physiology,0.369540260791739,0
+4|190408,4,190408,0,early (wk 14-16),T1 pot-grouped,physiology,0.6090979281777085,1
+6|190408,6,190408,0,early (wk 14-16),T1 pot-grouped,physiology,0.5542069366768849,1
+26|190408,26,190408,1,early (wk 14-16),T1 pot-grouped,physiology,0.6632618730234731,1
+8|190408,8,190408,0,early (wk 14-16),T1 pot-grouped,physiology,0.5302393904901755,1
+22|190409,22,190409,1,early (wk 14-16),T1 pot-grouped,physiology,0.6461608854173214,1
+7|190409,7,190409,0,early (wk 14-16),T1 pot-grouped,physiology,0.3915240539444733,0
+9|190409,9,190409,0,early (wk 14-16),T1 pot-grouped,physiology,0.44792897288028455,0
+1|190423,1,190423,0,mid (wk 17-18),T1 pot-grouped,physiology,0.40603416527924274,0
+4|190423,4,190423,0,mid (wk 17-18),T1 pot-grouped,physiology,0.3674024164247897,0
+8|190423,8,190423,0,mid (wk 17-18),T1 pot-grouped,physiology,0.39727812159537285,0
+2|190424,2,190424,0,mid (wk 17-18),T1 pot-grouped,physiology,0.49400090952353143,0
+5|190424,5,190424,0,mid (wk 17-18),T1 pot-grouped,physiology,0.38849047654387087,0
+7|190424,7,190424,0,mid (wk 17-18),T1 pot-grouped,physiology,0.39030901407024915,0
+3|190425,3,190425,0,mid (wk 17-18),T1 pot-grouped,physiology,0.2582240669532312,0
+6|190425,6,190425,0,mid (wk 17-18),T1 pot-grouped,physiology,0.2317549329151175,0
+23|190428,23,190428,1,mid (wk 17-18),T1 pot-grouped,physiology,0.4364209761428413,0
+20|190429,20,190429,1,mid (wk 17-18),T1 pot-grouped,physiology,0.3749997888171549,0
+25|190429,25,190429,1,mid (wk 17-18),T1 pot-grouped,physiology,0.5482991787998773,1
+26|190429,26,190429,1,mid (wk 17-18),T1 pot-grouped,physiology,0.43563560814396873,0
+21|190430,21,190430,1,mid (wk 17-18),T1 pot-grouped,physiology,0.42283301543719776,0
+24|190430,24,190430,1,mid (wk 17-18),T1 pot-grouped,physiology,0.711975762911025,1
+27|190430,27,190430,1,mid (wk 17-18),T1 pot-grouped,physiology,0.6475992115672402,1
+22|190502,22,190502,1,mid (wk 17-18),T1 pot-grouped,physiology,0.3790229831716141,0
+11|190513,11,190513,0,late (wk 19-21),T1 pot-grouped,physiology,0.5719737115295542,1
+18|190515,18,190515,0,late (wk 19-21),T1 pot-grouped,physiology,0.4812346717722149,0
+29|190403,29,190403,1,early (wk 14-16),T1 pot-grouped,spectra,0.9196753264258306,1
+11|190403,11,190403,0,early (wk 14-16),T1 pot-grouped,spectra,0.9114570682192533,1
+37|190403,37,190403,1,early (wk 14-16),T1 pot-grouped,spectra,0.8295807286123379,1
+29|190409,29,190409,1,early (wk 14-16),T1 pot-grouped,spectra,0.30414821593854113,0
+11|190409,11,190409,0,early (wk 14-16),T1 pot-grouped,spectra,0.7086520731033252,1
+15|190409,15,190409,0,early (wk 14-16),T1 pot-grouped,spectra,0.5072189329045895,1
+37|190409,37,190409,1,early (wk 14-16),T1 pot-grouped,spectra,0.5533202404748319,1
+31|190411,31,190411,1,early (wk 14-16),T1 pot-grouped,spectra,0.4610296777728847,0
+18|190411,18,190411,0,early (wk 14-16),T1 pot-grouped,spectra,0.45999149732614975,0
+29|190416,29,190416,1,early (wk 14-16),T1 pot-grouped,spectra,0.26336662672693656,0
+11|190416,11,190416,0,early (wk 14-16),T1 pot-grouped,spectra,0.6600206899152945,1
+15|190416,15,190416,0,early (wk 14-16),T1 pot-grouped,spectra,0.5138521242327195,1
+37|190416,37,190416,1,early (wk 14-16),T1 pot-grouped,spectra,0.6033344283174101,1
+31|190417,31,190417,1,early (wk 14-16),T1 pot-grouped,spectra,0.5973821643570851,1
+18|190417,18,190417,0,early (wk 14-16),T1 pot-grouped,spectra,0.37352841110418994,0
+29|190423,29,190423,1,mid (wk 17-18),T1 pot-grouped,spectra,0.3807027813899916,0
+11|190423,11,190423,0,mid (wk 17-18),T1 pot-grouped,spectra,0.6572054872759673,1
+15|190423,15,190423,0,mid (wk 17-18),T1 pot-grouped,spectra,0.4845790968938419,0
+37|190423,37,190423,1,mid (wk 17-18),T1 pot-grouped,spectra,0.2872261997280619,0
+31|190424,31,190424,1,mid (wk 17-18),T1 pot-grouped,spectra,0.5946812616472521,1
+18|190424,18,190424,0,mid (wk 17-18),T1 pot-grouped,spectra,0.5347807193945059,1
+29|190429,29,190429,1,mid (wk 17-18),T1 pot-grouped,spectra,0.25615575732169243,0
+11|190429,11,190429,0,mid (wk 17-18),T1 pot-grouped,spectra,0.4213949525956763,0
+37|190429,37,190429,1,mid (wk 17-18),T1 pot-grouped,spectra,0.3323784199490265,0
+15|190429,15,190429,0,mid (wk 17-18),T1 pot-grouped,spectra,0.3372475760941992,0
+31|190430,31,190430,1,mid (wk 17-18),T1 pot-grouped,spectra,0.6095342952313672,1
+18|190430,18,190430,0,mid (wk 17-18),T1 pot-grouped,spectra,0.3955953211301277,0
+29|190506,29,190506,1,late (wk 19-21),T1 pot-grouped,spectra,0.1654544503863344,0
+11|190506,11,190506,0,late (wk 19-21),T1 pot-grouped,spectra,0.19841064734307837,0
+15|190506,15,190506,0,late (wk 19-21),T1 pot-grouped,spectra,0.12412324806697096,0
+37|190506,37,190506,1,late (wk 19-21),T1 pot-grouped,spectra,0.35414229276659703,0
+31|190508,31,190508,1,late (wk 19-21),T1 pot-grouped,spectra,0.543751649249723,1
+18|190508,18,190508,0,late (wk 19-21),T1 pot-grouped,spectra,0.13151310471425795,0
+29|190515,29,190515,1,late (wk 19-21),T1 pot-grouped,spectra,0.6212258964816109,1
+15|190515,15,190515,0,late (wk 19-21),T1 pot-grouped,spectra,0.1367123166202715,0
+37|190515,37,190515,1,late (wk 19-21),T1 pot-grouped,spectra,0.7184745316996897,1
+31|190516,31,190516,1,late (wk 19-21),T1 pot-grouped,spectra,0.9878018241876576,1
+31|190523,31,190523,1,late (wk 19-21),T1 pot-grouped,spectra,0.8554766287706129,1
+23|190407,23,190407,1,early (wk 14-16),T1 pot-grouped,spectra,0.5892010397643264,1
+28|190407,28,190407,1,early (wk 14-16),T1 pot-grouped,spectra,0.694889561213821,1
+27|190407,27,190407,1,early (wk 14-16),T1 pot-grouped,spectra,0.08056858854271204,0
+20|190408,20,190408,1,early (wk 14-16),T1 pot-grouped,spectra,0.7338397884380619,1
+21|190408,21,190408,1,early (wk 14-16),T1 pot-grouped,spectra,0.7064111965125915,1
+1|190408,1,190408,0,early (wk 14-16),T1 pot-grouped,spectra,0.6571493164811233,1
+3|190408,3,190408,0,early (wk 14-16),T1 pot-grouped,spectra,0.7486561446807084,1
+2|190408,2,190408,0,early (wk 14-16),T1 pot-grouped,spectra,0.5051527130861021,1
+24|190408,24,190408,1,early (wk 14-16),T1 pot-grouped,spectra,0.5688133416509289,1
+25|190408,25,190408,1,early (wk 14-16),T1 pot-grouped,spectra,0.6393886615051076,1
+5|190408,5,190408,0,early (wk 14-16),T1 pot-grouped,spectra,0.48005071817055617,0
+4|190408,4,190408,0,early (wk 14-16),T1 pot-grouped,spectra,0.49964112655862103,0
+6|190408,6,190408,0,early (wk 14-16),T1 pot-grouped,spectra,0.4868862697423741,0
+26|190408,26,190408,1,early (wk 14-16),T1 pot-grouped,spectra,0.7580219760169598,1
+8|190408,8,190408,0,early (wk 14-16),T1 pot-grouped,spectra,0.612793028532707,1
+22|190409,22,190409,1,early (wk 14-16),T1 pot-grouped,spectra,0.6904917736713023,1
+7|190409,7,190409,0,early (wk 14-16),T1 pot-grouped,spectra,0.567575877502566,1
+9|190409,9,190409,0,early (wk 14-16),T1 pot-grouped,spectra,0.7069065235735484,1
+1|190423,1,190423,0,mid (wk 17-18),T1 pot-grouped,spectra,0.41049013774566306,0
+4|190423,4,190423,0,mid (wk 17-18),T1 pot-grouped,spectra,0.17970901603614328,0
+8|190423,8,190423,0,mid (wk 17-18),T1 pot-grouped,spectra,0.17282236313541757,0
+2|190424,2,190424,0,mid (wk 17-18),T1 pot-grouped,spectra,0.4215462617046666,0
+5|190424,5,190424,0,mid (wk 17-18),T1 pot-grouped,spectra,0.42730470332156506,0
+7|190424,7,190424,0,mid (wk 17-18),T1 pot-grouped,spectra,0.233308371713816,0
+3|190425,3,190425,0,mid (wk 17-18),T1 pot-grouped,spectra,0.6324195184883125,1
+6|190425,6,190425,0,mid (wk 17-18),T1 pot-grouped,spectra,0.42947767457503727,0
+23|190428,23,190428,1,mid (wk 17-18),T1 pot-grouped,spectra,0.5614002097061714,1
+20|190429,20,190429,1,mid (wk 17-18),T1 pot-grouped,spectra,0.589623970392614,1
+25|190429,25,190429,1,mid (wk 17-18),T1 pot-grouped,spectra,0.21113724808874407,0
+26|190429,26,190429,1,mid (wk 17-18),T1 pot-grouped,spectra,0.11589237657804853,0
+21|190430,21,190430,1,mid (wk 17-18),T1 pot-grouped,spectra,0.5744200262142516,1
+24|190430,24,190430,1,mid (wk 17-18),T1 pot-grouped,spectra,0.38301613866717404,0
+27|190430,27,190430,1,mid (wk 17-18),T1 pot-grouped,spectra,0.1932357832399847,0
+22|190502,22,190502,1,mid (wk 17-18),T1 pot-grouped,spectra,0.7448177340611336,1
+11|190513,11,190513,0,late (wk 19-21),T1 pot-grouped,spectra,0.017803915738771908,0
+18|190515,18,190515,0,late (wk 19-21),T1 pot-grouped,spectra,0.13239922445590036,0
+29|190403,29,190403,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.6435184768580194,1
+11|190403,11,190403,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.6170050508677514,1
+37|190403,37,190403,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.7213110816908395,1
+29|190409,29,190409,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5741258870108853,1
+11|190409,11,190409,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.599541812000264,1
+15|190409,15,190409,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5349658892625015,1
+37|190409,37,190409,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.6157938838846299,1
+31|190411,31,190411,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.4953368792417277,0
+18|190411,18,190411,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.501097627030793,1
+29|190416,29,190416,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5116841980938167,1
+11|190416,11,190416,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.489568792355274,0
+15|190416,15,190416,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.4630711673063325,0
+37|190416,37,190416,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5248815826533859,1
+31|190417,31,190417,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.463072602652635,0
+18|190417,18,190417,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5015943060796746,1
+29|190423,29,190423,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.44271897996452264,0
+11|190423,11,190423,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.42671448696633896,0
+15|190423,15,190423,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.4270607846671016,0
+37|190423,37,190423,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.4392325355063651,0
+31|190424,31,190424,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.5428057404705676,1
+18|190424,18,190424,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.5446973919418787,1
+29|190429,29,190429,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.4324501091642716,0
+11|190429,11,190429,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.43269704918895185,0
+37|190429,37,190429,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.4121191398344953,0
+15|190429,15,190429,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.4202937631368926,0
+31|190430,31,190430,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.5458395690325328,1
+18|190430,18,190430,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.4339083655038505,0
+29|190506,29,190506,1,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.45250327387955414,0
+11|190506,11,190506,0,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.4222220798312784,0
+15|190506,15,190506,0,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.43689870767259886,0
+37|190506,37,190506,1,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.3920758886676278,0
+31|190508,31,190508,1,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.4491948954161009,0
+18|190508,18,190508,0,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.3100643720288044,0
+29|190515,29,190515,1,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.530379828468572,1
+15|190515,15,190515,0,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.5343731901102372,1
+37|190515,37,190515,1,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.46753939912864384,0
+31|190516,31,190516,1,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.7708013587327274,1
+31|190523,31,190523,1,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.4026078265715019,0
+23|190407,23,190407,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5725808633501693,1
+28|190407,28,190407,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5614331519134964,1
+27|190407,27,190407,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5590077393627652,1
+20|190408,20,190408,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.6459836561904608,1
+21|190408,21,190408,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5653388088531673,1
+1|190408,1,190408,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.556438535242749,1
+3|190408,3,190408,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.6089686806836634,1
+2|190408,2,190408,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.543681568125615,1
+24|190408,24,190408,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5858535686408237,1
+25|190408,25,190408,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5788415735149695,1
+5|190408,5,190408,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.522625809365875,1
+4|190408,4,190408,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5555306570857228,1
+6|190408,6,190408,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5224793924683662,1
+26|190408,26,190408,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.6030989124657677,1
+8|190408,8,190408,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5609865462220324,1
+22|190409,22,190409,1,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.6075491762208395,1
+7|190409,7,190409,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5410976201551713,1
+9|190409,9,190409,0,early (wk 14-16),T1 pot-grouped,spectra PCA-3,0.5558782259805097,1
+1|190423,1,190423,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.39432577876932384,0
+4|190423,4,190423,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.37111339150720185,0
+8|190423,8,190423,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.3740956680597131,0
+2|190424,2,190424,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.509624793691589,1
+5|190424,5,190424,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.4190817196771446,0
+7|190424,7,190424,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.3884311524027982,0
+3|190425,3,190425,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.4447787978749921,0
+6|190425,6,190425,0,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.48704178638714263,0
+23|190428,23,190428,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.45596435799803336,0
+20|190429,20,190429,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.44635597555238005,0
+25|190429,25,190429,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.4038632231355644,0
+26|190429,26,190429,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.382691792975657,0
+21|190430,21,190430,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.5091318711480205,1
+24|190430,24,190430,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.4285439121787354,0
+27|190430,27,190430,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.43447723193229054,0
+22|190502,22,190502,1,mid (wk 17-18),T1 pot-grouped,spectra PCA-3,0.45190479401978767,0
+11|190513,11,190513,0,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.3720567480727338,0
+18|190515,18,190515,0,late (wk 19-21),T1 pot-grouped,spectra PCA-3,0.42196515754420505,0
+29|190403,29,190403,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.8078144852788025,1
+11|190403,11,190403,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.963918041240126,1
+37|190403,37,190403,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.80295088245015,1
+29|190409,29,190409,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.204053021796535,0
+11|190409,11,190409,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.7381063868298001,1
+15|190409,15,190409,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.5486416193825665,1
+37|190409,37,190409,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.5194960832096929,1
+31|190411,31,190411,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.4565515618696367,0
+18|190411,18,190411,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.40608376491977766,0
+29|190416,29,190416,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.2639580238413143,0
+11|190416,11,190416,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.6981991010613136,1
+15|190416,15,190416,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.4992219061071781,0
+37|190416,37,190416,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.6449658622253998,1
+31|190417,31,190417,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.5354393944626211,1
+18|190417,18,190417,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.4179248454254701,0
+29|190423,29,190423,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.43000978888409325,0
+11|190423,11,190423,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.7255969888319532,1
+15|190423,15,190423,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.5273660694891171,1
+37|190423,37,190423,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.34951063351975126,0
+31|190424,31,190424,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.5405792693594341,1
+18|190424,18,190424,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.5954075565843545,1
+29|190429,29,190429,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.3383548385941418,0
+11|190429,11,190429,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.41030205892654675,0
+37|190429,37,190429,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.39406812180127576,0
+15|190429,15,190429,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.37856868521698017,0
+31|190430,31,190430,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.5903376708972303,1
+18|190430,18,190430,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.4467123178706912,0
+29|190506,29,190506,1,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.19541247901176725,0
+11|190506,11,190506,0,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.1655319513371238,0
+15|190506,15,190506,0,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.1348789729803947,0
+37|190506,37,190506,1,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.38605247689500105,0
+31|190508,31,190508,1,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.4847939868976184,0
+18|190508,18,190508,0,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.1349244381034341,0
+29|190515,29,190515,1,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.5290117513946034,1
+15|190515,15,190515,0,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.1331699843701451,0
+37|190515,37,190515,1,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.691639209795109,1
+31|190516,31,190516,1,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.9831404351235745,1
+31|190523,31,190523,1,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.7083813537880644,1
+23|190407,23,190407,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.6641874908157023,1
+28|190407,28,190407,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.7607874877794135,1
+27|190407,27,190407,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.16103269659780697,0
+20|190408,20,190408,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.6918875545096627,1
+21|190408,21,190408,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.5341974903684056,1
+1|190408,1,190408,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.5397704998899938,1
+3|190408,3,190408,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.7254093700572208,1
+2|190408,2,190408,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.3836617745281463,0
+24|190408,24,190408,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.37692733618144864,0
+25|190408,25,190408,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.6327410316934164,1
+5|190408,5,190408,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.5542420099327742,1
+4|190408,4,190408,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.49281516320135976,0
+6|190408,6,190408,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.4381621595275079,0
+26|190408,26,190408,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.8306221418074328,1
+8|190408,8,190408,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.621260162200491,1
+22|190409,22,190409,1,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.4736304566031956,0
+7|190409,7,190409,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.5806262527389454,1
+9|190409,9,190409,0,early (wk 14-16),T1 pot-grouped,S-near spectra (nearest image),0.7311513345182378,1
+1|190423,1,190423,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.2067604941294993,0
+4|190423,4,190423,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.2245949030228706,0
+8|190423,8,190423,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.16763454663767294,0
+2|190424,2,190424,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.36856040749657637,0
+5|190424,5,190424,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.40038880065632537,0
+7|190424,7,190424,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.2759187342711335,0
+3|190425,3,190425,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.5814100766231217,1
+6|190425,6,190425,0,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.40328062955655347,0
+23|190428,23,190428,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.5467978754675086,1
+20|190429,20,190429,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.4548410341907022,0
+25|190429,25,190429,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.1721190724898138,0
+26|190429,26,190429,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.11625116494713822,0
+21|190430,21,190430,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.5263004319170796,1
+24|190430,24,190430,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.2213652164707628,0
+27|190430,27,190430,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.20534718356748807,0
+22|190502,22,190502,1,mid (wk 17-18),T1 pot-grouped,S-near spectra (nearest image),0.6533988123145468,1
+11|190513,11,190513,0,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.01278971059235739,0
+18|190515,18,190515,0,late (wk 19-21),T1 pot-grouped,S-near spectra (nearest image),0.21916840295967854,0
+29|190403,29,190403,1,early (wk 14-16),T2 unseen time block,physiology,0.7225875647520145,1
+11|190403,11,190403,0,early (wk 14-16),T2 unseen time block,physiology,0.6303258746528233,1
+37|190403,37,190403,1,early (wk 14-16),T2 unseen time block,physiology,0.6526862322282629,1
+29|190409,29,190409,1,early (wk 14-16),T2 unseen time block,physiology,0.5606099584513219,1
+11|190409,11,190409,0,early (wk 14-16),T2 unseen time block,physiology,0.5568032796858023,1
+15|190409,15,190409,0,early (wk 14-16),T2 unseen time block,physiology,0.4802444730634892,0
+37|190409,37,190409,1,early (wk 14-16),T2 unseen time block,physiology,0.6042655000883141,1
+31|190411,31,190411,1,early (wk 14-16),T2 unseen time block,physiology,0.5225482977210368,1
+18|190411,18,190411,0,early (wk 14-16),T2 unseen time block,physiology,0.2980091972881541,0
+29|190416,29,190416,1,early (wk 14-16),T2 unseen time block,physiology,0.5277383068162189,1
+11|190416,11,190416,0,early (wk 14-16),T2 unseen time block,physiology,0.4364597023954277,0
+15|190416,15,190416,0,early (wk 14-16),T2 unseen time block,physiology,0.44674536877709176,0
+37|190416,37,190416,1,early (wk 14-16),T2 unseen time block,physiology,0.6598756591311544,1
+31|190417,31,190417,1,early (wk 14-16),T2 unseen time block,physiology,0.6723165144227423,1
+18|190417,18,190417,0,early (wk 14-16),T2 unseen time block,physiology,0.5224293730820133,1
+29|190423,29,190423,1,mid (wk 17-18),T2 unseen time block,physiology,0.4834225574012947,0
+11|190423,11,190423,0,mid (wk 17-18),T2 unseen time block,physiology,0.2024326755667813,0
+15|190423,15,190423,0,mid (wk 17-18),T2 unseen time block,physiology,0.3542309096908144,0
+37|190423,37,190423,1,mid (wk 17-18),T2 unseen time block,physiology,0.47465766029386725,0
+31|190424,31,190424,1,mid (wk 17-18),T2 unseen time block,physiology,0.4823556491603226,0
+18|190424,18,190424,0,mid (wk 17-18),T2 unseen time block,physiology,0.5336787580511317,1
+29|190429,29,190429,1,mid (wk 17-18),T2 unseen time block,physiology,0.34289390081861315,0
+11|190429,11,190429,0,mid (wk 17-18),T2 unseen time block,physiology,0.34266110777681896,0
+37|190429,37,190429,1,mid (wk 17-18),T2 unseen time block,physiology,0.36996115257621104,0
+15|190429,15,190429,0,mid (wk 17-18),T2 unseen time block,physiology,0.39193323813974085,0
+31|190430,31,190430,1,mid (wk 17-18),T2 unseen time block,physiology,0.3963747581918715,0
+18|190430,18,190430,0,mid (wk 17-18),T2 unseen time block,physiology,0.21703353631609107,0
+29|190506,29,190506,1,late (wk 19-21),T2 unseen time block,physiology,0.5262450195728836,1
+11|190506,11,190506,0,late (wk 19-21),T2 unseen time block,physiology,0.39532670762698235,0
+15|190506,15,190506,0,late (wk 19-21),T2 unseen time block,physiology,0.4951383855890712,0
+37|190506,37,190506,1,late (wk 19-21),T2 unseen time block,physiology,0.7576937908238307,1
+31|190508,31,190508,1,late (wk 19-21),T2 unseen time block,physiology,0.5338199419175238,1
+18|190508,18,190508,0,late (wk 19-21),T2 unseen time block,physiology,0.40776736477144404,0
+29|190515,29,190515,1,late (wk 19-21),T2 unseen time block,physiology,0.5932091762019269,1
+15|190515,15,190515,0,late (wk 19-21),T2 unseen time block,physiology,0.8190616445733306,1
+37|190515,37,190515,1,late (wk 19-21),T2 unseen time block,physiology,0.807242894393143,1
+31|190516,31,190516,1,late (wk 19-21),T2 unseen time block,physiology,0.4745228703611512,0
+31|190523,31,190523,1,late (wk 19-21),T2 unseen time block,physiology,0.8331205243116889,1
+23|190407,23,190407,1,early (wk 14-16),T2 unseen time block,physiology,0.4880988338830128,0
+28|190407,28,190407,1,early (wk 14-16),T2 unseen time block,physiology,0.5205080552863289,1
+27|190407,27,190407,1,early (wk 14-16),T2 unseen time block,physiology,0.6532289807276922,1
+20|190408,20,190408,1,early (wk 14-16),T2 unseen time block,physiology,0.5886236086736993,1
+21|190408,21,190408,1,early (wk 14-16),T2 unseen time block,physiology,0.6403171230669185,1
+1|190408,1,190408,0,early (wk 14-16),T2 unseen time block,physiology,0.41677310185302385,0
+3|190408,3,190408,0,early (wk 14-16),T2 unseen time block,physiology,0.5567293973622481,1
+2|190408,2,190408,0,early (wk 14-16),T2 unseen time block,physiology,0.3547659814980394,0
+24|190408,24,190408,1,early (wk 14-16),T2 unseen time block,physiology,0.6253676424367925,1
+25|190408,25,190408,1,early (wk 14-16),T2 unseen time block,physiology,0.6298223094030534,1
+5|190408,5,190408,0,early (wk 14-16),T2 unseen time block,physiology,0.43331021917436885,0
+4|190408,4,190408,0,early (wk 14-16),T2 unseen time block,physiology,0.5866098928155821,1
+6|190408,6,190408,0,early (wk 14-16),T2 unseen time block,physiology,0.5375370856826738,1
+26|190408,26,190408,1,early (wk 14-16),T2 unseen time block,physiology,0.6420687801092116,1
+8|190408,8,190408,0,early (wk 14-16),T2 unseen time block,physiology,0.5302476162125261,1
+22|190409,22,190409,1,early (wk 14-16),T2 unseen time block,physiology,0.6372377859087501,1
+7|190409,7,190409,0,early (wk 14-16),T2 unseen time block,physiology,0.4348330277752405,0
+9|190409,9,190409,0,early (wk 14-16),T2 unseen time block,physiology,0.4788812406936688,0
+1|190423,1,190423,0,mid (wk 17-18),T2 unseen time block,physiology,0.3328654329684195,0
+4|190423,4,190423,0,mid (wk 17-18),T2 unseen time block,physiology,0.2952845279734618,0
+8|190423,8,190423,0,mid (wk 17-18),T2 unseen time block,physiology,0.3351108479821617,0
+2|190424,2,190424,0,mid (wk 17-18),T2 unseen time block,physiology,0.2084704797857122,0
+5|190424,5,190424,0,mid (wk 17-18),T2 unseen time block,physiology,0.32723734006810096,0
+7|190424,7,190424,0,mid (wk 17-18),T2 unseen time block,physiology,0.30810106568981277,0
+3|190425,3,190425,0,mid (wk 17-18),T2 unseen time block,physiology,0.20520932891763047,0
+6|190425,6,190425,0,mid (wk 17-18),T2 unseen time block,physiology,0.211700527937232,0
+23|190428,23,190428,1,mid (wk 17-18),T2 unseen time block,physiology,0.4036520688875735,0
+20|190429,20,190429,1,mid (wk 17-18),T2 unseen time block,physiology,0.3284007505500955,0
+25|190429,25,190429,1,mid (wk 17-18),T2 unseen time block,physiology,0.4836330626138949,0
+26|190429,26,190429,1,mid (wk 17-18),T2 unseen time block,physiology,0.3876370286816073,0
+21|190430,21,190430,1,mid (wk 17-18),T2 unseen time block,physiology,0.3820493952236035,0
+24|190430,24,190430,1,mid (wk 17-18),T2 unseen time block,physiology,0.6406892606194751,1
+27|190430,27,190430,1,mid (wk 17-18),T2 unseen time block,physiology,0.5597392581017372,1
+22|190502,22,190502,1,mid (wk 17-18),T2 unseen time block,physiology,0.3159456717584386,0
+11|190513,11,190513,0,late (wk 19-21),T2 unseen time block,physiology,0.5968593745896387,1
+18|190515,18,190515,0,late (wk 19-21),T2 unseen time block,physiology,0.5328456848678884,1
+29|190403,29,190403,1,early (wk 14-16),T2 unseen time block,spectra,0.9994875383834432,1
+11|190403,11,190403,0,early (wk 14-16),T2 unseen time block,spectra,0.9968881068263443,1
+37|190403,37,190403,1,early (wk 14-16),T2 unseen time block,spectra,0.9920058380492744,1
+29|190409,29,190409,1,early (wk 14-16),T2 unseen time block,spectra,0.9546761849018376,1
+11|190409,11,190409,0,early (wk 14-16),T2 unseen time block,spectra,0.9477045362091211,1
+15|190409,15,190409,0,early (wk 14-16),T2 unseen time block,spectra,0.9502014362553938,1
+37|190409,37,190409,1,early (wk 14-16),T2 unseen time block,spectra,0.9509761788628517,1
+31|190411,31,190411,1,early (wk 14-16),T2 unseen time block,spectra,0.9709410244136791,1
+18|190411,18,190411,0,early (wk 14-16),T2 unseen time block,spectra,0.8012684248156827,1
+29|190416,29,190416,1,early (wk 14-16),T2 unseen time block,spectra,0.8485259923278748,1
+11|190416,11,190416,0,early (wk 14-16),T2 unseen time block,spectra,0.7948079758513147,1
+15|190416,15,190416,0,early (wk 14-16),T2 unseen time block,spectra,0.8201493868845616,1
+37|190416,37,190416,1,early (wk 14-16),T2 unseen time block,spectra,0.8950828655163662,1
+31|190417,31,190417,1,early (wk 14-16),T2 unseen time block,spectra,0.9520362910839365,1
+18|190417,18,190417,0,early (wk 14-16),T2 unseen time block,spectra,0.5602765643797024,1
+29|190423,29,190423,1,mid (wk 17-18),T2 unseen time block,spectra,0.6090119929584035,1
+11|190423,11,190423,0,mid (wk 17-18),T2 unseen time block,spectra,0.3086721057099115,0
+15|190423,15,190423,0,mid (wk 17-18),T2 unseen time block,spectra,0.22661803835597055,0
+37|190423,37,190423,1,mid (wk 17-18),T2 unseen time block,spectra,0.16624211991816445,0
+31|190424,31,190424,1,mid (wk 17-18),T2 unseen time block,spectra,0.5079269724945987,1
+18|190424,18,190424,0,mid (wk 17-18),T2 unseen time block,spectra,0.21208433035570054,0
+29|190429,29,190429,1,mid (wk 17-18),T2 unseen time block,spectra,0.61696262674182,1
+11|190429,11,190429,0,mid (wk 17-18),T2 unseen time block,spectra,0.3342088550228902,0
+37|190429,37,190429,1,mid (wk 17-18),T2 unseen time block,spectra,0.12951983410588286,0
+15|190429,15,190429,0,mid (wk 17-18),T2 unseen time block,spectra,0.1078045450799506,0
+31|190430,31,190430,1,mid (wk 17-18),T2 unseen time block,spectra,0.5641443477317514,1
+18|190430,18,190430,0,mid (wk 17-18),T2 unseen time block,spectra,0.21742181830375173,0
+29|190506,29,190506,1,late (wk 19-21),T2 unseen time block,spectra,0.15160523494010433,0
+11|190506,11,190506,0,late (wk 19-21),T2 unseen time block,spectra,0.004368261996223312,0
+15|190506,15,190506,0,late (wk 19-21),T2 unseen time block,spectra,0.06605789558649931,0
+37|190506,37,190506,1,late (wk 19-21),T2 unseen time block,spectra,0.33450630015835114,0
+31|190508,31,190508,1,late (wk 19-21),T2 unseen time block,spectra,0.4448831868316194,0
+18|190508,18,190508,0,late (wk 19-21),T2 unseen time block,spectra,0.05178548717214476,0
+29|190515,29,190515,1,late (wk 19-21),T2 unseen time block,spectra,0.002217122268159905,0
+15|190515,15,190515,0,late (wk 19-21),T2 unseen time block,spectra,0.002030242899774929,0
+37|190515,37,190515,1,late (wk 19-21),T2 unseen time block,spectra,1.7645078059006114e-07,0
+31|190516,31,190516,1,late (wk 19-21),T2 unseen time block,spectra,7.847127608783929e-14,0
+31|190523,31,190523,1,late (wk 19-21),T2 unseen time block,spectra,6.802890149717997e-26,0
+23|190407,23,190407,1,early (wk 14-16),T2 unseen time block,spectra,0.9585313258300813,1
+28|190407,28,190407,1,early (wk 14-16),T2 unseen time block,spectra,0.9489678131589446,1
+27|190407,27,190407,1,early (wk 14-16),T2 unseen time block,spectra,0.870743463069636,1
+20|190408,20,190408,1,early (wk 14-16),T2 unseen time block,spectra,0.9857894745227328,1
+21|190408,21,190408,1,early (wk 14-16),T2 unseen time block,spectra,0.9853411449927083,1
+1|190408,1,190408,0,early (wk 14-16),T2 unseen time block,spectra,0.9436169513262862,1
+3|190408,3,190408,0,early (wk 14-16),T2 unseen time block,spectra,0.9833349187573189,1
+2|190408,2,190408,0,early (wk 14-16),T2 unseen time block,spectra,0.9772753046533112,1
+24|190408,24,190408,1,early (wk 14-16),T2 unseen time block,spectra,0.9571039464129665,1
+25|190408,25,190408,1,early (wk 14-16),T2 unseen time block,spectra,0.9770301559970797,1
+5|190408,5,190408,0,early (wk 14-16),T2 unseen time block,spectra,0.9104626508856246,1
+4|190408,4,190408,0,early (wk 14-16),T2 unseen time block,spectra,0.9377224124266159,1
+6|190408,6,190408,0,early (wk 14-16),T2 unseen time block,spectra,0.959049028833704,1
+26|190408,26,190408,1,early (wk 14-16),T2 unseen time block,spectra,0.9477208575395645,1
+8|190408,8,190408,0,early (wk 14-16),T2 unseen time block,spectra,0.9525182584703578,1
+22|190409,22,190409,1,early (wk 14-16),T2 unseen time block,spectra,0.9847235466848465,1
+7|190409,7,190409,0,early (wk 14-16),T2 unseen time block,spectra,0.9168338229058641,1
+9|190409,9,190409,0,early (wk 14-16),T2 unseen time block,spectra,0.9748524704399905,1
+1|190423,1,190423,0,mid (wk 17-18),T2 unseen time block,spectra,0.468828167005355,0
+4|190423,4,190423,0,mid (wk 17-18),T2 unseen time block,spectra,0.24139026021001406,0
+8|190423,8,190423,0,mid (wk 17-18),T2 unseen time block,spectra,0.47027303663431086,0
+2|190424,2,190424,0,mid (wk 17-18),T2 unseen time block,spectra,0.279886472153806,0
+5|190424,5,190424,0,mid (wk 17-18),T2 unseen time block,spectra,0.16409169166931467,0
+7|190424,7,190424,0,mid (wk 17-18),T2 unseen time block,spectra,0.1479105357338085,0
+3|190425,3,190425,0,mid (wk 17-18),T2 unseen time block,spectra,0.4337824532976561,0
+6|190425,6,190425,0,mid (wk 17-18),T2 unseen time block,spectra,0.18296542983606442,0
+23|190428,23,190428,1,mid (wk 17-18),T2 unseen time block,spectra,0.17369760740266826,0
+20|190429,20,190429,1,mid (wk 17-18),T2 unseen time block,spectra,0.32064539544293513,0
+25|190429,25,190429,1,mid (wk 17-18),T2 unseen time block,spectra,0.1014765140044862,0
+26|190429,26,190429,1,mid (wk 17-18),T2 unseen time block,spectra,0.1263887040253855,0
+21|190430,21,190430,1,mid (wk 17-18),T2 unseen time block,spectra,0.2827918272953502,0
+24|190430,24,190430,1,mid (wk 17-18),T2 unseen time block,spectra,0.13350058997563838,0
+27|190430,27,190430,1,mid (wk 17-18),T2 unseen time block,spectra,0.09369975685140462,0
+22|190502,22,190502,1,mid (wk 17-18),T2 unseen time block,spectra,0.2983492686845178,0
+11|190513,11,190513,0,late (wk 19-21),T2 unseen time block,spectra,0.0006509509315186258,0
+18|190515,18,190515,0,late (wk 19-21),T2 unseen time block,spectra,0.0010424877858792553,0
+29|190403,29,190403,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.8730025897549005,1
+11|190403,11,190403,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.8126826374659397,1
+37|190403,37,190403,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.8620746993858394,1
+29|190409,29,190409,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6828855445085844,1
+11|190409,11,190409,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6456093135082712,1
+15|190409,15,190409,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6686812100723303,1
+37|190409,37,190409,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6747426496974894,1
+31|190411,31,190411,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6507724013428162,1
+18|190411,18,190411,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6056309101217923,1
+29|190416,29,190416,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.5938097959779638,1
+11|190416,11,190416,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.5562725543173941,1
+15|190416,15,190416,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6197693892106005,1
+37|190416,37,190416,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6212826165011848,1
+31|190417,31,190417,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6527107626511603,1
+18|190417,18,190417,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.5430445316098547,1
+29|190423,29,190423,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.34519436230135875,0
+11|190423,11,190423,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.341414270164803,0
+15|190423,15,190423,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.33527499548588136,0
+37|190423,37,190423,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.36360271094693175,0
+31|190424,31,190424,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3861634391481912,0
+18|190424,18,190424,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3157987238196147,0
+29|190429,29,190429,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3284904848498717,0
+11|190429,11,190429,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.34757564013923004,0
+37|190429,37,190429,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3264191690812754,0
+15|190429,15,190429,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.31093270762750097,0
+31|190430,31,190430,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.40691462998251016,0
+18|190430,18,190430,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3364430137624504,0
+29|190506,29,190506,1,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.4733706529538113,0
+11|190506,11,190506,0,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.42343751294099025,0
+15|190506,15,190506,0,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.40532707971277154,0
+37|190506,37,190506,1,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.43242959524446967,0
+31|190508,31,190508,1,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.4812640758999463,0
+18|190508,18,190508,0,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.42395734271636554,0
+29|190515,29,190515,1,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.6561780298785129,1
+15|190515,15,190515,0,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.530225247407732,1
+37|190515,37,190515,1,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.6980458100420184,1
+31|190516,31,190516,1,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.7418107182140733,1
+31|190523,31,190523,1,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.684986159889692,1
+23|190407,23,190407,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.683649530438221,1
+28|190407,28,190407,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.7000032364516592,1
+27|190407,27,190407,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6367697796343897,1
+20|190408,20,190408,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.7561786855351745,1
+21|190408,21,190408,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.7440079302311272,1
+1|190408,1,190408,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6483007016846051,1
+3|190408,3,190408,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.7333106456957053,1
+2|190408,2,190408,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.66840400682448,1
+24|190408,24,190408,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6818614971441671,1
+25|190408,25,190408,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.700417550787372,1
+5|190408,5,190408,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.5873476661147294,1
+4|190408,4,190408,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6128826315069614,1
+6|190408,6,190408,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6429043836981891,1
+26|190408,26,190408,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6983292534973291,1
+8|190408,8,190408,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6245936386534857,1
+22|190409,22,190409,1,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.7423481235880202,1
+7|190409,7,190409,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6246852740896951,1
+9|190409,9,190409,0,early (wk 14-16),T2 unseen time block,spectra PCA-3,0.6725098501500592,1
+1|190423,1,190423,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.31248071213232215,0
+4|190423,4,190423,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.2973565817753152,0
+8|190423,8,190423,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3136226742611525,0
+2|190424,2,190424,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3305153949634057,0
+5|190424,5,190424,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3197829155066479,0
+7|190424,7,190424,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3162665644726979,0
+3|190425,3,190425,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3537316790403616,0
+6|190425,6,190425,0,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3210806549407603,0
+23|190428,23,190428,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.366345712655481,0
+20|190429,20,190429,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.35626140850949617,0
+25|190429,25,190429,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.32533641783056577,0
+26|190429,26,190429,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3020771678218956,0
+21|190430,21,190430,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.34147315910108106,0
+24|190430,24,190430,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.34687092084500043,0
+27|190430,27,190430,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.36256034410391735,0
+22|190502,22,190502,1,mid (wk 17-18),T2 unseen time block,spectra PCA-3,0.3725817749169038,0
+11|190513,11,190513,0,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.3595793528220672,0
+18|190515,18,190515,0,late (wk 19-21),T2 unseen time block,spectra PCA-3,0.5265386903245161,1
+29|190403,29,190403,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9992872424443872,1
+11|190403,11,190403,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9972351673229727,1
+37|190403,37,190403,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9905764945387602,1
+29|190409,29,190409,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9524562639445774,1
+11|190409,11,190409,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9337119902916486,1
+15|190409,15,190409,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.953454148760193,1
+37|190409,37,190409,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9484047806743938,1
+31|190411,31,190411,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9709877349420445,1
+18|190411,18,190411,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.7789869770911703,1
+29|190416,29,190416,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.8557621805309932,1
+11|190416,11,190416,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.8142547533034239,1
+15|190416,15,190416,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.8481679947462532,1
+37|190416,37,190416,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.88710128245377,1
+31|190417,31,190417,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9387116965073601,1
+18|190417,18,190417,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.6396058847488544,1
+29|190423,29,190423,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.6882761219874862,1
+11|190423,11,190423,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.3181842488711667,0
+15|190423,15,190423,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.21460968750605958,0
+37|190423,37,190423,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.15183742072096204,0
+31|190424,31,190424,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.5773702001230518,1
+18|190424,18,190424,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.20365657329842402,0
+29|190429,29,190429,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.7080243873540186,1
+11|190429,11,190429,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.33020749068997163,0
+37|190429,37,190429,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.11407088825104598,0
+15|190429,15,190429,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.11232157789702019,0
+31|190430,31,190430,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.6162708676767105,1
+18|190430,18,190430,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.22816295035806244,0
+29|190506,29,190506,1,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),0.15899416135794925,0
+11|190506,11,190506,0,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),0.005380337139404202,0
+15|190506,15,190506,0,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),0.08494203102044254,0
+37|190506,37,190506,1,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),0.36751310295129674,0
+31|190508,31,190508,1,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),0.34217435989810785,0
+18|190508,18,190508,0,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),0.07415204601006208,0
+29|190515,29,190515,1,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),0.006239399566022725,0
+15|190515,15,190515,0,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),0.006384313641178201,0
+37|190515,37,190515,1,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),4.0637852469946e-07,0
+31|190516,31,190516,1,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),6.77307434562383e-14,0
+31|190523,31,190523,1,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),1.997395718209451e-27,0
+23|190407,23,190407,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9255783221307606,1
+28|190407,28,190407,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9291937022460481,1
+27|190407,27,190407,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.8631191293982368,1
+20|190408,20,190408,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9498253670747449,1
+21|190408,21,190408,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9638150757819908,1
+1|190408,1,190408,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9084564258912866,1
+3|190408,3,190408,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9699434181421724,1
+2|190408,2,190408,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.952800044129614,1
+24|190408,24,190408,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.8789294475493624,1
+25|190408,25,190408,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9561393227959442,1
+5|190408,5,190408,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.8890309078323667,1
+4|190408,4,190408,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9076484773089428,1
+6|190408,6,190408,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9582418611113434,1
+26|190408,26,190408,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9461744200846044,1
+8|190408,8,190408,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.942350805090701,1
+22|190409,22,190409,1,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9698980362473583,1
+7|190409,7,190409,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.8855011621719585,1
+9|190409,9,190409,0,early (wk 14-16),T2 unseen time block,S-near spectra (nearest image),0.9739676700844202,1
+1|190423,1,190423,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.4140706442270341,0
+4|190423,4,190423,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.3373299894858089,0
+8|190423,8,190423,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.3023024672160395,0
+2|190424,2,190424,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.1559326567722468,0
+5|190424,5,190424,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.13909320954851287,0
+7|190424,7,190424,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.1173656257052366,0
+3|190425,3,190425,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.2563679961137588,0
+6|190425,6,190425,0,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.14729224116237827,0
+23|190428,23,190428,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.07523245234137473,0
+20|190429,20,190429,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.16595653008923453,0
+25|190429,25,190429,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.09853540588452511,0
+26|190429,26,190429,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.13147607929796995,0
+21|190430,21,190430,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.10127813251895985,0
+24|190430,24,190430,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.05412545025902291,0
+27|190430,27,190430,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.08564212882612411,0
+22|190502,22,190502,1,mid (wk 17-18),T2 unseen time block,S-near spectra (nearest image),0.1553759360662732,0
+11|190513,11,190513,0,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),0.001506611145540067,0
+18|190515,18,190515,0,late (wk 19-21),T2 unseen time block,S-near spectra (nearest image),0.0066335929508323345,0

@@ -1,0 +1,16 @@
+source,filter,protocol,n,each_row_once,unit_in_one_fold,one_group_per_fold,pass
+potato/potato_predictions.csv,"{'sensor': 'vnir', 'task': 'water_binary'}",P1,210,True,True,True,True
+potato/potato_predictions.csv,"{'sensor': 'vnir', 'task': 'water_binary'}",P2,210,True,True,True,True
+potato_physiology/h2_physiology_predictions.csv,{},P1,210,True,True,True,True
+potato_physiology/h2_physiology_predictions.csv,{},P2,210,True,True,True,True
+potato2021/predictions.csv,{'variant': 'vnir|k4|primary47'},Q1,235,True,True,True,True
+potato2021/predictions.csv,{'variant': 'vnir|k4|primary47'},Q2,235,True,True,True,True
+potato2021/predictions.csv,{'variant': 'vnir|k4|primary47'},Q4,235,True,True,True,True
+potato2021/predictions.csv,{'variant': 'vnir|k4|primary47'},C1,235,True,True,True,True
+lettuce/predictions.csv,"{'analysis': 'L1L2_DAT5_14', 'modality': 'spectra'}",L-E,102,True,True,True,True
+lettuce/predictions.csv,"{'analysis': 'L1L2_DAT5_14', 'modality': 'spectra'}",L-W,102,True,True,True,True
+maize_vib/predictions.csv,{'analysis': 'day5'},M-P,942,True,True,True,True
+maize_vib/predictions.csv,{'analysis': 'day5'},M-W,942,True,True,True,True
+maize_vib/predictions.csv,{'analysis': 'day5'},M-WP,942,True,True,True,True
+maize_vib/predictions.csv,{'analysis': 'day5'},M-G,942,True,True,True,True
+maize_vib/predictions.csv,{'analysis': 'day0'},M-0,111,True,True,True,True

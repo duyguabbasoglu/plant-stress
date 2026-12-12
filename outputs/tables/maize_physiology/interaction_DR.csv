@@ -1,0 +1,7 @@
+experiment,estimand,estimate,lo,hi,n_boot,n_rows,n_pots,primary,decision
+DR,I: (phys - spec)[holdout] - (phys - spec)[pot-grouped],-0.0242016806722688,-0.0888888888888888,0.03252507408251641,5000,144,26,False,inconclusive (CI includes 0)
+DR,I with spectra PCA-2 (dimension control),0.20621848739495807,0.12109369238569322,0.28162884411452815,5000,144,26,False,
+DR,"phys - spec, pot-grouped",-0.03142857142857147,-0.18270744306810194,0.11129718016238736,5000,144,26,False,
+DR,"phys - spec, holdout",-0.05563025210084027,-0.1763900335775336,0.04444444444444451,5000,144,26,False,
+DR,boundary loss physiology (grouped - holdout),0.003193277310924336,-0.034015538033395215,0.05140441978318034,5000,144,26,False,
+DR,boundary loss spectra (grouped - holdout),-0.021008403361344463,-0.09879639414163885,0.05413309228650139,5000,144,26,False,

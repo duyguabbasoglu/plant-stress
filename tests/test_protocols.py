@@ -85,7 +85,7 @@ def test_selection_ignores_test_labels_and_spectra():
     md, X = toy_md()
     y = md.treatment.to_numpy()
     sessions = md.session_date.to_numpy()
-    s = [s for s in enumerate_splits(md, 0, ("S3",))][0]
+    s = list(enumerate_splits(md, 0, ("S3",)))[0]
     r1 = run_split(X, y, sessions, s.tr, s.te, True, 0, n_jobs=1)
     y2, X2 = y.copy(), X.copy()
     y2[s.te] = np.random.default_rng(1).permutation(y2[s.te])

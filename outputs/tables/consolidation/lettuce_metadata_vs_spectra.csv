@@ -1,0 +1,19 @@
+set,boundary,features,n,bacc_fixed_lr,status
+DAT0,growout held out (L-E),metadata only (bank multi-hot + n_B),54,0.6666666666666667,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT0,growout held out (L-E),spectra (172 bands),54,0.7407407407407407,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT0,growout held out (L-E),spectra + metadata,54,0.7592592592592593,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT0,stratified 5-fold (pooled),metadata only (bank multi-hot + n_B),54,0.7222222222222222,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT0,stratified 5-fold (pooled),spectra (172 bands),54,0.6481481481481481,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT0,stratified 5-fold (pooled),spectra + metadata,54,0.7222222222222222,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT5+14,growout held out (L-E),metadata only (bank multi-hot + n_B),102,0.7326388888888888,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT5+14,growout held out (L-E),spectra (172 bands),102,0.71875,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT5+14,growout held out (L-E),spectra + metadata,102,0.7395833333333333,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT5+14,stratified 5-fold (pooled),metadata only (bank multi-hot + n_B),102,0.7835648148148149,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT5+14,stratified 5-fold (pooled),spectra (172 bands),102,0.7766203703703703,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+DAT5+14,stratified 5-fold (pooled),spectra + metadata,102,0.8634259259259259,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+all DAT,growout held out (L-E),metadata only (bank multi-hot + n_B),156,0.6888888888888889,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+all DAT,growout held out (L-E),spectra (172 bands),156,0.7333333333333334,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+all DAT,growout held out (L-E),spectra + metadata,156,0.7508641975308642,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+all DAT,stratified 5-fold (pooled),metadata only (bank multi-hot + n_B),156,0.8007407407407408,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+all DAT,stratified 5-fold (pooled),spectra (172 bands),156,0.7775308641975309,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8
+all DAT,stratified 5-fold (pooled),spectra + metadata,156,0.8474074074074074,post-hoc; fixed LR; record structure and treatment not separable in DAT0/DAT5 of exp 7-8

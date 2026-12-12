@@ -1,0 +1,2 @@
+plants,plant_days_expected,plant_days_with_cube,plant_days_included,ref_groups_bed_row_run,ref_groups_with_one_spectrum,ref_spectra_shared_across_beds,pre_rows_included,stress_rows_included,treatment_bed_confounding
+24,504,497,497,374,374,0,209,264,"complete (W1 control; W2, W3 deficit)"

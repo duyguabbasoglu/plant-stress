@@ -1,0 +1,32 @@
+item,version,released,sha256_or_md5,detail
+inventory doi:10.26249/FK2/PK9YDR,2.0,2026-10-16T13:32:57Z,9bfe2fec26c43430a38b0b90f3dbe943e89ae9a8c0d90efec13a142f7978ec08,216 files
+inventory doi:10.26249/FK2/C0HOBN,1.0,2026-06-29T12:08:29Z,17dd33e5a29aa5f5a4f0c4d803fc3b34f1786ecbab520f08e80565e601d4d7da,7 files
+black_reference.npy,github pippowell/ada2025@313a2df832904b43d6731e9834ecef44b5b26bd1,,080ba7fd6cbeac861fc1ce4e6f070847223a3860f79e24997810b04a8aa8a4ea,"SHA-256, pinned"
+air_readings.parquet,1.0,,620245ee6e31ca31fc58cd6f4a50d477,MD5 from inventory; verified on download
+leaf_readings.parquet,1.0,,5dd9cd89c9d8d6b8b65c7f68299aa985,MD5 from inventory; verified on download
+metadata_rwc_par_en.xlsx,1.0,,7fe5b0753b2b816d740afd8c69c41c9f,MD5 from inventory; verified on download
+soil_readings.parquet,1.0,,281c0c483fc5b137b9a7f37c8278a04c,MD5 from inventory; verified on download
+hsi_W1_P1.zip,2.0,,483e0c9e647836403ffb2c6c2d3c77ec,MD5 verified; 221 complete runs; 21 days extracted; not recorded (listing predates field) incomplete runs; archive deleted
+hsi_W1_F1.zip,2.0,,6f4730ee9a0413c9c80c2241ef3be2d4,MD5 verified; 221 complete runs; 21 days extracted; not recorded (listing predates field) incomplete runs; archive deleted
+hsi_W1_F3.zip,2.0,,ffd0994df768fd7cae086b3a4c816683,MD5 verified; 221 complete runs; 21 days extracted; not recorded (listing predates field) incomplete runs; archive deleted
+hsi_W1_H5.zip,2.0,,032fae77c13603494ce413119707e89c,MD5 verified; 221 complete runs; 21 days extracted; not recorded (listing predates field) incomplete runs; archive deleted
+hsi_W1_Q6.zip,2.0,,c2725d350e9a7208b0993b7a0611e9b7,MD5 verified; 221 complete runs; 21 days extracted; not recorded (listing predates field) incomplete runs; archive deleted
+hsi_W1_F5.zip,2.0,,17c6e87c855816af0055acc8ca547e4f,MD5 verified; 221 complete runs; 21 days extracted; not recorded (listing predates field) incomplete runs; archive deleted
+hsi_W1_N1.zip,2.0,,de6e21c1b68b1440398f88e2dc7c5160,MD5 verified; 221 complete runs; 21 days extracted; not recorded (listing predates field) incomplete runs; archive deleted
+hsi_W1_D3.zip,2.0,,247f0a66c301bf324c05bf2dd550979d,MD5 verified; 221 complete runs; 21 days extracted; not recorded (listing predates field) incomplete runs; archive deleted
+hsi_W2_Q6.zip,2.0,,7ed5a25486e6d9c406e48cb8cb5cb476,MD5 verified; 267 complete runs; 20 days extracted; 1 incomplete runs; archive deleted
+hsi_W2_R5.zip,2.0,,24ece2b754e3346a34945f8fa536b2da,MD5 verified; 267 complete runs; 20 days extracted; 1 incomplete runs; archive deleted
+hsi_W2_N1.zip,2.0,,0ce4edd66b7b81813252d7864a43f028,MD5 verified; 267 complete runs; 21 days extracted; 1 incomplete runs; archive deleted
+hsi_W2_D1.zip,2.0,,144f4598f7873261183de72aabc378c8,MD5 verified; 266 complete runs; 21 days extracted; 2 incomplete runs; archive deleted
+hsi_W2_Q8.zip,2.0,,57cfa76fa64256e56c21c4218c61b800,MD5 verified; 267 complete runs; 20 days extracted; 1 incomplete runs; archive deleted
+hsi_W2_P7.zip,2.0,,af93f4c5d81eab5d180f28ea9aac181c,MD5 verified; 266 complete runs; 19 days extracted; 2 incomplete runs; archive deleted
+hsi_W2_M4.zip,2.0,,56caf15724e0b73614af55123fd7d97f,MD5 verified; 267 complete runs; 21 days extracted; 1 incomplete runs; archive deleted
+hsi_W2_P5.zip,2.0,,ca734027d2873cc03d3b4ace8fb09540,MD5 verified; 266 complete runs; 19 days extracted; 2 incomplete runs; archive deleted
+hsi_W3_K2.zip,2.0,,859691d423a1d3d64f2803d06863b7be,MD5 verified; 264 complete runs; 21 days extracted; 0 incomplete runs; archive deleted
+hsi_W3_P7.zip,2.0,,10e81fee0097b2c9869745c20960501c,MD5 verified; 264 complete runs; 21 days extracted; 0 incomplete runs; archive deleted
+hsi_W3_B5.zip,2.0,,d1f6ea4f0f0f43bf839c190bc59a8fbd,MD5 verified; 264 complete runs; 21 days extracted; 0 incomplete runs; archive deleted
+hsi_W3_R1.zip,2.0,,1fece08fbab010ff02525e779413e12c,MD5 verified; 264 complete runs; 21 days extracted; 0 incomplete runs; archive deleted
+hsi_W3_C4.zip,2.0,,ede5f597c4ad0ae38cdb915bf92072a0,MD5 verified; 264 complete runs; 21 days extracted; 0 incomplete runs; archive deleted
+hsi_W3_C2.zip,2.0,,2eaf37a712bff4ca1d90a2dbfe944433,MD5 verified; 264 complete runs; 21 days extracted; 0 incomplete runs; archive deleted
+hsi_W3_K4.zip,2.0,,7948e598309506aca95383a65384c12c,MD5 verified; 264 complete runs; 21 days extracted; 0 incomplete runs; archive deleted
+hsi_W3_F7.zip,2.0,,8ba2267a787cb3dda06b6df1e7a7ddff,MD5 verified; 264 complete runs; 21 days extracted; 0 incomplete runs; archive deleted

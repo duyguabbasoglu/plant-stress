@@ -1,0 +1,9 @@
+block,iso_week,control,drought
+early (wk 14-16),14,1,5
+early (wk 14-16),15,12,9
+early (wk 14-16),16,3,3
+late (wk 19-21),19,3,3
+late (wk 19-21),20,3,3
+late (wk 19-21),21,0,1
+mid (wk 17-18),17,11,4
+mid (wk 17-18),18,3,10

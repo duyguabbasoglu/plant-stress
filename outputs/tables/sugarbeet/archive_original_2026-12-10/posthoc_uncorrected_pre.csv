@@ -1,0 +1,2 @@
+analysis,bacc,lo,hi,auc,n_rows,n_plants,n_control_rows,n_deficit_rows,pred_deficit_share,status
+pre | POST-HOC spectra without reference correction,0.7724553933495539,0.732930402930403,0.8118918376882118,0.8329278183292782,209,24,72,137,0.5933014354066986,post-hoc exploratory

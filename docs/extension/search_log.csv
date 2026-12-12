@@ -1,0 +1,134 @@
+source,query,date,n_hits,n_screened,notes,screen
+ETH ASL web + Research Collection,plant-stress-phenotyping-2018 page; DOI 10.3929/ethz-c-000788562,2026-12-09,1,1,reused prior downloads; license verified,tierA
+Europe PMC,DOI:10.1186/s13007-019-0398-8 full text,2026-12-09,1,1,sensor + design verified,tierA
+Dryad API v2,Fagus leaf spectral stomatal conductance,2026-12-09,1,1,dataset cc2fqz6fm; file download blocked (401/403),tierA
+Zenodo API,record 20368943 (basil),2026-12-09,1,1,reused zip listing,tierA
+OpenAlex,hyperspectral imaging phase-specific detection drought stress sweet basil,2026-12-09,124,4,found paper 10.1016/j.atech.2026.102330,tierA
+Zenodo API,"records 7807989, 8164473, 8033640",2026-12-09,3,3,processed data parsed,tierA
+OpenAlex,maize transpiration rate modelling thermal infrared hyperspectral images drought transferability,2026-12-09,998,8,paper 10.1186/s13007-023-01102-1,tierA
+figshare API,article 14429003 + remote zip listing,2026-12-09,1,1,HSI is JPG only,tierA
+Zenodo API,record 15915150 tomato,2026-12-09,1,1,reused downloads; FC parsed,tierA
+Zenodo API,record 12800065 tomato leaf,2026-12-09,1,1,reused; xlsx parsed,tierA
+Zenodo API,record 20671793 potato NaPPI,2026-12-09,1,1,reused,tierA
+Zenodo API,"records 13985469, 15864173 (pine)",2026-12-09,2,2,reused downloads,tierA
+Zenodo API,record 6515000 rice salinity,2026-12-09,1,1,zip listing parsed,tierA
+OpenAlex,hyperspectral imaging salinity stress rice tracking Na+ K+ levels in planta,2026-12-09,196,3,paper found,tierA
+Europe PMC,Kandpal lettuce full text (reused ft.xml),2026-12-09,1,1,DAS on request,tierA
+Zenodo API,Dragoon lettuce hyperspectral,2026-12-09,4129,20,no relevant,tierA
+Zenodo API,lettuce drought hyperspectral,2026-12-09,15783,20,"found olive 6562713 (PDF only), already-known records",tierA
+DataCite API,lettuce AND hyperspectral,2026-12-09,13,13,24104798 restricted; mendeley 5dwsj4rpcb priming (to check); 10.13016 = article,tierA
+Zenodo API,"hyperspectral drought plants | hyperspectral salinity plants | hyperspectral nitrogen deficiency plants | hyperspectral time series plant stress (4 queries, size 25)",2026-12-09,1361000,60,"new: 3975431 oilseed (single session), 10336545 olive (single date), 24408024 tomato RUBY reporter (RGB), 15354497 ornamental; cotton 17148949 noted",tierA
+Zenodo API,hyperspectral phenotyping platform drought | LemnaTec hyperspectral | hyperspectral imaging greenhouse water deficit daily | VNIR SWIR hyperspectral plants stress dataset | hyperspectral heat stress plants,2026-12-09,1247000,75,"new: 23820815 grape (registered), 7572812 UoM Arabidopsis cold/heat leaf HSI (detached leaves, single time, D), 10501121 VIB thesis suppl (no HSI)",tierA
+Hugging Face API,datasets search: hyperspectral | plant stress | drought plant | terahertz | cotton,2026-12-09,152,30,"no longitudinal plant-stress HSI; LivingOptics sugar-beet virus (single-time images, portal access); PyeFarm-Hyperspectral-2025 empty; terahertz hit is SAR registration; cotton hits are RGB disease/weed/LLM",tierA
+DataCite API,hyperspectral AND (drought OR water stress OR water deficit) AND (plant OR plants OR crop) [datasets],2026-12-09,56,31,"new: ADA2025 osnaData, zucchini 19366101, apple Mendeley jw3jc4x4mv, wheat Mendeley 3xrwsp5893, ORNL Populus, HKU, buckwheat RepOD, rice robot-to-gene",tierA
+osnaData Dataverse API,"doi:10.26249/FK2/DMDLTE, PK9YDR, C0HOBN",2026-12-09,3,3,ADA2025 verified,tierA
+Mendeley Data public API,"datasets jw3jc4x4mv, 3xrwsp5893",2026-12-09,2,2,file downloads return HTML to curl,tierA
+DataCite API,"DOI lookups 10.25983/2475384, 10.4231/fphp-0153, 10.25442/hku.34015359.v1, 10.18150/ndhnmm",2026-12-09,4,4,Populus single end-point spectra; others small/unclear,tierA
+"OpenAlex (source filter Data in Brief|Scientific Data, 2020+)",hyperspectral plant stress | hyperspectral drought | hyperspectral nitrogen | hyperspectral salinity,2026-12-09,200,120,no new Tier A; olive DiB Tier B; weeds DiB Discovered,tierA
+WebSearch,kaggle hyperspectral plant drought stress dataset time series,2026-12-09,10,10,no Kaggle hit; found cotton UNL LemnaTec time series (Das Choudhury 2023 Frontiers 10.3389/fpls.2023.1003150),tierA
+DataCite API,cotton AND (hyperspectral OR multispectral OR thermal OR spectral) AND (drought OR water stress OR irrigation OR deficit OR heat OR salinity OR nitrogen OR verticillium),2026-12-09,76,38,CSIRO VW UAV; UGA PLSR (coeffs only); Bushland lysimeter; Xinjiang irrigation mgmt (no imaging); Xinjiang boll segmentation (no stress),tierA
+DataCite API,Gossypium AND (phenotyping OR reflectance OR canopy temperature),2026-12-09,29,16,Uzbek sulfate salinity physiology (no spectra/time); heat proteomics,tierA
+Europe PMC,PMC9947149 cotton UNL LemnaTec full text,2026-12-09,1,1,DAS on request,tierA
+DataCite API,"cotton AND publisher:""Ag Data Commons""",2026-12-09,69,69,"Maricopa irrigation 2002-2023 (B), OK/TX cotton ASD (D), drought greenhouse (D), Bushland lysimeter/IRT (B-ish, no IDs per plant)",tierA
+figshare API (Ag Data Commons),"articles 27765477, 33213621, 27941706",2026-12-09,3,3,downloads <5 MB parsed,tierA
+Zenodo API,cotton hyperspectral | cotton UAV multispectral drought | cotton water stress thermal | cotton verticillium hyperspectral | cotton salinity spectral | cotton nitrogen UAV | cotton defoliation UAV,2026-12-09,545000,75,only 18801595 cotton UAV RGB/MS 3 dates no treatment (D); 8176289 cotton root cross-sections water deficit (microscopy); Xinjiang VW risk tables; no longitudinal cotton HSI,tierA
+WebSearch,public dataset cotton UAV multispectral thermal drought irrigation treatments plots multi-temporal (Texas A&M/Xinjiang/CSIRO),2026-12-09,10,10,papers only (Lacerda 2022 Georgia; RS 2024 8 cultivars 4 irrigation); no public cotton data,tierA
+DataCite API (Science Data Bank client),(cotton OR 棉花) AND (drought OR water OR UAV OR spectral OR hyperspectral),2026-12-09,12,12,AHS-FGCC Shihezi cotton UAV HSI 7 stages no treatment (D); Korla boll segmentation (D),tierA
+Zenodo API,terahertz leaf | terahertz plant water | THz spectroscopy leaves drought | terahertz cotton | terahertz time-domain spectroscopy plant,2026-12-09,1023000,50,only physics/device datasets; no plant THz data,tierA
+DataCite API,terahertz AND (leaf OR leaves OR plant OR plants) | THz AND (leaf OR plant) AND water | Glasgow repository terahertz,2026-12-09,52,52,no plant THz datasets (wood ID THz figshare only); Glasgow: only thesis 10.5525/gla.thesis.81939,tierA
+figshare API,terahertz leaf | terahertz plant water,2026-12-09,19,19,only article PDFs/supplement figures (Zahid 2019 PDF; MOESM1 THz imaging leaf constituents),tierA
+OpenAlex,terahertz leaf water content drought | terahertz plant water status in vivo | terahertz cotton leaf | machine learning terahertz water content plant leaves,2026-12-09,2432,40,key papers identified; no cotton THz plant-stress paper found,tierA
+Europe PMC,"DAS check 7 THz papers (pld3.197, s41598-020-78154-z, fpls.2023.1095434, s13007-019-0522-9, s13007-017-0197-z, fpls.2015.00404, srep02910)",2026-12-09,7,7,no deposited data,tierA
+doi.org,resolution check of 14 dataset DOIs,2026-12-09,14,14,zenodo.6515000 404 -> corrected to 10.5061/dryad.2jm63xsrm,tierA
+local_reuse,terraref trait_data.zip parse,2026-12-09,1,1,reused prior download,tierB
+danforth_datasci,data page listing,2026-12-09,5,5,"Setaria Fahlgren, Feldman, Veley, Berry, hazelnut",tierB
+cyverse_webdav,danforth_center/SetariaRILDrought1 PROPFIND,2026-12-09,0,0,307 to unblockme.cyverse.org,tierB
+local_reuse,chen2014 barley supp.zip parse,2026-12-09,1,1,reused,tierB
+local_reuse,heliaphen dryad v6wwpzh20 parse,2026-12-09,1,1,reused,tierB
+zenodo_api,"records 4305673, 19462075",2026-12-09,2,2,license check,tierB
+inrae_dataverse_api,"""water and nitrogen"" Arabidopsis",2026-12-09,68,10,"found E8XYSG, GJZFNS",tierB
+inrae_dataverse_api,09NQBO,2026-12-09,1,1,PhenoArch BLUEs,tierB
+inrae_dataverse_api,PhenoArch / Phenoscope / PHENOPSIS / Heliaphen / thermal imaging drought / chlorophyll fluorescence imaging,2026-12-09,5/6/1/0/929/804,30,"found OCOP9B, G9JBEI; others irrelevant",tierB
+huggingface,AVLL/PGP_v2 README+manifest,2026-12-09,1,1,reused,tierB
+web_search,Prolonged water limitation Brassica napus Greenham,2026-12-09,10,2,PMC11849911,tierB
+github_api,danforthcenter/ktgreenham-brassica-drought-paper tree,2026-12-09,1,1,,tierB
+zenodo_api,record 11179671,2026-12-09,1,1,,tierB
+inrae_dataverse_files,G9JBEI Supp mat.zip central directory,2026-12-09,48021,3,range-extracted CSVs,tierB
+zenodo_api,"""growth-defence"" potato NaPPI",2026-12-09,5,1,20671793,tierB
+dryad_api,datasets 7f138 rbnzs7hqq n3215 1vhhmgqwm 44j0zpcf0 metadata+files,2026-12-09,5,5,file downloads 401 bearer token,tierB
+opia,local opia_all.json keyword filter drought|stress|temporal|thermal|fluoresc,2026-12-09,89,40,only CosegPP + ETH PlantStress have stress labels,tierB
+zenodo_api,record 5117176 + zip listing,2026-12-09,1,1,n=1 plant per class,tierB
+web,vision.eng.au.dk OPPD + MDPI paper,2026-12-09,1,1,gitlab 302,tierB
+datacite_api,prefix:10.5447 AND (drought OR phenotyping OR LemnaTec OR stress),2026-12-09,58,58,e!DAL landing 503 maintenance,tierB
+gigadb_api,doi=100392,2026-12-09,9,9,3 per-experiment tables downloaded,tierB
+europepmc,PMC5827348 fullTextXML,2026-12-09,1,1,availability statement,tierB
+zenodo_api,"""longitudinal phenotyping"" drought",2026-12-09,3301,20,top20 screened,tierB
+zenodo_api,LemnaTec drought,2026-12-09,3308,20,top20 screened,tierB
+zenodo_api,"""thermal imaging"" drought pots",2026-12-09,3802,20,top20 screened,tierB
+zenodo_api,"""chlorophyll fluorescence imaging"" stress time series",2026-12-09,99984,20,top20 screened,tierB
+zenodo_api,UAV multispectral drought plots multi-year,2026-12-09,30169,20,top20 screened,tierB
+zenodo_api,rewatering recovery phenotyping imaging,2026-12-09,21358,20,top20 screened,tierB
+zenodo_api,high-throughput phenotyping drought images plant ID,2026-12-09,114625,20,top20 screened,tierB
+zenodo_api,PlantEye drought,2026-12-09,3301,20,top20 screened,tierB
+zenodo_api,cotton high-throughput phenotyping drought,2026-12-09,21916,20,top20 screened,tierB
+figshare_api,drought phenotyping time series images / high-throughput phenotyping drought / chlorophyll fluorescence drought plants / thermal drought plants phenotyping,2026-12-09,0/20/20/9,49,mostly Frontiers supplements; none new,tierB
+huggingface_api,drought / plant-stress / phenotyping / water stress / lemnatec,2026-12-09,28/1/5/4/0,38,nothing relevant,tierB
+web_search,APPN Plant Accelerator open dataset drought time series,2026-12-09,10,4,0251 wheat; Pawsey public experiments,tierB
+web_search,Kaggle plant drought stress time series images daily pots plant ID,2026-12-09,16,5,no Kaggle hits; Zenodo maize side-by-side; USDA eggplant,tierB
+web_search,Plant strategies drought recovery Ag Data Commons,2026-12-09,10,1,eggplant destructive,tierB
+web_search,cotton HTP dataset drought irrigation plots canopy temperature NDVI Maricopa,2026-12-09,10,3,Bronson Files; ADC 1520740; Pauli 2016,tierB
+web_search,PHIS OpenSILEX plant-level time series PhenoArch maize water deficit,2026-12-09,10,3,statgenHTP PhenoarchDat1,tierB
+note,EMPHASIS / NAPPN / AraPheno,2026-12-09,0,0,EMPHASIS=infrastructure catalogue; NAPPN no repository; AraPheno accession-level only (genotype IDs) -> not eligible,tierB
+GEO gds (prior agent),hyperspectral AND drought,2026-12-09,0,0,reused from prior agent log_gds1,tierC
+GEO gds (prior agent),reflectance AND Viridiplantae[Organism],2026-12-09,7,7,none plant-stress spectral; reused log_gds2,tierC
+GEO gds (prior agent),(phenotyping OR phenomics OR phenotypic imaging) AND drought AND Viridiplantae[Organism],2026-12-09,268,20,"found GSE206890 Arabidopsis WxN, GSE145709 sunflower, GSE171578 rice iPOTs",tierC
+GEO gds (prior agent),high-throughput phenotyping AND Viridiplantae[Organism],2026-12-09,123,20,"found GSE261928 B. napus, GSE206890, GSE145709",tierC
+GEO gds (prior agent),Phenoarch OR PhenoArch,2026-12-09,22,12,GSE151455 maize B73 tissues only,tierC
+EBI search (prior agent),metabolights/pride: drought phenotyping,2026-12-09,4,4,PXD052587 potato HTP multi-omics; MTBLS15230 maize; MTBLS9839 camelina,tierC
+Metabolomics Workbench (prior agent),study_title contains drought/maize/sorghum/phenotyping,2026-12-09,25,25,no spectral-linked plant study,tierC
+PubMed (prior agent),(hyperspectral OR spectral reflectance) AND (transcriptome OR RNA-seq OR gene expression) AND drought AND plant,2026-12-09,5,5,lettuce 2026 HSI+molecular; maize Genome Biol 2021; cotton 2021 metabolome-hyperspectral,tierC
+PubMed (prior agent),hyperspectral AND genomic prediction AND drought,2026-12-09,8,8,wheat PGEBV/hyperspectral GP studies,tierC
+Zenodo/Dryad/Figshare (prior agent),8 queries combining hyperspectral|reflectance|phenotyping with transcriptome|metabolomics|GWAS|genomic prediction,2026-12-09,0,60,"see scripts/log_repos.txt; Dryad v6wwpzh20 sunflower, rbnzs7hqq wheat, 7f138 wheat, figshare 14412572 maize HSI",tierC
+Dryad API,doi:10.5061/dryad.7sqv9s50g / 1vhhmgqwm / 44j0zpcf0 metadata+file lists,2026-12-09,3,3,file downloads 403/401 (auth required); metadata only,tierC
+Dryad/local,"TERRA-REF trait_data.zip + README inspection (season 4/6 treatment, genomics, hyperspectral status)",2026-12-09,1,1,reused prior download,tierC
+EuropePMC,"DOI:""10.1093/jxb/erad216""",2026-12-09,1,1,C03 maize UAV RIL,tierC
+EuropePMC,"DOI:""10.1002/tpg2.20155""",2026-12-09,1,1,C04 maize NDVI GWAS,tierC
+Recherche Data Gouv (INRAE dataverse),Phenoscope water nitrogen Arabidopsis,2026-12-09,895,10,locate arab_wxn data,tierC
+Recherche Data Gouv (INRAE dataverse),combined water and nitrogen deficiencies Arabidopsis,2026-12-09,8701,10,locate arab_wxn data,tierC
+EuropePMC,(Phenoscope) AND (nitrogen) AND (water deficit OR drought) AND Arabidopsis,2026-12-09,19,15,C05 paper,tierC
+EuropePMC,"""GSE206890""",2026-12-09,0,0,C05 accession citation,tierC
+EuropePMC fullText,PMC11371190 (Xue et al. 2024 Plant Cell) methods grep,2026-12-09,1,1,C05 linkage check,tierC
+EuropePMC,"AUTH:""Loudet O"" AND AUTH:""Xue Z""",2026-12-09,3,3,C05 main article,tierC
+Recherche Data Gouv API,doi:10.57745/E8XYSG and doi:10.57745/GJZFNS dataset metadata,2026-12-09,2,2,C05 file inventory,tierC
+Metabolomics Workbench REST,study_id ST002201 summary+factors,2026-12-09,1,1,C05 metabolomics verification,tierC
+EuropePMC,"""Prolonged water limitation"" AND napus",2026-12-09,3,3,C06 papers,tierC
+EuropePMC,"DOI:""10.1111/tpj.70011""",2026-12-09,1,1,C06 Plant J 2025,tierC
+GitHub API,search/repositories napus+water+limitation; Bnapus; greenham+phenotyping; repo trees GreenhamLab/Bnapus_WL_TranscriptomeTC and danforthcenter/ktgreenham-brassica-drought-paper,2026-12-09,13,6,C06 source verification; CyVerse URL timed out,tierC
+Crossref,10.1534/g3.119.400010,2026-12-09,1,1,C07 DOI verification,tierC
+EuropePMC,"DOI:""10.1534/g3.119.400010""",2026-12-09,1,1,C07 full text,tierC
+Crossref,10.1534/g3.118.200760,2026-12-09,1,1,C07 DOI verification,tierC
+EuropePMC,"DOI:""10.1534/g3.118.200760""",2026-12-09,1,1,C07 full text,tierC
+EuropePMC,"TITLE:""Hyperspectral reflectance-derived relationship matrices""",2026-12-09,2,2,C07 Krause 2019 true DOI,tierC
+Crossref,10.1534/g3.118.200856,2026-12-09,1,1,Krause 2019 verified DOI,tierC
+Crossref,10.1101/389825,2026-12-09,1,1,Krause 2019 verified DOI,tierC
+Recherche Data Gouv API,doi:10.15454/MB4G3T (Rincent 2018 phenomic selection data),2026-12-09,1,1,C08 verification,tierC
+CIMMYT Dataverse API,hdl:11529/10548109 (Krause 2019 data),2026-12-09,1,1,C07 verification,tierC
+PRIDE API,projects/PXD052587,2026-12-09,1,1,C09 potato HTP multi-omics,tierC
+EuropePMC,"DOI:""10.1093/plphys/kiaf126""",2026-12-09,1,1,C09 potato multi-omics paper,tierC
+GitHub API/raw,NIB-SI/multiOmics-integration tree; _I_Desiree README; phenodata_subset_2023-03-08.txt; data_Phenomics.txt,2026-12-09,1,3,C09 linkage check,tierC
+EuropePMC,EXT_ID:34745185 AND SRC:MED,2026-12-09,1,1,C10 cotton metabolome-hyperspectral,tierC
+GEO gds,drought AND Gossypium[Organism] AND (phenotyping OR imaging OR reflectance OR physiology),2026-12-09,1,1,C10 cotton GEO,tierC
+EuropePMC,"(cotton OR Gossypium) AND (hyperspectral OR reflectance) AND (transcriptom* OR metabolom* OR RNA-seq) AND (drought OR ""water deficit"")",2026-12-09,212,15,C10 cotton literature,tierC
+EuropePMC fullText,PMC13710715 abstract + data availability,2026-12-09,1,1,screen spectral+omics lead,tierC
+EuropePMC fullText,PMC12987124 abstract + data availability,2026-12-09,1,1,screen spectral+omics lead,tierC
+EuropePMC,"DOI:""10.3390/ijms24119351""",2026-12-09,1,1,C12 sunflower Janzen,tierC
+EuropePMC,"DOI:""10.1186/s13059-021-02377-0""",2026-12-09,1,1,C13 maize Wu 2021,tierC
+Figshare API,articles/14429003 (Wu et al. 2021 maize RGB/HSI/CT + genotype),2026-12-09,1,1,C13 verification,tierC
+NCBI BioProject/SRA,PRJNA976033,2026-12-09,1,1,C12 sunflower RNA-seq verification; SRA count 231,tierC
+EuropePMC,EXT_ID:42369806 AND SRC:MED,2026-12-09,1,1,lettuce HSI + molecular 2026,tierC
+NCBI BioProject,Lactuca sativa[Organism] AND drought AND Dragoon,2026-12-09,0,0,lettuce raw RNA-seq search,tierC
+NCBI BioProject,Lactuca sativa[Organism] AND drought AND (hyperspectral OR space),2026-12-09,0,0,lettuce raw RNA-seq search,tierC
+Europe PMC supplementaryFiles,PMC13308413 (Kandpal et al. 2026 lettuce HSI+RNA-seq+metabolomics) supplementary bundle 6.1 MB,2026-12-09,1,1,C14: downloaded and inspected; PMC bin/ links returned HTML challenge,tierC
+EuropePMC fullText,PMC13308413 methods/data availability grep,2026-12-09,1,1,C14,tierC
+GEO esummary,GSE145709,2026-12-09,1,1,screen HTP-linked transcriptome,tierC
+GEO esummary,GSE171578,2026-12-09,1,1,screen HTP-linked transcriptome,tierC

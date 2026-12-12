@@ -1,0 +1,12 @@
+,value
+n_tiles,40.0
+n_with_plant_px_in_prefix,40.0
+r_shape_median,0.9994584297246565
+r_shape_min,0.9819245082547284
+rel_mad_raw_median,0.09593380143564001
+rel_bias_raw_median,-0.02513718717830015
+rmse_snv_prefix_median,0.032910172119751696
+rmse_snv_other_strips_median,0.02102946784353068
+std_ratio_median,0.9012506267068661
+score_spearman,0.8885553470919326
+score_sign_agreement,0.9

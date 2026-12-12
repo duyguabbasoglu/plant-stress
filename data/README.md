@@ -1,8 +1,21 @@
 # data/
 
-**No dataset and nothing derived from one is redistributed in this repository.** Both datasets
-are public; the commands below fetch them and rebuild everything the code needs. Every directory
-below except this file and `processed/README.md` is git-ignored.
+**No dataset and nothing derived from one is redistributed in this repository.** All six
+datasets are public; the commands below fetch them and rebuild everything the code needs. Only
+the README files are tracked; every data folder is git-ignored.
+
+| Dataset | Source | Licence | Notes |
+|---|---|---|---|
+| Sowthistle and mallow (primary) | Zenodo [10.5281/zenodo.17398082](https://doi.org/10.5281/zenodo.17398082) | CC BY 4.0 | this file |
+| Potato-NW | Zenodo [10.5281/zenodo.14267877](https://doi.org/10.5281/zenodo.14267877) | CC BY 4.0 | [`external/potato/`](external/potato/README.md) |
+| Potato-CV (code name `potato2021`) | Zenodo [10.5281/zenodo.7936850](https://doi.org/10.5281/zenodo.7936850) | CC BY 4.0 | [`external/potato2021/`](external/potato2021/README.md) |
+| Lettuce | Kandpal et al. 2026, supplementary data ([10.1016/j.plaphe.2026.100223](https://doi.org/10.1016/j.plaphe.2026.100223)) | CC BY 4.0 | [`external/lettuce_kandpal2026/`](external/lettuce_kandpal2026/README.md) |
+| Maize | Zenodo [10.5281/zenodo.7807989](https://doi.org/10.5281/zenodo.7807989) | CC BY 4.0 | [`external/maize_vib2023/`](external/maize_vib2023/README.md) |
+| Sugar beet (ADA 2025) | osnaData [10.26249/FK2/PK9YDR](https://doi.org/10.26249/FK2/PK9YDR) | CC BY 4.0 | [`docs/extension/E6_SUGARBEET_PROSPECTIVE.md`](../docs/extension/E6_SUGARBEET_PROSPECTIVE.md); raw cubes in `raw/sugarbeet_ada2025/` |
+
+Fetch commands for the four extension datasets are in
+[`docs/REPRODUCIBILITY.md`](../docs/REPRODUCIBILITY.md). The rest of this file covers the
+primary dataset and Potato-NW.
 
 ```
 data/
@@ -21,9 +34,12 @@ data/
 │   ├── band_mask.npy              (204,) bool, 201 bands pass quality control
 │   └── features/*.npz             acquisition-level feature matrices, one per representation
 └── external/
-    └── potato/     external validation dataset
-        ├── README.md              structure, integrity findings, label mapping (TRACKED)
-        └── data/     2.7 MB       signatures + measurements  (git-ignored, fetched)
+    ├── potato/     external validation dataset (Potato-NW)
+    │   ├── README.md              structure, integrity findings, label mapping (TRACKED)
+    │   └── data/     2.7 MB       signatures + measurements  (git-ignored, fetched)
+    ├── potato2021/            Potato-CV: README tracked, data/ git-ignored
+    ├── lettuce_kandpal2026/   lettuce: README tracked, data/ git-ignored
+    └── maize_vib2023/         maize: README tracked, data/ git-ignored
 ```
 
 ## Primary dataset — annual sowthistle and little mallow under abiotic stress
@@ -83,7 +99,7 @@ python scripts/06_run_external_validation.py --stage fetch   # 877 kB, MD5-verif
 
 ## Why nothing here is in Git
 
-Both Zenodo records are **CC BY 4.0** (verified against the Zenodo record metadata, not
+The two original Zenodo records (and the four extension records) are **CC BY 4.0** (verified against the Zenodo record metadata, not
 inferred from the papers), so redistribution with attribution would be permitted. Not
 vendoring the data is therefore a choice, not a licence constraint, and it is made for three
 reasons: the authoritative copy should stay with the authors who published it; every array

@@ -24,6 +24,8 @@ dependencies = [
 [project.optional-dependencies]
 # Only scripts/05_run_deep_models.py needs torch.
 deep = ["torch>=2.2"]
+# Only scripts/13_sugarbeet.py (ADA 2025 JPEG 2000 cubes and parquet sensor files).
+sugarbeet = ["imagecodecs>=2024.1", "pyarrow>=15"]
 dev = ["pytest>=8.0", "ruff>=0.6"]
 
 [tool.setuptools.packages.find]

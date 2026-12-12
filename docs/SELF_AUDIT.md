@@ -8,7 +8,7 @@
 - [x] **A3b only acquisition-level predictions saved (one row per test acquisition per run)** 
 - [x] **A4 potato: true plant IDs (70) drive grouping; P1/P4/P4f plant-disjoint; P2/P4 session-disjoint** ([])
 - [x] **A5 figure/table module reads only saved tables (no model fitting)** 
-- [x] **A6 numbers in README.md traceable to saved tables** (0 numbers; untraced: [])
+- [x] **A6 numbers in README.md traceable to saved tables** (19 numbers; untraced: [])
 - [x] **A6 numbers in docs/METHODOLOGY.md traceable to saved tables** (7 numbers; untraced: [])
 - [x] **A6 numbers in docs/REPRODUCIBILITY.md traceable to saved tables** (0 numbers; untraced: [])
 - [x] **A7 no references to paths that no longer exist** ([])

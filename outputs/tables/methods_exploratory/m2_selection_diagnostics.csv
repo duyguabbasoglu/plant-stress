@@ -1,0 +1,10 @@
+dataset,protocol,folds,min_train_domains,max_train_domains,min_consistent,median_consistent,folds_below_K,folds_fallback
+Lettuce,L-E growout,3,2,2,107,116.0,0,0
+Lettuce,L-R plant-grouped,5,3,3,94,101.0,0,0
+Maize,M-G genotype,8,7,7,84,84.0,0,0
+Maize,M-P pot-grouped,5,9,9,47,53.0,0,0
+Maize,M-W week block,9,8,8,54,54.0,0,0
+Potato-CV,Q1 plant-grouped,5,5,5,6,11.0,5,0
+Potato-CV,Q2 session,5,4,4,8,9.0,3,0
+Potato-NW,P1 plant-grouped,5,3,3,21,40.0,0,0
+Potato-NW,P2 session,3,2,2,56,89.0,0,0

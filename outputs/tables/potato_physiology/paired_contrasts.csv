@@ -1,0 +1,4 @@
+contrast,delta,lo,hi
+"AUC(pred log gsw) - AUC(spectral classifier), P2",0.04680272108843542,-0.04193904261265908,0.14217924475277416
+"AUC(transductive) - AUC(inductive classifier), P2",0.024761904761904763,-0.0378588790768582,0.08551723514958808
+"bacc(transductive) - bacc(inductive classifier), P2",0.004761904761904745,-0.05937525091936861,0.06607442876344065

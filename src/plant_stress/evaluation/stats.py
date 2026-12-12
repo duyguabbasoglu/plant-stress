@@ -42,9 +42,26 @@ def metrics(y_true, y_pred, labels=None) -> dict:
     return out
 
 
+def units_nested_in_strata(units: np.ndarray, strata: np.ndarray | None) -> bool:
+    """True if every unit occurs in exactly one stratum (e.g. pots within genotype)."""
+    if strata is None:
+        return True
+    return bool(pd.Series(strata).groupby(pd.Series(units)).nunique().max() <= 1)
+
+
 def _resample_index(units: np.ndarray, strata: np.ndarray | None, rng) -> np.ndarray:
-    """Indices of rows drawn by resampling ``units`` (clusters) within ``strata``."""
+    """Indices of rows drawn by resampling ``units`` (clusters) within ``strata``.
+
+    Correction 2026-12-10 (independent review): stratification is applied only when units are
+    nested within strata. If a unit recurs across strata (a plant measured in several sessions),
+    resampling it independently inside each stratum would break the repeated-measures cluster,
+    so the strata are ignored and each drawn unit contributes all of its rows. Callers that pass
+    ``strata="session"`` for repeated-measures data therefore get a plain unit-cluster bootstrap.
+    The interval is conditional on the observed sessions/domains and the fixed out-of-fold
+    predictions; it is not an interval for new, unseen sessions or experiments."""
     idx = []
+    if strata is not None and not units_nested_in_strata(units, strata):
+        strata = None
     strata = np.zeros(len(units), int) if strata is None else strata
     for st in np.unique(strata):
         m = strata == st
@@ -104,6 +121,47 @@ def paired_boot_diff(a: pd.DataFrame, b: pd.DataFrame, unit: str, strata: str | 
     d = np.asarray(d)
     return {"delta": fn(yt, pb) - fn(yt, pa), "lo": float(np.percentile(d, 2.5)), "hi": float(np.percentile(d, 97.5)),
             "p_le_0": float((d <= 0).mean()), "n_boot": len(d)}
+
+
+def paired_cluster_permutation(a: pd.DataFrame, b: pd.DataFrame, unit: str, metric: str = "bacc",
+                               n_perm: int = 5000, seed: int = 0, key: str = "sample_id") -> dict:
+    """Paired prediction-swap test of metric(b) - metric(a) on identical rows.
+
+    This is NOT a treatment-randomisation test: labels and treatment assignment are never
+    permuted. H0: the two protocols' out-of-fold predictions are exchangeable within each unit
+    (plant or pot), so swapping a unit's a/b predictions does not change the distribution of the
+    metric difference. Each permutation swaps the a/b predictions of a random subset of units
+    (all rows of a unit together). Exchangeability is assumed between units; dependence between
+    units (for example shared acquisition references or beds) is not modelled, so the p-value is
+    conditional on the observed units, domains and fitted models, and says nothing about other
+    beds, sessions or experiments. Two-sided p = (1 + #|d_perm| >= |d_obs|) / (1 + n_perm)."""
+    a = a.set_index(key).sort_index()
+    b = b.set_index(key).sort_index()
+    if not a.index.equals(b.index) or not (a["y_true"] == b["y_true"]).all():
+        raise ValueError("paired comparison requires identical test rows and labels")
+    yt, pa, pb = a["y_true"].to_numpy(), a["y_pred"].to_numpy(), b["y_pred"].to_numpy()
+    units = a[unit].astype(str).to_numpy()
+    uu, inv = np.unique(units, return_inverse=True)
+    fn = _metric_fn(metric) if metric != "bacc" else _fast_bacc_factory(yt)
+    obs = fn(yt, pb) - fn(yt, pa)
+    rng = np.random.default_rng(seed)
+    hits = 0
+    for _ in range(n_perm):
+        swap = rng.random(len(uu)) < 0.5
+        s = swap[inv]
+        qa, qb = np.where(s, pb, pa), np.where(s, pa, pb)
+        hits += abs(fn(yt, qb) - fn(yt, qa)) >= abs(obs) - 1e-12
+    return {"delta": obs, "p_perm_two_sided": (1 + hits) / (1 + n_perm), "n_perm": n_perm}
+
+
+def _fast_bacc_factory(y_true):
+    """Balanced accuracy for a fixed y_true (mean per-class recall), vectorised for permutation loops."""
+    classes = np.unique(y_true)
+    masks = [y_true == c for c in classes]
+
+    def f(_yt, y_pred):
+        return float(np.mean([np.mean(y_pred[m] == c) for m, c in zip(masks, classes)]))
+    return f
 
 
 def _metric_fn(metric: str):

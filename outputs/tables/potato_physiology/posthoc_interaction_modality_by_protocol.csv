@@ -1,0 +1,2 @@
+contrast,estimate,lo,hi,n_boot,n_rows,n_plants,bacc_spec_P1,bacc_phys_P1,bacc_spec_P2,bacc_phys_P2,status
+(phys P2 - spec P2) - (phys P1 - spec P1),0.33333333333333326,0.2521124614874616,0.4125623047098955,5000,210,70,0.8428571428571429,0.6714285714285715,0.47619047619047616,0.638095238095238,post-hoc; conditional on observed sessions and saved out-of-fold predictions

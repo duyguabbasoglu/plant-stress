@@ -1,171 +1,164 @@
-# Plant Stress Hyperspectral Analysis
+# Plant Stress Research
 
-A re-analysis of public longitudinal greenhouse hyperspectral (HSI) plant-stress data in which
-the **evaluation protocol is the object of study**. Longitudinal HSI datasets re-image the same
-plants over weeks, so temporal (session), species and representation shift are entangled: a
-model validated with a random split is largely being asked to recognise acquisitions it has
-already seen the neighbours of. This repository separates those shifts and measures each one on
-identical held-out rows.
+A research project on how machine learning models generalize across plants, imaging sessions and experimental conditions in hyperspectral plant stress recognition.
 
-Two datasets are used: a two-species weed dataset (annual sowthistle and little mallow, 240
-acquisitions over 5 and 3 imaging sessions) and, as external validation, a potato dataset that
-publishes **true plant identities**, which the weed dataset does not. Neither dataset is
-redistributed here. All results — every table and figure — are committed, so the findings can
-be read without running anything.
+The project started with a simple question: can a model trained on one plant species recognize stress in another?
 
-## Research question
+The experiments led to a broader question: when a model achieves high classification accuracy, is it actually learning plant stress, or is it learning patterns associated with the experimental setup?
 
-How should temporal (session), species and representation shift be separated and evaluated in
-longitudinal hyperspectral plant-stress recognition — and how much of the performance reported
-under a random split survives a held-out imaging session, an unseen plant, or a different
-species?
+## Overview
 
-Concretely, the repository implements a **shift ladder**: a sequence of protocols evaluated on
-the *same* target acquisitions, differing only in what the training set is allowed to contain
-(the same session, the same plant, the same species, the same calendar date). Each rung isolates
-one source of optimism. Cross-species results are interpreted only after the source model has
-passed a permutation test of its own temporal validity.
+This project studies the reliability of plant stress classification using public hyperspectral and plant phenotyping datasets.
+
+Instead of focusing only on improving accuracy, it compares different evaluation protocols and investigates what the models are learning.
+
+The analysis includes:
+
+- Plant, session, genotype and species generalization
+- Hyperspectral, physiological and molecular measurements
+- Pre-treatment negative controls
+- Acquisition and calibration dependencies
+- Ranking and calibration under distribution shift
+
+**6 datasets analyzed · 89 datasets screened · 133 search queries · 70 passing tests**
+
+## Main findings
+
+| Dataset | Evaluation | Balanced accuracy |
+|---|---|---:|
+| Potato-NW | Plant-grouped | 0.843 |
+| Potato-NW | Unseen session | 0.476 |
+| Potato-CV | Plant-grouped | 0.579 |
+| Potato-CV | Unseen session | 0.569 |
+| Maize | Plant-grouped | 0.859 |
+| Maize | Unseen week | 0.810 |
+| Maize | Unseen genotype | 0.777 |
+| Sugar beet | Plant-grouped, stress window | 0.855 |
+
+The performance loss associated with a new imaging session varies considerably between datasets. The large drop observed in Potato-NW did not replicate in Potato-CV.
+
+![Evaluation across datasets](outputs/figures/consolidation/figC1_protocol_ladder.png)
+
+### Does the model actually learn stress?
+
+In the sugar beet dataset, the future treatment groups could already be distinguished before irrigation was stopped.
+
+| Pre-treatment input | Plant-grouped | Bed-row-grouped |
+|---|---:|---:|
+| Plant spectra | 0.749 | 0.672 |
+| Calibration reference only | 0.846 | 0.808 |
+| Uncorrected values, reference-independent mask | 0.755 | 0.761 |
+| Background pixels | 0.639 | 0.627 |
+| Canopy size | 0.540 | 0.534 |
+
+Holding out entire bed rows removes shared calibration references between training and test observations. The pre-treatment separation becomes smaller for the main spectral pipeline but does not disappear.
+
+This shows why high plant-independent accuracy alone is not sufficient evidence of biological stress recognition.
+
+The treatment and bed are confounded in this experiment, so the exact source of the separation cannot be identified. The bed-row analysis was added after the shared references were found; it is a post-review sensitivity analysis, not part of the prospective plan.
+
+![Sugar beet pre-treatment negative controls](outputs/figures/readme/sugarbeet_pretreatment.png)
 
 ## Datasets
 
-Neither dataset is redistributed here. Download instructions, licence terms and expected local
-paths: [`data/README.md`](data/README.md). Structure and verification:
-[`docs/DATASET.md`](docs/DATASET.md), [`docs/DATASET_AUDIT.md`](docs/DATASET_AUDIT.md).
+| Dataset | Measurements | Research focus |
+|---|---|---|
+| Sowthistle and mallow | Hyperspectral | Temporal and cross-species transfer |
+| Potato-NW | Hyperspectral, physiology | Plant and session generalization |
+| Potato-CV | Hyperspectral | Independent experiment replication |
+| Lettuce | Hyperspectral, RNA-seq, metabolomics | Multi-omics and biological validity |
+| Maize | Hyperspectral, physiology | Temporal and genotype generalization |
+| Sugar beet | Hyperspectral | Negative controls and acquisition-aware evaluation |
 
-**Primary — annual sowthistle and little mallow under abiotic stress** (Brunnengraeber et al.,
-2026). 2 species × 5 treatments (`standard`, `drought`, `overwater`, `highfert`, `lowfert`) × 6
-plants = 240 acquisitions; 204 VNIR bands, 397–1004 nm; sowthistle imaged on 5 dates, mallow on
-3, with 2 dates shared by both species. The Zenodo dataset record is licensed CC BY 4.0;
-the Data in Brief article itself is CC BY-NC-ND 4.0. The two are separate.
+All datasets come from public research sources. Raw datasets are not redistributed in this repository.
 
-* Data: <https://doi.org/10.5281/zenodo.17398082>
-* Data paper: <https://doi.org/10.1016/j.dib.2026.112858>
+See [dataset information](data/README.md) and [dataset search](docs/extension/DATASET_SEARCH.md) for sources, access instructions and experimental details.
 
-**External — potato under water deficit and nematode stress** (Lapajne et al., 2024). 70 plants
-× 3 sessions = 210 plant-session signatures, VNIR + SWIR. Licence CC BY 4.0. Used for external
-validation because it publishes true plant IDs, which makes it possible to compare random,
-plant-grouped and session-held-out splits on identical rows.
+## Evaluation framework
 
-* Data: <https://doi.org/10.5281/zenodo.14267877>
-* Associated publication: <https://doi.org/10.1016/j.plaphe.2025.100127> (Lapajne et al.,
-  2025, *Plant Phenomics* 7(4):100127 — the paper that analyses this experiment)
+The evaluation is organized around four questions:
+
+| Category | Question |
+|---|---|
+| Evaluation validity | Does the test boundary match the generalization claim? |
+| Biological validity | Does the predicted label represent the biological stress being studied? |
+| Representation validity | Do the measured features preserve useful information across conditions? |
+| Deployment validity | Does the model remain reliable under realistic deployment conditions? |
+
+![Evaluation framework](outputs/figures/consolidation/figC5_framework.png)
+
+The framework combines established evaluation practices and applies them to longitudinal plant stress classification. It is not presented as a new predictive algorithm.
+
+Full methodology: [Evaluation framework](docs/extension/EVALUATION_FRAMEWORK.md).
 
 ## Repository structure
 
-```
-configs/default.yaml        seed, dataset references and DOIs, shared dates
-data/                       README.md explains every folder
-  processed/                  spectra, metadata, band mask, feature matrices (git-ignored,
-                              rebuilt by scripts/01 - see data/processed/README.md)
-  raw/, interim/              fetched archive products, masked cubes, ROI pixels (git-ignored)
-  external/potato/            external dataset notes (payload git-ignored)
-src/plant_stress/           the installable package
-  data/                       archive fetch, metadata assembly, loading, potato dataset
-  features/                   SNV preprocessing, spectral features, cube-derived representations
-  models/                     PLS-DA and the compact learned spectral-spatial models
-  evaluation/                 protocols, nested selection, metrics, bootstraps, validity test
-  analysis/                   EDA, variance partition, water probe, error analysis
-  reporting/                  figures, tables, key-number index, self-audit
-  utils/                      paths, config, seeding, logging, plotting
-scripts/                    01_prepare_data … 07_make_outputs, one per stage, all with --help
-tests/                      data, preprocessing, protocol and leakage-guard tests
-outputs/                    tables/ and figures/ (committed); README.md maps each to its script
-docs/                       DATASET, DATASET_AUDIT, METHODOLOGY, REPRODUCIBILITY, SELF_AUDIT,
-                            preregistration/
+```text
+plant-stress/
+├── configs/          # experiment configuration
+├── data/             # dataset information and setup
+├── docs/             # methodology and experiment reports
+├── outputs/
+│   ├── figures/      # generated research figures
+│   └── tables/       # metrics and evaluation results
+├── scripts/          # reproducible experiment stages
+├── src/
+│   └── plant_stress/ # data, features, models and evaluation
+├── tests/            # correctness and leakage checks
+├── pyproject.toml
+└── README.md
 ```
 
-## Installation
+## Setup
+
+Python 3.12 or newer is required.
 
 ```bash
+git clone https://github.com/duyguabbasoglu/plant-stress.git
+cd plant-stress
+
 python3.12 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
-pip install -e .
+
+python -m pip install -r requirements.txt
+python -m pip install -e .
 ```
 
-Python ≥ 3.12. `torch` is needed only for `scripts/05_run_deep_models.py`; everything else runs
-without it.
+Dataset preparation and experiment commands are documented in [Reproducibility](docs/REPRODUCIBILITY.md).
 
-## Data setup
+Some experiments require large downloads. Check the dataset instructions before running them.
 
-No dataset, and nothing derived from one, is included. Both records permit redistribution
-(primary CC BY 4.0, potato CC BY 4.0); keeping dataset-derived arrays out of Git is this
-repository's own choice, so that the authoritative copy stays with its authors and every
-array is provably reproducible from the public source
-([`data/processed/README.md`](data/processed/README.md) explains the reasoning). **Run this
-first after cloning.** It range-fetches 2.5 MB out of the 43.2 GB archive, never the archive
-itself, and takes a few minutes:
+## Results and documentation
 
-```bash
-python scripts/01_prepare_data.py --stage products       # ROI spectra, metadata sidecars, headers
-python scripts/01_prepare_data.py --stage metadata       # spectra.npy, band QC, integrity audit
-python scripts/06_run_external_validation.py --stage fetch   # 877 kB potato data, MD5-verified
-```
+The saved tables and figures can be inspected without training the models again.
 
-That is everything the ROI mean-spectrum analyses need. The 14 cube-derived feature matrices
-additionally require a 4.7 GB download — see [`data/README.md`](data/README.md) for those
-stages and the full layout.
-
-## Reproduce the analyses
-
-After the data setup above:
-
-```bash
-python scripts/02_explore_data.py --stage all                              # EDA, variance partition, water probe
-python scripts/03_run_shift_protocols.py --stage run       --rep mean_spectrum
-python scripts/03_run_shift_protocols.py --stage summarise --rep mean_spectrum
-python scripts/04_compare_representations.py                               # representation ablation
-python scripts/06_run_external_validation.py --stage all                   # potato P0-P4f
-python scripts/07_make_outputs.py --stage all                              # tables, figures, key numbers, self-audit
-```
-
-Heavier stages (`--rep all`, the permutation test, the learned models) and their runtimes are
-documented in each script's `--help` and in
-[`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
-
-## Outputs
-
-[`outputs/tables/`](outputs/tables) holds every number, [`outputs/figures/`](outputs/figures)
-the figures `fig1`–`fig7` plus `supplement/figS1`–`figS7`.
-[`outputs/tables/key_numbers.csv`](outputs/tables/key_numbers.csv) maps each headline number
-back to the table and row filter it came from. [`outputs/README.md`](outputs/README.md)
-explains which script produces what.
+| Resource | Description |
+|---|---|
+| [Results](outputs/tables/) | Saved performance metrics and predictions |
+| [Figures](outputs/figures/) | Generated research figures |
+| [Methodology](docs/METHODOLOGY.md) | Original experimental design |
+| [Extended experiments](docs/extension/) | Physiology, omics and additional validation |
+| [Analysis plans](docs/preregistration/) | Internally frozen analysis plans |
+| [Reproducibility](docs/REPRODUCIBILITY.md) | Instructions for reproducing the experiments |
 
 ## Tests
 
 ```bash
-pytest -q
+python -m pytest -q
 ```
 
-37 tests, all of which pass once the data setup above has run. On a bare clone, two skip
-(they read `data/processed/`) and four more skip if the potato dataset has not been fetched.
-They are correctness guards, not smoke tests: split disjointness, held-out dates
-genuinely absent from training and from model selection, no acquisition shared between a
-learned model's train/validation/test patches, PCA fitted on training acquisitions only, and
-true plant grouping in the potato protocols.
+The full local test suite contains 70 passing tests. Some data-dependent tests may be skipped on a fresh clone before the datasets are prepared.
 
-## Notes on evaluation
+The tests include checks for split independence, training-only preprocessing, biological grouping and shared acquisition references.
 
-* **Session holdout is the primary protocol.** It is the evaluation that matches deployment on
-  a new imaging day. Random and plant-grouped splits are reported as diagnostics, not results.
-* **Plant grouping.** The primary dataset publishes no plant IDs. Imaging order was tested as a
-  proxy and showed no evidence of tracking a persistent plant, so it is used only for a
-  diagnostic split and a permutation null. True plant IDs exist only in the potato data, which
-  is why that dataset is part of the study.
-* **Cross-species evaluation** is interpreted only when the source model passes a permutation
-  test of its own held-out-session pipeline
-  ([`docs/preregistration/source_validity_criterion.md`](docs/preregistration/source_validity_criterion.md)).
-  A model that cannot generalise across its own sessions cannot support a claim about another
-  species.
-* **Leakage prevention.** Model selection uses training rows only, by leave-one-session-out
-  within the training set; every fitted step (scaler, PCA, classifier) lives inside the
-  pipeline; pixels, patches and bags never cross an acquisition's split boundary; target-selected
-  numbers are stored separately and labelled exploratory. These are asserted at run time, in
-  `tests/`, and re-derived from the saved predictions by
-  [`docs/SELF_AUDIT.md`](docs/SELF_AUDIT.md).
+## Research status
 
-Full method: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
+The research is ongoing at Bilkent University.
 
-## Project status
+The current contribution is an empirical study and diagnostic evaluation framework for hyperspectral plant stress classifiers.
 
-Research codebase under active development.
+Negative results and failed replications are retained throughout the repository.
+
+The main limitations are the small number of independent experimental domains, incomplete metadata in some public datasets, and the treatment-bed confounding in the sugar beet experiment.
+
+**Duygu Abbasoğlu**

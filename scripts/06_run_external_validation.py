@@ -16,6 +16,13 @@ summarise  Metrics with plant-cluster bootstrap CIs and paired inflation contras
            -> outputs/tables/potato/{potato_metrics,potato_paired}.csv
 sanity     Fixed-model (no selection) session-holdout checks and per-session effect directions.
            -> outputs/tables/potato/potato_sanity_{effects,models}.csv  (seconds)
+physiology Extension E1: same-session gas exchange / fluorescence as label-validity check,
+           alternative target and threshold diagnostic (H1-H5, plan frozen in
+           docs/preregistration/potato_physiology.md) plus one post-hoc direction analysis.
+           -> outputs/tables/potato_physiology/*.csv  (about 4 minutes)
+           Not part of `all`, which keeps reproducing the original results unchanged.
+physiology-audit   post-hoc E1 sensitivity analyses A1-A6 -> outputs/tables/potato_physiology/audit_*.csv
+physiology-figure  -> outputs/figures/extension/figE1_potato_physiology.{png,pdf} (reads tables only)
 
 Does not need the primary-dataset cubes.
 
@@ -28,7 +35,7 @@ from __future__ import annotations
 
 import argparse
 
-STAGES = ["fetch", "run", "summarise", "sanity"]
+STAGES = ["fetch", "run", "summarise", "sanity", "physiology", "physiology-audit", "physiology-figure"]
 
 
 def main() -> None:
@@ -49,6 +56,16 @@ def main() -> None:
         elif stage == "sanity":
             from plant_stress.analysis import potato_sanity
             potato_sanity.run()
+        elif stage == "physiology":
+            from plant_stress.evaluation import potato_physiology
+            potato_physiology.run()
+            print(potato_physiology.posthoc_direction_stability().round(3).to_string(index=False))
+        elif stage == "physiology-audit":
+            from plant_stress.evaluation import potato_physiology
+            potato_physiology.run_audit()
+        elif stage == "physiology-figure":
+            from plant_stress.reporting.extension_figures import fig_e1_potato_physiology
+            print(fig_e1_potato_physiology())
 
 
 if __name__ == "__main__":

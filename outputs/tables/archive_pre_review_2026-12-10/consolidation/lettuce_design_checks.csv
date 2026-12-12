@@ -1,0 +1,9 @@
+check,set,n,value,null_mean,null_p,note
+metadata-only baseline (bank multi-hot + n_B),DAT0,54,0.7222222222222222,,,
+"spectra, fixed LR, stratified 5-fold",DAT0,54,0.6481481481481481,,,
+DAT0 spectra permutation null (unrestricted),DAT0,54,0.6481481481481481,0.4962345679012346,0.03333333333333333,
+DAT0 spectra permutation null (within experiment x bank set),DAT0,54,0.6481481481481481,0.6614814814814816,0.6866666666666666,share of rows in treatment-mixed strata = 0.11
+metadata-only baseline (bank multi-hot + n_B),DAT5+14,102,0.7835648148148149,,,
+"spectra, fixed LR, stratified 5-fold",DAT5+14,102,0.7766203703703703,,,
+spectra -> number of banks summarised (controls only),controls DAT0,27,0.5277777777777778,0.4978703703703704,0.42333333333333334,"one_bank=9, two_banks=18"
+spectra -> number of banks summarised (controls only),controls all DAT,75,0.7932900432900434,0.4996536796536797,0.0,"one_bank=42, two_banks=33"
